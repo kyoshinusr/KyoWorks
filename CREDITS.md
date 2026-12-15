@@ -1,6 +1,6 @@
 # Credits
 
-KyoWorks is made by kyoshin. It is a modified version of
+KyoWorks is made by kyoshin (see [AI.md](AI.md) for how). It is a modified version of
 **[Save Garage](https://github.com/NotHGM/save-garage) by NotHGM**, by way of SaveFlow, kyoshin's fork of Save Garage,
 and builds on the projects below.
 
