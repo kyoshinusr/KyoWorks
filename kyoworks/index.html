@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KyoWorks</title>
+<link rel="icon" type="image/svg+xml" href="assets/kyo-mark.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="stylesheet" href="kw.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/build/three.module.min.js", "three/addons/": "./vendor/three/examples/jsm/" } }
+</script>
+</head>
+<body>
+<header id="top">
+  <span class="brand"><img class="mark" src="assets/kyo-mark.svg" alt="" width="14" height="14">KYOWORKS</span>
+  <span id="car"></span>
+  <span class="grow"></span>
+  <span id="note" class="num" aria-live="polite"></span>
+  <button data-act="cars" title="Choose another car from your models">CAR</button>
+  <button data-act="stage" title="Background: the studio (a lit cyclorama) or the plain dark stage">STUDIO</button>
+  <button data-act="photo" title="Photo mode: the view alone, saved as a PNG with a spec card">PHOTO<kbd>P</kbd></button>
+  <button data-act="split" title="Before/after wipe">BEFORE / AFTER<kbd>B</kbd></button>
+  <button data-act="before" title="Take the current build as the before side">SET BEFORE<kbd>V</kbd></button>
+  <button data-act="undo" title="Undo the last change (Ctrl+Z)">UNDO</button>
+  <button data-act="redo" title="Redo (Ctrl+Shift+Z)">REDO</button>
+  <button data-act="reset" title="Revert every slot to stock (one slot: right-click it, or its ×)">RESET ALL<kbd>R</kbd></button>
+  <button data-act="copy" title="Copy the build with hex words">COPY<kbd>C</kbd></button>
+  <button data-act="import" title="Paste a Save Garage SGV2 vehicle share code: KyoWorks switches to that car and applies its build">IMPORT CODE<kbd>I</kbd></button>
+  <button data-act="export" title="Copy the build as a Save Garage SGV2 vehicle share code (no save is changed)">EXPORT CODE<kbd>X</kbd></button>
+  <button data-act="models" title="Import another model export (zip or folder)">CHANGE MODELS</button>
+  <button data-act="units" title="Units for sizes and offsets: metric (cm, m) or imperial (in)">METRIC</button>
+  <button data-act="help" title="Keyboard shortcuts, about KyoWorks, diagnostics">?</button>
+  <button data-act="browser" title="Open this page in your default browser (closing this window still stops KyoWorks)">OPEN IN BROWSER</button>
+  <button data-act="quit" title="Stop KyoWorks (the local server) and close the app">QUIT</button>
+  <span id="fps" hidden></span>
+</header>
+
+<aside id="left" aria-label="Slots">
+  <nav id="tabs" class="tabs" role="tablist"></nav>
+  <div id="slots" class="scroll"></div>
+</aside>
+
+<main id="view">
+  <div id="legend"><span id="crumb"></span><span id="info"></span><span class="grow"></span><span id="hoverinfo"></span></div>
+  <div id="stage">
+    <canvas id="gl" aria-label="3D view of the car"></canvas>
+    <div id="split" hidden><div class="bar"></div><span class="l">BEFORE</span><span class="r">AFTER</span></div>
+    <div id="photocard" hidden></div>
+    <div id="photobar" hidden><span class="t">PHOTO</span><span class="hint">DRAG TO ORBIT · SCROLL TO ZOOM</span><span class="msg num"></span><span class="grow"></span><button data-p="night">DAY<kbd>N</kbd></button><button data-p="card">SPEC CARD ON<kbd>S</kbd></button><button data-p="save">SAVE PNG<kbd>ENTER</kbd></button><button data-p="clip">CLIP 5 S<kbd>V</kbd></button><button data-p="exit">EXIT<kbd>ESC</kbd></button></div>
+  </div>
+</main>
+
+<aside id="right" aria-label="Options">
+  <div class="phead"><span id="opt-slot">OPTIONS</span><span id="counter" class="num"></span></div>
+  <div id="tour" hidden><div class="th"><span class="tn num"></span><button data-tour="next">NEXT</button><button data-tour="skip">SKIP</button></div><div class="tt"></div></div>
+  <div id="clip" hidden><span title="Import code from clipboard?">CODE ON CLIPBOARD</span><button data-clip="yes">IMPORT</button><button data-clip="no">NO</button></div>
+  <div id="upd" hidden><span class="ut">UPDATE AVAILABLE</span><button data-upd="install">INSTALL</button><button data-upd="later">LATER</button><button data-upd="skip">SKIP THIS VERSION</button></div>
+  <input id="search" type="search" placeholder="SEARCH  /" spellcheck="false" autocomplete="off" aria-label="Search options">
+  <div id="filters" hidden></div>
+  <div class="colhead"><span class="mk"></span><span class="ix">#</span><span class="nm">OPTION</span><span class="hx">HEX</span></div>
+  <div id="opts" class="scroll"></div>
+</aside>
+
+<section id="bottom" aria-label="Build log">
+  <nav id="btabs" class="tabs">
+    <button data-t="log">BUILD LOG <span class="num">0</span></button>
+    <button data-t="build">BUILD <span class="num">0</span></button>
+    <button data-t="words" hidden title="Dev: every word of the build, its slot and whether KyoWorks draws it">WORDS <span class="num">0</span></button>
+    <span id="keys"></span>
+  </nav>
+  <div id="log" class="scroll">
+    <table>
+      <colgroup><col style="width:80px"><col style="width:24px"><col style="width:120px"><col style="width:176px"><col><col style="width:104px"></colgroup>
+      <thead><tr><th>TIME</th><th></th><th>PART</th><th>SLOT</th><th>OPTION</th><th>HEX</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+</section>
+
+<section id="import" hidden aria-label="Import your models">
+  <div class="imp">
+    <div class="ihead"><span class="brand">KYOWORKS</span><span class="grow"></span><button data-imp="cancel" hidden>CANCEL<kbd>ESC</kbd></button><button data-imp="quit" title="Stop KyoWorks">QUIT</button></div>
+    <div class="ibody">
+      <div class="ititle">IMPORT YOUR MODELS</div>
+      <p class="lead">KyoWorks has no cars of its own. Point it at your own model export: the zip, or the folder you extracted it to.</p>
+      <div class="irow"><span class="k">NEEDS</span><span class="v mono">game.json, and &lt;name&gt;.glb + &lt;name&gt;.opts.json for each car</span></div>
+      <div class="irow"><span class="k">READ</span><span class="v">In place on this PC. Nothing is copied, bundled or uploaded.</span></div>
+      <div class="irow"><span class="k">REMEMBERED</span><span class="v">The path only, in app data. Change it later with CHANGE MODELS.</span></div>
+      <div class="ipick"><button data-imp="zip">CHOOSE ZIP</button><button data-imp="folder">CHOOSE FOLDER</button></div>
+      <div class="ipath"><span class="k">PATH</span><input id="imp-path" type="text" spellcheck="false" autocomplete="off" placeholder="OR TYPE / PASTE A PATH" aria-label="Path to the model zip or folder"><button data-imp="load">LOAD<kbd>ENTER</kbd></button></div>
+      <div id="imp-status" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section id="help" hidden aria-label="Help and about">
+  <div class="imp">
+    <div class="ihead"><span class="brand">KYOWORKS</span><button data-h="keys">SHORTCUTS</button><button data-h="about">ABOUT</button><span class="grow"></span><button data-h="close">CLOSE<kbd>ESC</kbd></button></div>
+    <div class="ibody scroll"></div>
+  </div>
+</section>
+
+<section id="stopped" hidden aria-label="KyoWorks stopped">
+  <div class="imp">
+    <div class="ihead"><span class="brand">KYOWORKS</span><span class="grow"></span></div>
+    <div class="ibody">
+      <div class="ititle">STOPPED</div>
+      <p class="lead">KyoWorks has quit. You can close this tab. Start KyoWorks again to keep building: your models stay remembered.</p>
+    </div>
+  </div>
+</section>
+
+<script type="module" src="kw_boot.js"></script>
+</body>
+</html>

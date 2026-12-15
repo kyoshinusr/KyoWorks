@@ -1,0 +1,318 @@
+{
+ "format": "saveflow-family/1",
+ "id": "wear",
+ "label": "Wear",
+ "order": 20,
+ "show": "has",
+ "note": "The car’s wear, one level per part (cmn_wearstate_*: clean, used, tarnished, worn, rusty), as the game itself writes it. A pick replaces that part’s level; \"All ...\" sets every part. The game may change wear again as the car is driven or washed. Experimental: not tested on a console.",
+ "about": "Names cracked with tools/gpu_crack on 2026-12-12 and joaat-checked (shop items also checked against their vehiclemod_ item); models from upstream Save Garage 1.59 studio data and engine/garagemods.py.",
+ "kinds": [
+  {
+   "kind": "wear_all",
+   "label": "Overall",
+   "options": [
+    {
+     "w": "008b11db",
+     "label": "Clean",
+     "internal": "cmn_wearstate_clean"
+    },
+    {
+     "w": "f3228b66",
+     "label": "Used",
+     "internal": "cmn_wearstate_used"
+    },
+    {
+     "w": "f57eab20",
+     "label": "Tarnished",
+     "internal": "cmn_wearstate_tarnished"
+    },
+    {
+     "w": "0e5af301",
+     "label": "Worn",
+     "internal": "cmn_wearstate_worn"
+    },
+    {
+     "w": "7af55e8b",
+     "label": "Rusty",
+     "internal": "cmn_wearstate_rusty"
+    }
+   ]
+  },
+  {
+   "kind": "wear_bodywork",
+   "label": "Bodywork",
+   "options": [
+    {
+     "w": "0baf33d1",
+     "label": "Clean",
+     "internal": "cmn_wearstate_bodywork_clean"
+    },
+    {
+     "w": "6f2fdc35",
+     "label": "Used",
+     "internal": "cmn_wearstate_bodywork_used"
+    },
+    {
+     "w": "bcae4d03",
+     "label": "Tarnished",
+     "internal": "cmn_wearstate_bodywork_tarnished"
+    },
+    {
+     "w": "dec53f71",
+     "label": "Worn",
+     "internal": "cmn_wearstate_bodywork_worn"
+    },
+    {
+     "w": "c69b18cd",
+     "label": "Rusty",
+     "internal": "cmn_wearstate_bodywork_rusty"
+    }
+   ]
+  },
+  {
+   "kind": "wear_engine",
+   "label": "Engine",
+   "options": [
+    {
+     "w": "f9c270bb",
+     "label": "Clean",
+     "internal": "cmn_wearstate_engine_clean"
+    },
+    {
+     "w": "73070847",
+     "label": "Used",
+     "internal": "cmn_wearstate_engine_used"
+    },
+    {
+     "w": "4cc73b1c",
+     "label": "Tarnished",
+     "internal": "cmn_wearstate_engine_tarnished"
+    },
+    {
+     "w": "1a082a9e",
+     "label": "Worn",
+     "internal": "cmn_wearstate_engine_worn"
+    },
+    {
+     "w": "0e5202d6",
+     "label": "Rusty",
+     "internal": "cmn_wearstate_engine_rusty"
+    }
+   ]
+  },
+  {
+   "kind": "wear_tires",
+   "label": "Tires",
+   "options": [
+    {
+     "w": "94dd81f3",
+     "label": "Clean",
+     "internal": "cmn_wearstate_tires_clean"
+    },
+    {
+     "w": "16f1ee64",
+     "label": "Used",
+     "internal": "cmn_wearstate_tires_used"
+    },
+    {
+     "w": "312fcc96",
+     "label": "Tarnished",
+     "internal": "cmn_wearstate_tires_tarnished"
+    },
+    {
+     "w": "00fce4ab",
+     "label": "Worn",
+     "internal": "cmn_wearstate_tires_worn"
+    },
+    {
+     "w": "a61bd29c",
+     "label": "Rusty",
+     "internal": "cmn_wearstate_tires_rusty"
+    }
+   ]
+  },
+  {
+   "kind": "wear_wheels",
+   "label": "Wheels",
+   "options": [
+    {
+     "w": "94b4b4bc",
+     "label": "Clean",
+     "internal": "cmn_wearstate_wheels_clean"
+    },
+    {
+     "w": "e04db9f2",
+     "label": "Used",
+     "internal": "cmn_wearstate_wheels_used"
+    },
+    {
+     "w": "7984f91e",
+     "label": "Tarnished",
+     "internal": "cmn_wearstate_wheels_tarnished"
+    },
+    {
+     "w": "1b4f4a9e",
+     "label": "Worn",
+     "internal": "cmn_wearstate_wheels_worn"
+    },
+    {
+     "w": "8ee67f1f",
+     "label": "Rusty",
+     "internal": "cmn_wearstate_wheels_rusty"
+    }
+   ]
+  },
+  {
+   "kind": "wear_interior",
+   "label": "Interior",
+   "options": [
+    {
+     "w": "1296d630",
+     "label": "Clean",
+     "internal": "cmn_wearstate_interior_clean"
+    },
+    {
+     "w": "2b2c47f5",
+     "label": "Used",
+     "internal": "cmn_wearstate_interior_used"
+    },
+    {
+     "w": "fa5a1089",
+     "label": "Tarnished",
+     "internal": "cmn_wearstate_interior_tarnished"
+    },
+    {
+     "w": "4f3402e4",
+     "label": "Worn",
+     "internal": "cmn_wearstate_interior_worn"
+    },
+    {
+     "w": "49ca24e4",
+     "label": "Rusty",
+     "internal": "cmn_wearstate_interior_rusty"
+    }
+   ]
+  },
+  {
+   "kind": "wear_exhaust",
+   "label": "Exhaust",
+   "options": [
+    {
+     "w": "1dfb7dd6",
+     "label": "Clean",
+     "internal": "cmn_wearstate_exhaust_clean"
+    },
+    {
+     "w": "9aa0f688",
+     "label": "Used",
+     "internal": "cmn_wearstate_exhaust_used"
+    },
+    {
+     "w": "477493a9",
+     "label": "Tarnished",
+     "internal": "cmn_wearstate_exhaust_tarnished"
+    },
+    {
+     "w": "c3598ea2",
+     "label": "Worn",
+     "internal": "cmn_wearstate_exhaust_worn"
+    },
+    {
+     "w": "78ac1836",
+     "label": "Rusty",
+     "internal": "cmn_wearstate_exhaust_rusty"
+    }
+   ]
+  },
+  {
+   "kind": "wear_truckbed",
+   "label": "Truck bed",
+   "options": [
+    {
+     "w": "e92e5577",
+     "label": "Tarnished",
+     "internal": "cmn_wearstate_truckbed_tarnished"
+    },
+    {
+     "w": "6a194335",
+     "label": "Worn",
+     "internal": "cmn_wearstate_truckbed_worn"
+    }
+   ]
+  }
+ ],
+ "presets": [
+  {
+   "id": "all_clean",
+   "label": "All clean",
+   "replace": true,
+   "words": [
+    "008b11db",
+    "0baf33d1",
+    "f9c270bb",
+    "94dd81f3",
+    "94b4b4bc",
+    "1296d630",
+    "1dfb7dd6"
+   ]
+  },
+  {
+   "id": "all_used",
+   "label": "All used",
+   "replace": true,
+   "words": [
+    "f3228b66",
+    "6f2fdc35",
+    "73070847",
+    "16f1ee64",
+    "e04db9f2",
+    "2b2c47f5",
+    "9aa0f688"
+   ]
+  },
+  {
+   "id": "all_tarnished",
+   "label": "All tarnished",
+   "replace": true,
+   "words": [
+    "f57eab20",
+    "bcae4d03",
+    "4cc73b1c",
+    "312fcc96",
+    "7984f91e",
+    "fa5a1089",
+    "477493a9",
+    "e92e5577"
+   ]
+  },
+  {
+   "id": "all_worn",
+   "label": "All worn",
+   "replace": true,
+   "words": [
+    "0e5af301",
+    "dec53f71",
+    "1a082a9e",
+    "00fce4ab",
+    "1b4f4a9e",
+    "4f3402e4",
+    "c3598ea2",
+    "6a194335"
+   ]
+  },
+  {
+   "id": "all_rusty",
+   "label": "All rusty",
+   "replace": true,
+   "words": [
+    "7af55e8b",
+    "c69b18cd",
+    "0e5202d6",
+    "a61bd29c",
+    "8ee67f1f",
+    "49ca24e4",
+    "78ac1836"
+   ]
+  }
+ ]
+}

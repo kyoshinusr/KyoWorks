@@ -1,0 +1,2645 @@
+{
+ "format": "saveflow-family/1",
+ "id": "fitment",
+ "label": "Fitment",
+ "order": 30,
+ "note": "Wheel fitment steps (cmn_statmod_*): − narrower, smaller or less, + wider, bigger or more. None is a shop part: a pick swaps the word in, forced. Camber +1 and spacing +1 were tested in the Drift kit; the rest are untested. The shop’s own rim size stays in the mod editor.",
+ "about": "Names cracked with tools/gpu_crack on 2026-12-12 and joaat-checked (shop items also checked against their vehiclemod_ item); models from upstream Save Garage 1.59 studio data and engine/garagemods.py. Extended 2026-12-14 with the full step ranges from the car hash discovery (build_out/research/HASHES.md; untested): '(extreme)' marks a step outside the shop range (the family's earlier steps, upstream shop lists and saves, with 0).",
+ "kinds": [
+  {
+   "kind": "wheel_spacing",
+   "label": "Wheel spacing",
+   "options": [
+    {
+     "w": "ada63d72",
+     "label": "−8 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_decrease_08",
+     "note": "joaat(cmn_statmod_wheel_spacing_decrease_08)==ada63d72. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 16 of 183 model-pack cars. Extreme: outside the shop range −2..+10 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "7bd059c7",
+     "label": "−7 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_decrease_07",
+     "note": "joaat(cmn_statmod_wheel_spacing_decrease_07)==7bd059c7. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 16 of 183 model-pack cars. Extreme: outside the shop range −2..+10 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "b3f24a0a",
+     "label": "−6 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_decrease_06",
+     "note": "joaat(cmn_statmod_wheel_spacing_decrease_06)==b3f24a0a. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 16 of 183 model-pack cars. Extreme: outside the shop range −2..+10 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "c2306686",
+     "label": "−5 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_decrease_05",
+     "note": "joaat(cmn_statmod_wheel_spacing_decrease_05)==c2306686. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 16 of 183 model-pack cars. Extreme: outside the shop range −2..+10 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "dcb69b82",
+     "label": "−4 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_decrease_04",
+     "note": "joaat(cmn_statmod_wheel_spacing_decrease_04)==dcb69b82. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 16 of 183 model-pack cars. Extreme: outside the shop range −2..+10 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "e9fcb60e",
+     "label": "−3 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_decrease_03",
+     "note": "joaat(cmn_statmod_wheel_spacing_decrease_03)==e9fcb60e. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 16 of 183 model-pack cars. Extreme: outside the shop range −2..+10 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "1f6b20f2",
+     "label": "−2",
+     "internal": "cmn_statmod_wheel_spacing_decrease_02"
+    },
+    {
+     "w": "0dbdfd90",
+     "label": "−1",
+     "internal": "cmn_statmod_wheel_spacing_decrease_01"
+    },
+    {
+     "w": "3356e64f",
+     "label": "+1",
+     "models": [
+      "tailgater2"
+     ],
+     "internal": "cmn_statmod_wheel_spacing_increase_01",
+     "tested": "Tested on the Xbox (12 Dec 2026) in the Drift kit on the Iota GT3 65W."
+    },
+    {
+     "w": "1c80385e",
+     "label": "+2",
+     "models": [
+      "blazer4",
+      "sentinelclassic2"
+     ],
+     "internal": "cmn_statmod_wheel_spacing_increase_02"
+    },
+    {
+     "w": "2e3edbdb",
+     "label": "+3",
+     "models": [
+      "futo"
+     ],
+     "internal": "cmn_statmod_wheel_spacing_increase_03"
+    },
+    {
+     "w": "f7fdef5a",
+     "label": "+4",
+     "models": [
+      "riata",
+      "slamvan"
+     ],
+     "internal": "cmn_statmod_wheel_spacing_increase_04"
+    },
+    {
+     "w": "01a0029e",
+     "label": "+5",
+     "models": [
+      "bison1800"
+     ],
+     "internal": "cmn_statmod_wheel_spacing_increase_05"
+    },
+    {
+     "w": "d590aa80",
+     "label": "+6",
+     "models": [
+      "crawler"
+     ],
+     "internal": "cmn_statmod_wheel_spacing_increase_06"
+    },
+    {
+     "w": "e75b4e15",
+     "label": "+7",
+     "internal": "cmn_statmod_wheel_spacing_increase_07",
+     "note": "joaat(cmn_statmod_wheel_spacing_increase_07)==e75b4e15. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 16 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "a904d169",
+     "label": "+8",
+     "models": [
+      "slamvan"
+     ],
+     "internal": "cmn_statmod_wheel_spacing_increase_08"
+    },
+    {
+     "w": "baba74d4",
+     "label": "+9",
+     "internal": "cmn_statmod_wheel_spacing_increase_09"
+    },
+    {
+     "w": "4e3e1521",
+     "label": "+10",
+     "models": [
+      "rancher"
+     ],
+     "internal": "cmn_statmod_wheel_spacing_increase_10"
+    },
+    {
+     "w": "bcc77232",
+     "label": "+11 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_increase_11",
+     "note": "joaat(cmn_statmod_wheel_spacing_increase_11)==bcc77232. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 16 of 183 model-pack cars. Extreme: outside the shop range −2..+10 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "7b19eed8",
+     "label": "+12 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_increase_12",
+     "note": "joaat(cmn_statmod_wheel_spacing_increase_12)==7b19eed8. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 16 of 183 model-pack cars. Extreme: outside the shop range −2..+10 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "69694b77",
+     "label": "+13 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_increase_13",
+     "note": "joaat(cmn_statmod_wheel_spacing_increase_13)==69694b77. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 16 of 183 model-pack cars. Extreme: outside the shop range −2..+10 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "81d3fc48",
+     "label": "+14 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_increase_14",
+     "note": "joaat(cmn_statmod_wheel_spacing_increase_14)==81d3fc48. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 16 of 183 model-pack cars. Extreme: outside the shop range −2..+10 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "670046a1",
+     "label": "+15 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_increase_15",
+     "note": "joaat(cmn_statmod_wheel_spacing_increase_15)==670046a1. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 16 of 183 model-pack cars. Extreme: outside the shop range −2..+10 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "1cca3236",
+     "label": "+16 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_increase_16",
+     "note": "joaat(cmn_statmod_wheel_spacing_increase_16)==1cca3236. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 16 of 183 model-pack cars. Extreme: outside the shop range −2..+10 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "12731d88",
+     "label": "+17 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_increase_17",
+     "note": "joaat(cmn_statmod_wheel_spacing_increase_17)==12731d88. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 16 of 183 model-pack cars. Extreme: outside the shop range −2..+10 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "ca880db3",
+     "label": "+18 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_increase_18",
+     "note": "joaat(cmn_statmod_wheel_spacing_increase_18)==ca880db3. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 16 of 183 model-pack cars. Extreme: outside the shop range −2..+10 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "38376910",
+     "label": "+19 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_increase_19",
+     "note": "joaat(cmn_statmod_wheel_spacing_increase_19)==38376910. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 16 of 183 model-pack cars. Extreme: outside the shop range −2..+10 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "65564439",
+     "label": "+20 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_increase_20",
+     "note": "joaat(cmn_statmod_wheel_spacing_increase_20)==65564439. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 16 of 183 model-pack cars. Extreme: outside the shop range −2..+10 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "538fa0ac",
+     "label": "+21 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_increase_21",
+     "note": "joaat(cmn_statmod_wheel_spacing_increase_21)==538fa0ac. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 16 of 183 model-pack cars. Extreme: outside the shop range −2..+10 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "1b91b0b1",
+     "label": "+22 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_increase_22",
+     "note": "joaat(cmn_statmod_wheel_spacing_increase_22)==1b91b0b1. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 16 of 183 model-pack cars. Extreme: outside the shop range −2..+10 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "12bf9f0d",
+     "label": "+23 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_increase_23",
+     "note": "joaat(cmn_statmod_wheel_spacing_increase_23)==12bf9f0d. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 16 of 183 model-pack cars. Extreme: outside the shop range −2..+10 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "38fd6b88",
+     "label": "+24 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_increase_24",
+     "note": "joaat(cmn_statmod_wheel_spacing_increase_24)==38fd6b88. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 16 of 183 model-pack cars. Extreme: outside the shop range −2..+10 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "2e445616",
+     "label": "+25 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_increase_25",
+     "note": "joaat(cmn_statmod_wheel_spacing_increase_25)==2e445616. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 16 of 183 model-pack cars. Extreme: outside the shop range −2..+10 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "33d6e137",
+     "label": "+26 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_increase_26",
+     "note": "joaat(cmn_statmod_wheel_spacing_increase_26)==33d6e137. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 16 of 183 model-pack cars. Extreme: outside the shop range −2..+10 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "24a842da",
+     "label": "+27 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_increase_27",
+     "note": "joaat(cmn_statmod_wheel_spacing_increase_27)==24a842da. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 16 of 183 model-pack cars. Extreme: outside the shop range −2..+10 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "ef53d832",
+     "label": "+28 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_increase_28",
+     "note": "joaat(cmn_statmod_wheel_spacing_increase_28)==ef53d832. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 16 of 183 model-pack cars. Extreme: outside the shop range −2..+10 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "c6028590",
+     "label": "+29 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_increase_29",
+     "note": "joaat(cmn_statmod_wheel_spacing_increase_29)==c6028590. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 16 of 183 model-pack cars. Extreme: outside the shop range −2..+10 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "398b6da8",
+     "label": "+30 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_increase_30",
+     "note": "joaat(cmn_statmod_wheel_spacing_increase_30)==398b6da8. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 16 of 183 model-pack cars. Extreme: outside the shop range −2..+10 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "wheel_spacing_front",
+   "label": "Wheel spacing, front",
+   "options": [
+    {
+     "w": "72d4838b",
+     "label": "−8 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_front_decrease_08",
+     "note": "joaat(cmn_statmod_wheel_spacing_front_decrease_08)==72d4838b. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Extreme: outside the shop range −4..+7 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "a133e049",
+     "label": "−7 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_front_decrease_07",
+     "note": "joaat(cmn_statmod_wheel_spacing_front_decrease_07)==a133e049. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Extreme: outside the shop range −4..+7 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "937144c4",
+     "label": "−6 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_front_decrease_06",
+     "note": "joaat(cmn_statmod_wheel_spacing_front_decrease_06)==937144c4. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Extreme: outside the shop range −4..+7 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "c5e0a9a2",
+     "label": "−5 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_front_decrease_05",
+     "note": "joaat(cmn_statmod_wheel_spacing_front_decrease_05)==c5e0a9a2. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Extreme: outside the shop range −4..+7 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "4ecb3b89",
+     "label": "−4",
+     "internal": "cmn_statmod_wheel_spacing_front_decrease_04"
+    },
+    {
+     "w": "1c2bd64b",
+     "label": "−3",
+     "internal": "cmn_statmod_wheel_spacing_front_decrease_03",
+     "note": "joaat(cmn_statmod_wheel_spacing_front_decrease_03)==1c2bd64b. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "526ec2d0",
+     "label": "−2",
+     "internal": "cmn_statmod_wheel_spacing_front_decrease_02"
+    },
+    {
+     "w": "3fb69d60",
+     "label": "−1",
+     "internal": "cmn_statmod_wheel_spacing_front_decrease_01"
+    },
+    {
+     "w": "28204ed3",
+     "label": "+1",
+     "internal": "cmn_statmod_wheel_spacing_front_increase_01"
+    },
+    {
+     "w": "70895fa8",
+     "label": "+2",
+     "models": [
+      "hustler",
+      "jugular",
+      "schafter3"
+     ],
+     "internal": "cmn_statmod_wheel_spacing_front_increase_02"
+    },
+    {
+     "w": "7d32f8fb",
+     "label": "+3",
+     "models": [
+      "walton",
+      "xls"
+     ],
+     "internal": "cmn_statmod_wheel_spacing_front_increase_03"
+    },
+    {
+     "w": "4b6c956f",
+     "label": "+4",
+     "models": [
+      "bison3800"
+     ],
+     "internal": "cmn_statmod_wheel_spacing_front_increase_04"
+    },
+    {
+     "w": "59753180",
+     "label": "+5",
+     "internal": "cmn_statmod_wheel_spacing_front_increase_05",
+     "note": "joaat(cmn_statmod_wheel_spacing_front_increase_05)==59753180. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "a588c9a6",
+     "label": "+6",
+     "models": [
+      "hermes"
+     ],
+     "internal": "cmn_statmod_wheel_spacing_front_increase_06"
+    },
+    {
+     "w": "b61c6acd",
+     "label": "+7",
+     "models": [
+      "bison3800"
+     ],
+     "internal": "cmn_statmod_wheel_spacing_front_increase_07"
+    },
+    {
+     "w": "84620759",
+     "label": "+8 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_front_increase_08",
+     "note": "joaat(cmn_statmod_wheel_spacing_front_increase_08)==84620759. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Extreme: outside the shop range −4..+7 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "92b0a3f6",
+     "label": "+9 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_front_increase_09",
+     "note": "joaat(cmn_statmod_wheel_spacing_front_increase_09)==92b0a3f6. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Extreme: outside the shop range −4..+7 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "0f7c9cb4",
+     "label": "+10 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_front_increase_10",
+     "note": "joaat(cmn_statmod_wheel_spacing_front_increase_10)==0f7c9cb4. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Extreme: outside the shop range −4..+7 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "20bf3f39",
+     "label": "+11 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_front_increase_11",
+     "note": "joaat(cmn_statmod_wheel_spacing_front_increase_11)==20bf3f39. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Extreme: outside the shop range −4..+7 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "eb01d3bf",
+     "label": "+12 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_front_increase_12",
+     "note": "joaat(cmn_statmod_wheel_spacing_front_increase_12)==eb01d3bf. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Extreme: outside the shop range −4..+7 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "fc3b7632",
+     "label": "+13 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_front_increase_13",
+     "note": "joaat(cmn_statmod_wheel_spacing_front_increase_13)==fc3b7632. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Extreme: outside the shop range −4..+7 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "58502e5e",
+     "label": "+14 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_front_increase_14",
+     "note": "joaat(cmn_statmod_wheel_spacing_front_increase_14)==58502e5e. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Extreme: outside the shop range −4..+7 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "21adc11a",
+     "label": "+15 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_front_increase_15",
+     "note": "joaat(cmn_statmod_wheel_spacing_front_increase_15)==21adc11a. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Extreme: outside the shop range −4..+7 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "33eb6595",
+     "label": "+16 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_front_increase_16",
+     "note": "joaat(cmn_statmod_wheel_spacing_front_increase_16)==33eb6595. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Extreme: outside the shop range −4..+7 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "1d243807",
+     "label": "+17 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_front_increase_17",
+     "note": "joaat(cmn_statmod_wheel_spacing_front_increase_17)==1d243807. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Extreme: outside the shop range −4..+7 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "99363029",
+     "label": "+18 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_front_increase_18",
+     "note": "joaat(cmn_statmod_wheel_spacing_front_increase_18)==99363029. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Extreme: outside the shop range −4..+7 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "6b67548c",
+     "label": "+19 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_front_increase_19",
+     "note": "joaat(cmn_statmod_wheel_spacing_front_increase_19)==6b67548c. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Extreme: outside the shop range −4..+7 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "71756201",
+     "label": "+20 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_front_increase_20",
+     "note": "joaat(cmn_statmod_wheel_spacing_front_increase_20)==71756201. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Extreme: outside the shop range −4..+7 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "63c1c69a",
+     "label": "+21 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_front_increase_21",
+     "note": "joaat(cmn_statmod_wheel_spacing_front_increase_21)==63c1c69a. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Extreme: outside the shop range −4..+7 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "c8208f5a",
+     "label": "+22 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_front_increase_22",
+     "note": "joaat(cmn_statmod_wheel_spacing_front_increase_22)==c8208f5a. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Extreme: outside the shop range −4..+7 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "a9f052fa",
+     "label": "+23 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_front_increase_23",
+     "note": "joaat(cmn_statmod_wheel_spacing_front_increase_23)==a9f052fa. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Extreme: outside the shop range −4..+7 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "9aa2b45f",
+     "label": "+24 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_front_increase_24",
+     "note": "joaat(cmn_statmod_wheel_spacing_front_increase_24)==9aa2b45f. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Extreme: outside the shop range −4..+7 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "8e719bfd",
+     "label": "+25 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_front_increase_25",
+     "note": "joaat(cmn_statmod_wheel_spacing_front_increase_25)==8e719bfd. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Extreme: outside the shop range −4..+7 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "00978047",
+     "label": "+26 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_front_increase_26",
+     "note": "joaat(cmn_statmod_wheel_spacing_front_increase_26)==00978047. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Extreme: outside the shop range −4..+7 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "f29be450",
+     "label": "+27 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_front_increase_27",
+     "note": "joaat(cmn_statmod_wheel_spacing_front_increase_27)==f29be450. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Extreme: outside the shop range −4..+7 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "e549c9ac",
+     "label": "+28 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_front_increase_28",
+     "note": "joaat(cmn_statmod_wheel_spacing_front_increase_28)==e549c9ac. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Extreme: outside the shop range −4..+7 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "d71b2d4f",
+     "label": "+29 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_front_increase_29",
+     "note": "joaat(cmn_statmod_wheel_spacing_front_increase_29)==d71b2d4f. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Extreme: outside the shop range −4..+7 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "2b065620",
+     "label": "+30 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_front_increase_30",
+     "note": "joaat(cmn_statmod_wheel_spacing_front_increase_30)==2b065620. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Extreme: outside the shop range −4..+7 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "wheel_spacing_rear",
+   "label": "Wheel spacing, rear",
+   "options": [
+    {
+     "w": "addf454e",
+     "label": "−8",
+     "models": [
+      "bison3800"
+     ],
+     "internal": "cmn_statmod_wheel_spacing_rear_decrease_08"
+    },
+    {
+     "w": "ff4ae824",
+     "label": "−7",
+     "internal": "cmn_statmod_wheel_spacing_rear_decrease_07",
+     "note": "joaat(cmn_statmod_wheel_spacing_rear_decrease_07)==ff4ae824. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 17 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "91908cb1",
+     "label": "−6",
+     "internal": "cmn_statmod_wheel_spacing_rear_decrease_06"
+    },
+    {
+     "w": "79f3dd90",
+     "label": "−5",
+     "models": [
+      "cheetah2"
+     ],
+     "internal": "cmn_statmod_wheel_spacing_rear_decrease_05"
+    },
+    {
+     "w": "67363815",
+     "label": "−4",
+     "models": [
+      "infernus2"
+     ],
+     "internal": "cmn_statmod_wheel_spacing_rear_decrease_04"
+    },
+    {
+     "w": "158694b7",
+     "label": "−3",
+     "internal": "cmn_statmod_wheel_spacing_rear_decrease_03"
+    },
+    {
+     "w": "8344f032",
+     "label": "−2",
+     "models": [
+      "cometretro"
+     ],
+     "internal": "cmn_statmod_wheel_spacing_rear_decrease_02"
+    },
+    {
+     "w": "33224fee",
+     "label": "−1",
+     "models": [
+      "gauntlet5",
+      "jugular"
+     ],
+     "internal": "cmn_statmod_wheel_spacing_rear_decrease_01"
+    },
+    {
+     "w": "66b2cf93",
+     "label": "+1",
+     "internal": "cmn_statmod_wheel_spacing_rear_increase_01"
+    },
+    {
+     "w": "991c3465",
+     "label": "+2",
+     "models": [
+      "xls"
+     ],
+     "internal": "cmn_statmod_wheel_spacing_rear_increase_02"
+    },
+    {
+     "w": "447d8b29",
+     "label": "+3",
+     "models": [
+      "jugular"
+     ],
+     "internal": "cmn_statmod_wheel_spacing_rear_increase_03"
+    },
+    {
+     "w": "76af6f8c",
+     "label": "+4",
+     "internal": "cmn_statmod_wheel_spacing_rear_increase_04"
+    },
+    {
+     "w": "1fcbc1c6",
+     "label": "+5",
+     "models": [
+      "hustler"
+     ],
+     "internal": "cmn_statmod_wheel_spacing_rear_increase_05"
+    },
+    {
+     "w": "5212a653",
+     "label": "+6",
+     "internal": "cmn_statmod_wheel_spacing_rear_increase_06"
+    },
+    {
+     "w": "3923f472",
+     "label": "+7",
+     "models": [
+      "walton"
+     ],
+     "internal": "cmn_statmod_wheel_spacing_rear_increase_07"
+    },
+    {
+     "w": "2b39d89e",
+     "label": "+8",
+     "internal": "cmn_statmod_wheel_spacing_rear_increase_08",
+     "note": "joaat(cmn_statmod_wheel_spacing_rear_increase_08)==2b39d89e. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 17 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "14d62bd7",
+     "label": "+9",
+     "internal": "cmn_statmod_wheel_spacing_rear_increase_09",
+     "note": "joaat(cmn_statmod_wheel_spacing_rear_increase_09)==14d62bd7. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 17 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "1ea9b9a2",
+     "label": "+10",
+     "internal": "cmn_statmod_wheel_spacing_rear_increase_10",
+     "note": "joaat(cmn_statmod_wheel_spacing_rear_increase_10)==1ea9b9a2. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 17 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "99f5309b",
+     "label": "+11",
+     "internal": "cmn_statmod_wheel_spacing_rear_increase_11",
+     "note": "joaat(cmn_statmod_wheel_spacing_rear_increase_11)==99f5309b. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 17 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "8f3c1b29",
+     "label": "+12",
+     "internal": "cmn_statmod_wheel_spacing_rear_increase_12"
+    },
+    {
+     "w": "be0df8cc",
+     "label": "+13 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_rear_increase_13",
+     "note": "joaat(cmn_statmod_wheel_spacing_rear_increase_13)==be0df8cc. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 17 of 183 model-pack cars. Extreme: outside the shop range −8..+12 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "a3bfc430",
+     "label": "+14 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_rear_increase_14",
+     "note": "joaat(cmn_statmod_wheel_spacing_rear_increase_14)==a3bfc430. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 17 of 183 model-pack cars. Extreme: outside the shop range −8..+12 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "c4de8661",
+     "label": "+15 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_rear_increase_15",
+     "note": "joaat(cmn_statmod_wheel_spacing_rear_increase_15)==c4de8661. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 17 of 183 model-pack cars. Extreme: outside the shop range −8..+12 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "decaba39",
+     "label": "+16 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_rear_increase_16",
+     "note": "joaat(cmn_statmod_wheel_spacing_rear_increase_16)==decaba39. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 17 of 183 model-pack cars. Extreme: outside the shop range −8..+12 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "e27dc19f",
+     "label": "+17 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_rear_increase_17",
+     "note": "joaat(cmn_statmod_wheel_spacing_rear_increase_17)==e27dc19f. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 17 of 183 model-pack cars. Extreme: outside the shop range −8..+12 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "f43e6520",
+     "label": "+18 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_rear_increase_18",
+     "note": "joaat(cmn_statmod_wheel_spacing_rear_increase_18)==f43e6520. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 17 of 183 model-pack cars. Extreme: outside the shop range −8..+12 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "8be91477",
+     "label": "+19 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_rear_increase_19",
+     "note": "joaat(cmn_statmod_wheel_spacing_rear_increase_19)==8be91477. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 17 of 183 model-pack cars. Extreme: outside the shop range −8..+12 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "c1397dc3",
+     "label": "+20 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_rear_increase_20",
+     "note": "joaat(cmn_statmod_wheel_spacing_rear_increase_20)==c1397dc3. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 17 of 183 model-pack cars. Extreme: outside the shop range −8..+12 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "8a621015",
+     "label": "+21 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_rear_increase_21",
+     "note": "joaat(cmn_statmod_wheel_spacing_rear_increase_21)==8a621015. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 17 of 183 model-pack cars. Extreme: outside the shop range −8..+12 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "9ca3b498",
+     "label": "+22 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_rear_increase_22",
+     "note": "joaat(cmn_statmod_wheel_spacing_rear_increase_22)==9ca3b498. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 17 of 183 model-pack cars. Extreme: outside the shop range −8..+12 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "5fa63ab6",
+     "label": "+23 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_rear_increase_23",
+     "note": "joaat(cmn_statmod_wheel_spacing_rear_increase_23)==5fa63ab6. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 17 of 183 model-pack cars. Extreme: outside the shop range −8..+12 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "b15d5e23",
+     "label": "+24 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_rear_increase_24",
+     "note": "joaat(cmn_statmod_wheel_spacing_rear_increase_24)==b15d5e23. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 17 of 183 model-pack cars. Extreme: outside the shop range −8..+12 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "ba8a707d",
+     "label": "+25 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_rear_increase_25",
+     "note": "joaat(cmn_statmod_wheel_spacing_rear_increase_25)==ba8a707d. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 17 of 183 model-pack cars. Extreme: outside the shop range −8..+12 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "8e4797f8",
+     "label": "+26 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_rear_increase_26",
+     "note": "joaat(cmn_statmod_wheel_spacing_rear_increase_26)==8e4797f8. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 17 of 183 model-pack cars. Extreme: outside the shop range −8..+12 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "169ea8a8",
+     "label": "+27 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_rear_increase_27",
+     "note": "joaat(cmn_statmod_wheel_spacing_rear_increase_27)==169ea8a8. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 17 of 183 model-pack cars. Extreme: outside the shop range −8..+12 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "6851cc0d",
+     "label": "+28 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_rear_increase_28",
+     "note": "joaat(cmn_statmod_wheel_spacing_rear_increase_28)==6851cc0d. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 17 of 183 model-pack cars. Extreme: outside the shop range −8..+12 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "756ce643",
+     "label": "+29 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_rear_increase_29",
+     "note": "joaat(cmn_statmod_wheel_spacing_rear_increase_29)==756ce643. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 17 of 183 model-pack cars. Extreme: outside the shop range −8..+12 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "ca2612dc",
+     "label": "+30 (extreme)",
+     "internal": "cmn_statmod_wheel_spacing_rear_increase_30",
+     "note": "joaat(cmn_statmod_wheel_spacing_rear_increase_30)==ca2612dc. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 17 of 183 model-pack cars. Extreme: outside the shop range −8..+12 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "wheel_camber",
+   "label": "Camber",
+   "options": [
+    {
+     "w": "08d6215a",
+     "label": "−10 (extreme)",
+     "internal": "cmn_statmod_wheel_camber_decrease_10",
+     "note": "joaat(cmn_statmod_wheel_camber_decrease_10)==08d6215a. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 9 of 183 model-pack cars. Extreme: outside the shop range −2..+3 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "e84dcf32",
+     "label": "−9 (extreme)",
+     "internal": "cmn_statmod_wheel_camber_decrease_09",
+     "note": "joaat(cmn_statmod_wheel_camber_decrease_09)==e84dcf32. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 9 of 183 model-pack cars. Extreme: outside the shop range −2..+3 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "f6936bbd",
+     "label": "−8 (extreme)",
+     "internal": "cmn_statmod_wheel_camber_decrease_08",
+     "note": "joaat(cmn_statmod_wheel_camber_decrease_08)==f6936bbd. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 9 of 183 model-pack cars. Extreme: outside the shop range −2..+3 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "1bd4b63f",
+     "label": "−7 (extreme)",
+     "internal": "cmn_statmod_wheel_camber_decrease_07",
+     "note": "joaat(cmn_statmod_wheel_camber_decrease_07)==1bd4b63f. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 9 of 183 model-pack cars. Extreme: outside the shop range −2..+3 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "2fd3de3d",
+     "label": "−6 (extreme)",
+     "internal": "cmn_statmod_wheel_camber_decrease_06",
+     "note": "joaat(cmn_statmod_wheel_camber_decrease_06)==2fd3de3d. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 9 of 183 model-pack cars. Extreme: outside the shop range −2..+3 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "3e057aa0",
+     "label": "−5 (extreme)",
+     "internal": "cmn_statmod_wheel_camber_decrease_05",
+     "note": "joaat(cmn_statmod_wheel_camber_decrease_05)==3e057aa0. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 9 of 183 model-pack cars. Extreme: outside the shop range −2..+3 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "434f8534",
+     "label": "−4 (extreme)",
+     "internal": "cmn_statmod_wheel_camber_decrease_04",
+     "note": "joaat(cmn_statmod_wheel_camber_decrease_04)==434f8534. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 9 of 183 model-pack cars. Extreme: outside the shop range −2..+3 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "50da2049",
+     "label": "−3 (extreme)",
+     "internal": "cmn_statmod_wheel_camber_decrease_03",
+     "note": "joaat(cmn_statmod_wheel_camber_decrease_03)==50da2049. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 9 of 183 model-pack cars. Extreme: outside the shop range −2..+3 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "64d74843",
+     "label": "−2",
+     "internal": "cmn_statmod_wheel_camber_decrease_02"
+    },
+    {
+     "w": "8b0e94b1",
+     "label": "−1",
+     "models": [
+      "sentinelclassic2"
+     ],
+     "internal": "cmn_statmod_wheel_camber_decrease_01"
+    },
+    {
+     "w": "887d28e8",
+     "label": "0",
+     "internal": "cmn_statmod_wheel_camber_increase_00"
+    },
+    {
+     "w": "9b50ce8f",
+     "label": "+1",
+     "internal": "cmn_statmod_wheel_camber_increase_01",
+     "tested": "Tested on the Xbox (12 Dec 2026) in the Drift kit on the Iota GT3 65W."
+    },
+    {
+     "w": "ae01f3f1",
+     "label": "+2",
+     "models": [
+      "walton"
+     ],
+     "internal": "cmn_statmod_wheel_camber_increase_02"
+    },
+    {
+     "w": "a16cdac3",
+     "label": "+3",
+     "internal": "cmn_statmod_wheel_camber_increase_03"
+    },
+    {
+     "w": "b0b2794e",
+     "label": "+4 (extreme)",
+     "internal": "cmn_statmod_wheel_camber_increase_04",
+     "note": "joaat(cmn_statmod_wheel_camber_increase_04)==b0b2794e. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 9 of 183 model-pack cars. Extreme: outside the shop range −2..+3 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "42dd1da9",
+     "label": "+5 (extreme)",
+     "internal": "cmn_statmod_wheel_camber_increase_05",
+     "note": "joaat(cmn_statmod_wheel_camber_increase_05)==42dd1da9. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 9 of 183 model-pack cars. Extreme: outside the shop range −2..+3 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "541e402b",
+     "label": "+6 (extreme)",
+     "internal": "cmn_statmod_wheel_camber_increase_06",
+     "note": "joaat(cmn_statmod_wheel_camber_increase_06)==541e402b. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 9 of 183 model-pack cars. Extreme: outside the shop range −2..+3 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "68116811",
+     "label": "+7 (extreme)",
+     "internal": "cmn_statmod_wheel_camber_increase_07",
+     "note": "joaat(cmn_statmod_wheel_camber_increase_07)==68116811. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 9 of 183 model-pack cars. Extreme: outside the shop range −2..+3 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "fa4a0c84",
+     "label": "+8 (extreme)",
+     "internal": "cmn_statmod_wheel_camber_increase_08",
+     "note": "joaat(cmn_statmod_wheel_camber_increase_08)==fa4a0c84. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 9 of 183 model-pack cars. Extreme: outside the shop range −2..+3 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "0d943318",
+     "label": "+9 (extreme)",
+     "internal": "cmn_statmod_wheel_camber_increase_09",
+     "note": "joaat(cmn_statmod_wheel_camber_increase_09)==0d943318. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 9 of 183 model-pack cars. Extreme: outside the shop range −2..+3 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "73459da6",
+     "label": "+10 (extreme)",
+     "internal": "cmn_statmod_wheel_camber_increase_10",
+     "note": "joaat(cmn_statmod_wheel_camber_increase_10)==73459da6. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 9 of 183 model-pack cars. Extreme: outside the shop range −2..+3 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "wheel_camber_front",
+   "label": "Camber, front",
+   "options": [
+    {
+     "w": "b829f506",
+     "label": "−10 (extreme)",
+     "internal": "cmn_statmod_wheel_camber_front_decrease_10",
+     "note": "joaat(cmn_statmod_wheel_camber_front_decrease_10)==b829f506. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 17 of 183 model-pack cars. Extreme: outside the shop range −3..+5 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "eb3d5e74",
+     "label": "−9 (extreme)",
+     "internal": "cmn_statmod_wheel_camber_front_decrease_09",
+     "note": "joaat(cmn_statmod_wheel_camber_front_decrease_09)==eb3d5e74. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 17 of 183 model-pack cars. Extreme: outside the shop range −3..+5 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "35eaf3ce",
+     "label": "−8 (extreme)",
+     "internal": "cmn_statmod_wheel_camber_front_decrease_08",
+     "note": "joaat(cmn_statmod_wheel_camber_front_decrease_08)==35eaf3ce. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 17 of 183 model-pack cars. Extreme: outside the shop range −3..+5 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "c7a8974b",
+     "label": "−7 (extreme)",
+     "internal": "cmn_statmod_wheel_camber_front_decrease_07",
+     "note": "joaat(cmn_statmod_wheel_camber_front_decrease_07)==c7a8974b. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 17 of 183 model-pack cars. Extreme: outside the shop range −3..+5 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "127f2cf7",
+     "label": "−6 (extreme)",
+     "internal": "cmn_statmod_wheel_camber_front_decrease_06",
+     "note": "joaat(cmn_statmod_wheel_camber_front_decrease_06)==127f2cf7. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 17 of 183 model-pack cars. Extreme: outside the shop range −3..+5 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "24c45181",
+     "label": "−5 (extreme)",
+     "internal": "cmn_statmod_wheel_camber_front_decrease_05",
+     "note": "joaat(cmn_statmod_wheel_camber_front_decrease_05)==24c45181. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 17 of 183 model-pack cars. Extreme: outside the shop range −3..+5 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "6ecc6590",
+     "label": "−4 (extreme)",
+     "internal": "cmn_statmod_wheel_camber_front_decrease_04",
+     "note": "joaat(cmn_statmod_wheel_camber_front_decrease_04)==6ecc6590. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 17 of 183 model-pack cars. Extreme: outside the shop range −3..+5 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "01058a04",
+     "label": "−3",
+     "models": [
+      "blazer4"
+     ],
+     "internal": "cmn_statmod_wheel_camber_front_decrease_03"
+    },
+    {
+     "w": "4bba9f6d",
+     "label": "−2",
+     "internal": "cmn_statmod_wheel_camber_front_decrease_02",
+     "note": "joaat(cmn_statmod_wheel_camber_front_decrease_02)==4bba9f6d. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 17 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "5debc3cf",
+     "label": "−1",
+     "internal": "cmn_statmod_wheel_camber_front_decrease_01"
+    },
+    {
+     "w": "a0d4a297",
+     "label": "0",
+     "internal": "cmn_statmod_wheel_camber_front_increase_00",
+     "note": "joaat(cmn_statmod_wheel_camber_front_increase_00)==a0d4a297. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 17 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "75dacca4",
+     "label": "+1",
+     "internal": "cmn_statmod_wheel_camber_front_increase_01"
+    },
+    {
+     "w": "851d6b29",
+     "label": "+2",
+     "internal": "cmn_statmod_wheel_camber_front_increase_02"
+    },
+    {
+     "w": "620424fb",
+     "label": "+3",
+     "internal": "cmn_statmod_wheel_camber_front_increase_03"
+    },
+    {
+     "w": "6fc5c07e",
+     "label": "+4",
+     "internal": "cmn_statmod_wheel_camber_front_increase_04"
+    },
+    {
+     "w": "46506d94",
+     "label": "+5",
+     "internal": "cmn_statmod_wheel_camber_front_increase_05"
+    },
+    {
+     "w": "54070901",
+     "label": "+6 (extreme)",
+     "internal": "cmn_statmod_wheel_camber_front_increase_06",
+     "note": "joaat(cmn_statmod_wheel_camber_front_increase_06)==54070901. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 17 of 183 model-pack cars. Extreme: outside the shop range −3..+5 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "180a9109",
+     "label": "+7 (extreme)",
+     "internal": "cmn_statmod_wheel_camber_front_increase_07",
+     "note": "joaat(cmn_statmod_wheel_camber_front_increase_07)==180a9109. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 17 of 183 model-pack cars. Extreme: outside the shop range −3..+5 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "36cbce8b",
+     "label": "+8 (extreme)",
+     "internal": "cmn_statmod_wheel_camber_front_increase_08",
+     "note": "joaat(cmn_statmod_wheel_camber_front_increase_08)==36cbce8b. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 17 of 183 model-pack cars. Extreme: outside the shop range −3..+5 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "fd68dbbe",
+     "label": "+9 (extreme)",
+     "internal": "cmn_statmod_wheel_camber_front_increase_09",
+     "note": "joaat(cmn_statmod_wheel_camber_front_increase_09)==fd68dbbe. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 17 of 183 model-pack cars. Extreme: outside the shop range −3..+5 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "feb45f7d",
+     "label": "+10 (extreme)",
+     "internal": "cmn_statmod_wheel_camber_front_increase_10",
+     "note": "joaat(cmn_statmod_wheel_camber_front_increase_10)==feb45f7d. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 17 of 183 model-pack cars. Extreme: outside the shop range −3..+5 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "wheel_camber_rear",
+   "label": "Camber, rear",
+   "options": [
+    {
+     "w": "fb3bf280",
+     "label": "−10 (extreme)",
+     "internal": "cmn_statmod_wheel_camber_rear_decrease_10",
+     "note": "joaat(cmn_statmod_wheel_camber_rear_decrease_10)==fb3bf280. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 7 of 183 model-pack cars. Extreme: outside the shop range −3..+2 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "579a8b2c",
+     "label": "−9 (extreme)",
+     "internal": "cmn_statmod_wheel_camber_rear_decrease_09",
+     "note": "joaat(cmn_statmod_wheel_camber_rear_decrease_09)==579a8b2c. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 7 of 183 model-pack cars. Extreme: outside the shop range −3..+2 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "866468bf",
+     "label": "−8 (extreme)",
+     "internal": "cmn_statmod_wheel_camber_rear_decrease_08",
+     "note": "joaat(cmn_statmod_wheel_camber_rear_decrease_08)==866468bf. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 7 of 183 model-pack cars. Extreme: outside the shop range −3..+2 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "74ee45d3",
+     "label": "−7 (extreme)",
+     "internal": "cmn_statmod_wheel_camber_rear_decrease_07",
+     "note": "joaat(cmn_statmod_wheel_camber_rear_decrease_07)==74ee45d3. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 7 of 183 model-pack cars. Extreme: outside the shop range −3..+2 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "22de21b4",
+     "label": "−6 (extreme)",
+     "internal": "cmn_statmod_wheel_camber_rear_decrease_06",
+     "note": "joaat(cmn_statmod_wheel_camber_rear_decrease_06)==22de21b4. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 7 of 183 model-pack cars. Extreme: outside the shop range −3..+2 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "a1821efa",
+     "label": "−5 (extreme)",
+     "internal": "cmn_statmod_wheel_camber_rear_decrease_05",
+     "note": "joaat(cmn_statmod_wheel_camber_rear_decrease_05)==a1821efa. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 7 of 183 model-pack cars. Extreme: outside the shop range −3..+2 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "ce8df911",
+     "label": "−4 (extreme)",
+     "internal": "cmn_statmod_wheel_camber_rear_decrease_04",
+     "note": "joaat(cmn_statmod_wheel_camber_rear_decrease_04)==ce8df911. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 7 of 183 model-pack cars. Extreme: outside the shop range −3..+2 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "bdabd74d",
+     "label": "−3",
+     "internal": "cmn_statmod_wheel_camber_rear_decrease_03"
+    },
+    {
+     "w": "6bf1b3da",
+     "label": "−2",
+     "models": [
+      "paragon",
+      "xls"
+     ],
+     "internal": "cmn_statmod_wheel_camber_rear_decrease_02"
+    },
+    {
+     "w": "e5a62741",
+     "label": "−1",
+     "models": [
+      "jugular",
+      "paragon",
+      "pmp700",
+      "schafter3",
+      "schafters"
+     ],
+     "internal": "cmn_statmod_wheel_camber_rear_decrease_01"
+    },
+    {
+     "w": "ff3e343a",
+     "label": "0",
+     "internal": "cmn_statmod_wheel_camber_rear_increase_00"
+    },
+    {
+     "w": "b7a12501",
+     "label": "+1",
+     "internal": "cmn_statmod_wheel_camber_rear_increase_01"
+    },
+    {
+     "w": "a526000b",
+     "label": "+2",
+     "internal": "cmn_statmod_wheel_camber_rear_increase_02"
+    },
+    {
+     "w": "f4d79f61",
+     "label": "+3 (extreme)",
+     "internal": "cmn_statmod_wheel_camber_rear_increase_03",
+     "note": "joaat(cmn_statmod_wheel_camber_rear_increase_03)==f4d79f61. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 7 of 183 model-pack cars. Extreme: outside the shop range −3..+2 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "231a7be6",
+     "label": "+4 (extreme)",
+     "internal": "cmn_statmod_wheel_camber_rear_increase_04",
+     "note": "joaat(cmn_statmod_wheel_camber_rear_increase_04)==231a7be6. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 7 of 183 model-pack cars. Extreme: outside the shop range −3..+2 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "7abaab35",
+     "label": "+5 (extreme)",
+     "internal": "cmn_statmod_wheel_camber_rear_increase_05",
+     "note": "joaat(cmn_statmod_wheel_camber_rear_increase_05)==7abaab35. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 7 of 183 model-pack cars. Extreme: outside the shop range −3..+2 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "707e96bd",
+     "label": "+6 (extreme)",
+     "internal": "cmn_statmod_wheel_camber_rear_increase_06",
+     "note": "joaat(cmn_statmod_wheel_camber_rear_increase_06)==707e96bd. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 7 of 183 model-pack cars. Extreme: outside the shop range −3..+2 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "d63de23a",
+     "label": "+7 (extreme)",
+     "internal": "cmn_statmod_wheel_camber_rear_increase_07",
+     "note": "joaat(cmn_statmod_wheel_camber_rear_increase_07)==d63de23a. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 7 of 183 model-pack cars. Extreme: outside the shop range −3..+2 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "c9fac9b4",
+     "label": "+8 (extreme)",
+     "internal": "cmn_statmod_wheel_camber_rear_increase_08",
+     "note": "joaat(cmn_statmod_wheel_camber_rear_increase_08)==c9fac9b4. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 7 of 183 model-pack cars. Extreme: outside the shop range −3..+2 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "a1b3f91b",
+     "label": "+9 (extreme)",
+     "internal": "cmn_statmod_wheel_camber_rear_increase_09",
+     "note": "joaat(cmn_statmod_wheel_camber_rear_increase_09)==a1b3f91b. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 7 of 183 model-pack cars. Extreme: outside the shop range −3..+2 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "eeb51448",
+     "label": "+10 (extreme)",
+     "internal": "cmn_statmod_wheel_camber_rear_increase_10",
+     "note": "joaat(cmn_statmod_wheel_camber_rear_increase_10)==eeb51448. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 7 of 183 model-pack cars. Extreme: outside the shop range −3..+2 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "wheel_width",
+   "label": "Wheel width",
+   "options": [
+    {
+     "w": "235d0ae3",
+     "label": "−6 (extreme)",
+     "internal": "cmn_statmod_wheel_width_decrease_06",
+     "note": "joaat(cmn_statmod_wheel_width_decrease_06)==235d0ae3. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 13 of 183 model-pack cars. Extreme: outside the shop range −1..+3 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "32a1a998",
+     "label": "−5 (extreme)",
+     "internal": "cmn_statmod_wheel_width_decrease_05",
+     "note": "joaat(cmn_statmod_wheel_width_decrease_05)==32a1a998. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 13 of 183 model-pack cars. Extreme: outside the shop range −1..+3 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "24700d35",
+     "label": "−4 (extreme)",
+     "internal": "cmn_statmod_wheel_width_decrease_04",
+     "note": "joaat(cmn_statmod_wheel_width_decrease_04)==24700d35. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 13 of 183 model-pack cars. Extreme: outside the shop range −1..+3 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "4e2760a3",
+     "label": "−3 (extreme)",
+     "internal": "cmn_statmod_wheel_width_decrease_03",
+     "note": "joaat(cmn_statmod_wheel_width_decrease_03)==4e2760a3. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 13 of 183 model-pack cars. Extreme: outside the shop range −1..+3 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "fbbdbbd1",
+     "label": "−2 (extreme)",
+     "internal": "cmn_statmod_wheel_width_decrease_02",
+     "note": "joaat(cmn_statmod_wheel_width_decrease_02)==fbbdbbd1. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 13 of 183 model-pack cars. Extreme: outside the shop range −1..+3 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "ed3e1ed2",
+     "label": "−1",
+     "internal": "cmn_statmod_wheel_width_decrease_01"
+    },
+    {
+     "w": "8436fb70",
+     "label": "+1",
+     "models": [
+      "sentinelclassic2"
+     ],
+     "internal": "cmn_statmod_wheel_width_increase_01"
+    },
+    {
+     "w": "51f996f6",
+     "label": "+2",
+     "models": [
+      "walton"
+     ],
+     "internal": "cmn_statmod_wheel_width_increase_02"
+    },
+    {
+     "w": "088a841d",
+     "label": "+3",
+     "models": [
+      "blazer4"
+     ],
+     "internal": "cmn_statmod_wheel_width_increase_03"
+    },
+    {
+     "w": "2646bf95",
+     "label": "+4 (extreme)",
+     "internal": "cmn_statmod_wheel_width_increase_04",
+     "note": "joaat(cmn_statmod_wheel_width_increase_04)==2646bf95. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 13 of 183 model-pack cars. Extreme: outside the shop range −1..+3 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "2d5d4dc2",
+     "label": "+5 (extreme)",
+     "internal": "cmn_statmod_wheel_width_increase_05",
+     "note": "joaat(cmn_statmod_wheel_width_increase_05)==2d5d4dc2. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 13 of 183 model-pack cars. Extreme: outside the shop range −1..+3 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "3b22e94d",
+     "label": "+6 (extreme)",
+     "internal": "cmn_statmod_wheel_width_increase_06",
+     "note": "joaat(cmn_statmod_wheel_width_increase_06)==3b22e94d. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 13 of 183 model-pack cars. Extreme: outside the shop range −1..+3 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "d1c3168b",
+     "label": "+7 (extreme)",
+     "internal": "cmn_statmod_wheel_width_increase_07",
+     "note": "joaat(cmn_statmod_wheel_width_increase_07)==d1c3168b. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 13 of 183 model-pack cars. Extreme: outside the shop range −1..+3 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "df49b198",
+     "label": "+8 (extreme)",
+     "internal": "cmn_statmod_wheel_width_increase_08",
+     "note": "joaat(cmn_statmod_wheel_width_increase_08)==df49b198. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 13 of 183 model-pack cars. Extreme: outside the shop range −1..+3 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "f66bdfdc",
+     "label": "+9 (extreme)",
+     "internal": "cmn_statmod_wheel_width_increase_09",
+     "note": "joaat(cmn_statmod_wheel_width_increase_09)==f66bdfdc. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 13 of 183 model-pack cars. Extreme: outside the shop range −1..+3 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "3e526e60",
+     "label": "+10 (extreme)",
+     "internal": "cmn_statmod_wheel_width_increase_10",
+     "note": "joaat(cmn_statmod_wheel_width_increase_10)==3e526e60. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 13 of 183 model-pack cars. Extreme: outside the shop range −1..+3 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "wheel_width_front",
+   "label": "Wheel width, front",
+   "options": [
+    {
+     "w": "570a8d17",
+     "label": "−6 (extreme)",
+     "internal": "cmn_statmod_wheel_width_front_decrease_06",
+     "note": "joaat(cmn_statmod_wheel_width_front_decrease_06)==570a8d17. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 12 of 183 model-pack cars. Extreme: outside the shop range −3..+2 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "3b115525",
+     "label": "−5 (extreme)",
+     "internal": "cmn_statmod_wheel_width_front_decrease_05",
+     "note": "joaat(cmn_statmod_wheel_width_front_decrease_05)==3b115525. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 12 of 183 model-pack cars. Extreme: outside the shop range −3..+2 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "2de83ad3",
+     "label": "−4 (extreme)",
+     "internal": "cmn_statmod_wheel_width_front_decrease_04",
+     "note": "joaat(cmn_statmod_wheel_width_front_decrease_04)==2de83ad3. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 12 of 183 model-pack cars. Extreme: outside the shop range −3..+2 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "1fad9e5e",
+     "label": "−3",
+     "models": [
+      "hustler"
+     ],
+     "internal": "cmn_statmod_wheel_width_front_decrease_03"
+    },
+    {
+     "w": "02416386",
+     "label": "−2",
+     "internal": "cmn_statmod_wheel_width_front_decrease_02"
+    },
+    {
+     "w": "f64b4b9a",
+     "label": "−1",
+     "internal": "cmn_statmod_wheel_width_front_decrease_01"
+    },
+    {
+     "w": "764949cd",
+     "label": "+1",
+     "internal": "cmn_statmod_wheel_width_front_increase_01"
+    },
+    {
+     "w": "a49fa679",
+     "label": "+2",
+     "internal": "cmn_statmod_wheel_width_front_increase_02"
+    },
+    {
+     "w": "fe04593d",
+     "label": "+3 (extreme)",
+     "internal": "cmn_statmod_wheel_width_front_increase_03",
+     "note": "joaat(cmn_statmod_wheel_width_front_increase_03)==fe04593d. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 12 of 183 model-pack cars. Extreme: outside the shop range −3..+2 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "4002785e",
+     "label": "+4 (extreme)",
+     "internal": "cmn_statmod_wheel_width_front_increase04",
+     "note": "joaat(cmn_statmod_wheel_width_front_increase04)==4002785e. Found 2026-12-14 by joaat neighbour search (known name, other number/side); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 12 of 183 model-pack cars. Extreme: outside the shop range −3..+2 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "0e971588",
+     "label": "+5 (extreme)",
+     "internal": "cmn_statmod_wheel_width_front_increase05",
+     "note": "joaat(cmn_statmod_wheel_width_front_increase05)==0e971588. Found 2026-12-14 by joaat neighbour search (known name, other number/side); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 12 of 183 model-pack cars. Extreme: outside the shop range −3..+2 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "1c65b125",
+     "label": "+6 (extreme)",
+     "internal": "cmn_statmod_wheel_width_front_increase06",
+     "note": "joaat(cmn_statmod_wheel_width_front_increase06)==1c65b125. Found 2026-12-14 by joaat neighbour search (known name, other number/side); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 12 of 183 model-pack cars. Extreme: outside the shop range −3..+2 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "f8e36a21",
+     "label": "+7 (extreme)",
+     "internal": "cmn_statmod_wheel_width_front_increase07",
+     "note": "joaat(cmn_statmod_wheel_width_front_increase07)==f8e36a21. Found 2026-12-14 by joaat neighbour search (known name, other number/side); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 12 of 183 model-pack cars. Extreme: outside the shop range −3..+2 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "8e9d9597",
+     "label": "+8 (extreme)",
+     "internal": "cmn_statmod_wheel_width_front_increase08",
+     "note": "joaat(cmn_statmod_wheel_width_front_increase08)==8e9d9597. Found 2026-12-14 by joaat neighbour search (known name, other number/side); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 12 of 183 model-pack cars. Extreme: outside the shop range −3..+2 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "d5bfa3da",
+     "label": "+9 (extreme)",
+     "internal": "cmn_statmod_wheel_width_front_increase09",
+     "note": "joaat(cmn_statmod_wheel_width_front_increase09)==d5bfa3da. Found 2026-12-14 by joaat neighbour search (known name, other number/side); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 12 of 183 model-pack cars. Extreme: outside the shop range −3..+2 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "195727e4",
+     "label": "+10 (extreme)",
+     "internal": "cmn_statmod_wheel_width_front_increase10",
+     "note": "joaat(cmn_statmod_wheel_width_front_increase10)==195727e4. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 12 of 183 model-pack cars. Extreme: outside the shop range −3..+2 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "wheel_width_rear",
+   "label": "Wheel width, rear",
+   "options": [
+    {
+     "w": "5e072e30",
+     "label": "−6 (extreme)",
+     "internal": "cmn_statmod_wheel_width_rear_decrease_06",
+     "note": "joaat(cmn_statmod_wheel_width_rear_decrease_06)==5e072e30. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 25 of 183 model-pack cars. Extreme: outside the shop range 0..+6 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "2c834b45",
+     "label": "−5 (extreme)",
+     "internal": "cmn_statmod_wheel_width_rear_decrease_05",
+     "note": "joaat(cmn_statmod_wheel_width_rear_decrease_05)==2c834b45. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 25 of 183 model-pack cars. Extreme: outside the shop range 0..+6 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "3b43e8c6",
+     "label": "−4 (extreme)",
+     "internal": "cmn_statmod_wheel_width_rear_decrease_04",
+     "note": "joaat(cmn_statmod_wheel_width_rear_decrease_04)==3b43e8c6. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 25 of 183 model-pack cars. Extreme: outside the shop range 0..+6 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "08898352",
+     "label": "−3 (extreme)",
+     "internal": "cmn_statmod_wheel_width_rear_decrease_03",
+     "note": "joaat(cmn_statmod_wheel_width_rear_decrease_03)==08898352. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 25 of 183 model-pack cars. Extreme: outside the shop range 0..+6 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "057b7d26",
+     "label": "−2 (extreme)",
+     "internal": "cmn_statmod_wheel_width_rear_decrease_02",
+     "note": "joaat(cmn_statmod_wheel_width_rear_decrease_02)==057b7d26. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 25 of 183 model-pack cars. Extreme: outside the shop range 0..+6 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "d3d199d3",
+     "label": "−1 (extreme)",
+     "internal": "cmn_statmod_wheel_width_rear_decrease_01",
+     "note": "joaat(cmn_statmod_wheel_width_rear_decrease_01)==d3d199d3. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 25 of 183 model-pack cars. Extreme: outside the shop range 0..+6 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "1b70dccf",
+     "label": "+1",
+     "models": [
+      "benson",
+      "schafter3",
+      "schafters"
+     ],
+     "internal": "cmn_statmod_wheel_width_rear_increase_01"
+    },
+    {
+     "w": "cc46be7c",
+     "label": "+2",
+     "models": [
+      "blazer4",
+      "cometretro",
+      "gauntlet5",
+      "hustler",
+      "infernus2",
+      "jugular"
+     ],
+     "internal": "cmn_statmod_wheel_width_rear_increase_02"
+    },
+    {
+     "w": "deefe3ce",
+     "label": "+3",
+     "models": [
+      "cheetah2"
+     ],
+     "internal": "cmn_statmod_wheel_width_rear_increase_03"
+    },
+    {
+     "w": "4dec0388",
+     "label": "+4",
+     "internal": "cmn_statmod_wheel_width_rear_increase04",
+     "note": "joaat(cmn_statmod_wheel_width_rear_increase04)==4dec0388. Found 2026-12-14 by joaat neighbour search (known name, other number/side); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 25 of 183 model-pack cars; on 2 car(s) in the saves. Untested.",
+     "tested": false
+    },
+    {
+     "w": "b7c8573b",
+     "label": "+5",
+     "internal": "cmn_statmod_wheel_width_rear_increase05",
+     "note": "joaat(cmn_statmod_wheel_width_rear_increase05)==b7c8573b. Found 2026-12-14 by joaat neighbour search (known name, other number/side); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 25 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "c5d6f358",
+     "label": "+6",
+     "internal": "cmn_statmod_wheel_width_rear_increase06",
+     "note": "joaat(cmn_statmod_wheel_width_rear_increase06)==c5d6f358. Found 2026-12-14 by joaat neighbour search (known name, other number/side); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 25 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "9071888e",
+     "label": "+7 (extreme)",
+     "internal": "cmn_statmod_wheel_width_rear_increase07",
+     "note": "joaat(cmn_statmod_wheel_width_rear_increase07)==9071888e. Found 2026-12-14 by joaat neighbour search (known name, other number/side); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 25 of 183 model-pack cars. Extreme: outside the shop range 0..+6 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "a63bb422",
+     "label": "+8 (extreme)",
+     "internal": "cmn_statmod_wheel_width_rear_increase08",
+     "note": "joaat(cmn_statmod_wheel_width_rear_increase08)==a63bb422. Found 2026-12-14 by joaat neighbour search (known name, other number/side); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 25 of 183 model-pack cars. Extreme: outside the shop range 0..+6 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "ecfdc1a5",
+     "label": "+9 (extreme)",
+     "internal": "cmn_statmod_wheel_width_rear_increase09",
+     "note": "joaat(cmn_statmod_wheel_width_rear_increase09)==ecfdc1a5. Found 2026-12-14 by joaat neighbour search (known name, other number/side); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 25 of 183 model-pack cars. Extreme: outside the shop range 0..+6 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "e14ca91b",
+     "label": "+10 (extreme)",
+     "internal": "cmn_statmod_wheel_width_rear_increase10",
+     "note": "joaat(cmn_statmod_wheel_width_rear_increase10)==e14ca91b. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 25 of 183 model-pack cars. Extreme: outside the shop range 0..+6 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "wheel_size",
+   "label": "Wheel size",
+   "options": [
+    {
+     "w": "0ae70785",
+     "label": "−8 (extreme)",
+     "internal": "cmn_statmod_wheel_size_decrease_08",
+     "note": "joaat(cmn_statmod_wheel_size_decrease_08)==0ae70785. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 21 of 183 model-pack cars. Extreme: outside the shop range −3..+7 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "622f3508",
+     "label": "−7 (extreme)",
+     "internal": "cmn_statmod_wheel_size_decrease_07",
+     "note": "joaat(cmn_statmod_wheel_size_decrease_07)==622f3508. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 21 of 183 model-pack cars. Extreme: outside the shop range −3..+7 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "57599f5d",
+     "label": "−6 (extreme)",
+     "internal": "cmn_statmod_wheel_size_decrease_06",
+     "note": "joaat(cmn_statmod_wheel_size_decrease_06)==57599f5d. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 21 of 183 model-pack cars. Extreme: outside the shop range −3..+7 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "4548fb38",
+     "label": "−5 (extreme)",
+     "internal": "cmn_statmod_wheel_size_decrease_05",
+     "note": "joaat(cmn_statmod_wheel_size_decrease_05)==4548fb38. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 21 of 183 model-pack cars. Extreme: outside the shop range −3..+7 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "2a16c4d4",
+     "label": "−4 (extreme)",
+     "internal": "cmn_statmod_wheel_size_decrease_04",
+     "note": "joaat(cmn_statmod_wheel_size_decrease_04)==2a16c4d4. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 21 of 183 model-pack cars. Extreme: outside the shop range −3..+7 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "17dd2061",
+     "label": "−3",
+     "models": [
+      "riata"
+     ],
+     "internal": "cmn_statmod_wheel_size_decrease_03"
+    },
+    {
+     "w": "0e320d0b",
+     "label": "−2",
+     "internal": "cmn_statmod_wheel_size_decrease_02"
+    },
+    {
+     "w": "f2f0d689",
+     "label": "−1",
+     "internal": "cmn_statmod_wheel_size_decrease_01"
+    },
+    {
+     "w": "81b0f228",
+     "label": "+1",
+     "models": [
+      "blazer4"
+     ],
+     "internal": "cmn_statmod_wheel_size_increase_01"
+    },
+    {
+     "w": "5da0aa08",
+     "label": "+2",
+     "internal": "cmn_statmod_wheel_size_increase_02"
+    },
+    {
+     "w": "4b9685f4",
+     "label": "+3",
+     "models": [
+      "bison1800",
+      "blazer4",
+      "feroci"
+     ],
+     "internal": "cmn_statmod_wheel_size_increase_03"
+    },
+    {
+     "w": "391fe107",
+     "label": "+4",
+     "internal": "cmn_statmod_wheel_size_increase_04"
+    },
+    {
+     "w": "36e8dc99",
+     "label": "+5",
+     "internal": "cmn_statmod_wheel_size_increase_05"
+    },
+    {
+     "w": "0f980df8",
+     "label": "+6",
+     "models": [
+      "rancher"
+     ],
+     "internal": "cmn_statmod_wheel_size_increase_06"
+    },
+    {
+     "w": "fd5c697d",
+     "label": "+7",
+     "internal": "cmn_statmod_wheel_size_increase_07"
+    },
+    {
+     "w": "eac5444f",
+     "label": "+8 (extreme)",
+     "internal": "cmn_statmod_wheel_size_increase_08",
+     "note": "joaat(cmn_statmod_wheel_size_increase_08)==eac5444f. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 21 of 183 model-pack cars. Extreme: outside the shop range −3..+7 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "dc82a7ca",
+     "label": "+9 (extreme)",
+     "internal": "cmn_statmod_wheel_size_increase_09",
+     "note": "joaat(cmn_statmod_wheel_size_increase_09)==dc82a7ca. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 21 of 183 model-pack cars. Extreme: outside the shop range −3..+7 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "92c71104",
+     "label": "+10 (extreme)",
+     "internal": "cmn_statmod_wheel_size_increase_10",
+     "note": "joaat(cmn_statmod_wheel_size_increase_10)==92c71104. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 21 of 183 model-pack cars. Extreme: outside the shop range −3..+7 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "a46cb44f",
+     "label": "+11 (extreme)",
+     "internal": "cmn_statmod_wheel_size_increase_11",
+     "note": "joaat(cmn_statmod_wheel_size_increase_11)==a46cb44f. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 21 of 183 model-pack cars. Extreme: outside the shop range −3..+7 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "80976c8d",
+     "label": "+12 (extreme)",
+     "internal": "cmn_statmod_wheel_size_increase_12",
+     "note": "joaat(cmn_statmod_wheel_size_increase_12)==80976c8d. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 21 of 183 model-pack cars. Extreme: outside the shop range −3..+7 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "6e51c802",
+     "label": "+13 (extreme)",
+     "internal": "cmn_statmod_wheel_size_increase_13",
+     "note": "joaat(cmn_statmod_wheel_size_increase_13)==6e51c802. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 21 of 183 model-pack cars. Extreme: outside the shop range −3..+7 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "16101780",
+     "label": "+14 (extreme)",
+     "internal": "cmn_statmod_wheel_size_increase_14",
+     "note": "joaat(cmn_statmod_wheel_size_increase_14)==16101780. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 21 of 183 model-pack cars. Extreme: outside the shop range −3..+7 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "43f5f34b",
+     "label": "+15 (extreme)",
+     "internal": "cmn_statmod_wheel_size_increase_15",
+     "note": "joaat(cmn_statmod_wheel_size_increase_15)==43f5f34b. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 21 of 183 model-pack cars. Extreme: outside the shop range −3..+7 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "wheel_size_front",
+   "label": "Wheel size, front",
+   "options": [
+    {
+     "w": "f7fdb370",
+     "label": "−8 (extreme)",
+     "internal": "cmn_statmod_wheel_size_front_decrease_08",
+     "note": "joaat(cmn_statmod_wheel_size_front_decrease_08)==f7fdb370. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 6 of 183 model-pack cars. Extreme: outside the shop range −3..+1 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "0b17d9a4",
+     "label": "−7 (extreme)",
+     "internal": "cmn_statmod_wheel_size_front_decrease_07",
+     "note": "joaat(cmn_statmod_wheel_size_front_decrease_07)==0b17d9a4. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 6 of 183 model-pack cars. Extreme: outside the shop range −3..+1 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "1c4b7c0b",
+     "label": "−6 (extreme)",
+     "internal": "cmn_statmod_wheel_size_front_decrease_06",
+     "note": "joaat(cmn_statmod_wheel_size_front_decrease_06)==1c4b7c0b. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 6 of 183 model-pack cars. Extreme: outside the shop range −3..+1 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "d4f76d60",
+     "label": "−5 (extreme)",
+     "internal": "cmn_statmod_wheel_size_front_decrease_05",
+     "note": "joaat(cmn_statmod_wheel_size_front_decrease_05)==d4f76d60. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 6 of 183 model-pack cars. Extreme: outside the shop range −3..+1 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "9ee4013a",
+     "label": "−4 (extreme)",
+     "internal": "cmn_statmod_wheel_size_front_decrease_04",
+     "note": "joaat(cmn_statmod_wheel_size_front_decrease_04)==9ee4013a. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 6 of 183 model-pack cars. Extreme: outside the shop range −3..+1 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "ea2817c1",
+     "label": "−3",
+     "internal": "cmn_statmod_wheel_size_front_decrease_03"
+    },
+    {
+     "w": "c357ca21",
+     "label": "−2",
+     "internal": "cmn_statmod_wheel_size_front_decrease_02"
+    },
+    {
+     "w": "9c05fb7e",
+     "label": "−1",
+     "internal": "cmn_statmod_wheel_size_front_decrease_01"
+    },
+    {
+     "w": "9fa815a7",
+     "label": "+1",
+     "internal": "cmn_statmod_wheel_size_front_increase_01"
+    },
+    {
+     "w": "a9e12a19",
+     "label": "+2 (extreme)",
+     "internal": "cmn_statmod_wheel_size_front_increase_02",
+     "note": "joaat(cmn_statmod_wheel_size_front_increase_02)==a9e12a19. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 6 of 183 model-pack cars. Extreme: outside the shop range −3..+1 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "042b5ea8",
+     "label": "+3 (extreme)",
+     "internal": "cmn_statmod_wheel_size_front_increase_03",
+     "note": "joaat(cmn_statmod_wheel_size_front_increase_03)==042b5ea8. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 6 of 183 model-pack cars. Extreme: outside the shop range −3..+1 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "0e717334",
+     "label": "+4 (extreme)",
+     "internal": "cmn_statmod_wheel_size_front_increase_04",
+     "note": "joaat(cmn_statmod_wheel_size_front_increase_04)==0e717334. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 6 of 183 model-pack cars. Extreme: outside the shop range −3..+1 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "727f3b56",
+     "label": "+5 (extreme)",
+     "internal": "cmn_statmod_wheel_size_front_increase_05",
+     "note": "joaat(cmn_statmod_wheel_size_front_increase_05)==727f3b56. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 6 of 183 model-pack cars. Extreme: outside the shop range −3..+1 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "80e5d823",
+     "label": "+6 (extreme)",
+     "internal": "cmn_statmod_wheel_size_front_increase_06",
+     "note": "joaat(cmn_statmod_wheel_size_front_increase_06)==80e5d823. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 6 of 183 model-pack cars. Extreme: outside the shop range −3..+1 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "bbc44ddf",
+     "label": "+7 (extreme)",
+     "internal": "cmn_statmod_wheel_size_front_increase_07",
+     "note": "joaat(cmn_statmod_wheel_size_front_increase_07)==bbc44ddf. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 6 of 183 model-pack cars. Extreme: outside the shop range −3..+1 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "c57e6153",
+     "label": "+8 (extreme)",
+     "internal": "cmn_statmod_wheel_size_front_increase_08",
+     "note": "joaat(cmn_statmod_wheel_size_front_increase_08)==c57e6153. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 6 of 183 model-pack cars. Extreme: outside the shop range −3..+1 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "ecde3032",
+     "label": "+9 (extreme)",
+     "internal": "cmn_statmod_wheel_size_front_increase_09",
+     "note": "joaat(cmn_statmod_wheel_size_front_increase_09)==ecde3032. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 6 of 183 model-pack cars. Extreme: outside the shop range −3..+1 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "9696849c",
+     "label": "+10 (extreme)",
+     "internal": "cmn_statmod_wheel_size_front_increase_10",
+     "note": "joaat(cmn_statmod_wheel_size_front_increase_10)==9696849c. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 6 of 183 model-pack cars. Extreme: outside the shop range −3..+1 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "7748c5fd",
+     "label": "+11 (extreme)",
+     "internal": "cmn_statmod_wheel_size_front_increase_11",
+     "note": "joaat(cmn_statmod_wheel_size_front_increase_11)==7748c5fd. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 6 of 183 model-pack cars. Extreme: outside the shop range −3..+1 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "6597229a",
+     "label": "+12 (extreme)",
+     "internal": "cmn_statmod_wheel_size_front_increase_12",
+     "note": "joaat(cmn_statmod_wheel_size_front_increase_12)==6597229a. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 6 of 183 model-pack cars. Extreme: outside the shop range −3..+1 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "5bcd0f06",
+     "label": "+13 (extreme)",
+     "internal": "cmn_statmod_wheel_size_front_increase_13",
+     "note": "joaat(cmn_statmod_wheel_size_front_increase_13)==5bcd0f06. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 6 of 183 model-pack cars. Extreme: outside the shop range −3..+1 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "ca056b75",
+     "label": "+14 (extreme)",
+     "internal": "cmn_statmod_wheel_size_front_increase_14",
+     "note": "joaat(cmn_statmod_wheel_size_front_increase_14)==ca056b75. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 6 of 183 model-pack cars. Extreme: outside the shop range −3..+1 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "3e2153ab",
+     "label": "+15 (extreme)",
+     "internal": "cmn_statmod_wheel_size_front_increase_15",
+     "note": "joaat(cmn_statmod_wheel_size_front_increase_15)==3e2153ab. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 6 of 183 model-pack cars. Extreme: outside the shop range −3..+1 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "wheel_size_rear",
+   "label": "Wheel size, rear",
+   "options": [
+    {
+     "w": "44fa5860",
+     "label": "−8 (extreme)",
+     "internal": "cmn_statmod_wheel_size_rear_decrease_08",
+     "note": "joaat(cmn_statmod_wheel_size_rear_decrease_08)==44fa5860. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 15 of 183 model-pack cars. Extreme: outside the shop range −3..+8 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "4f62ed3d",
+     "label": "−7 (extreme)",
+     "internal": "cmn_statmod_wheel_size_rear_decrease_07",
+     "note": "joaat(cmn_statmod_wheel_size_rear_decrease_07)==4f62ed3d. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 15 of 183 model-pack cars. Extreme: outside the shop range −3..+8 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "3dac49d0",
+     "label": "−6 (extreme)",
+     "internal": "cmn_statmod_wheel_size_rear_decrease_06",
+     "note": "joaat(cmn_statmod_wheel_size_rear_decrease_06)==3dac49d0. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 15 of 183 model-pack cars. Extreme: outside the shop range −3..+8 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "6adda432",
+     "label": "−5 (extreme)",
+     "internal": "cmn_statmod_wheel_size_rear_decrease_05",
+     "note": "joaat(cmn_statmod_wheel_size_rear_decrease_05)==6adda432. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 15 of 183 model-pack cars. Extreme: outside the shop range −3..+8 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "593400df",
+     "label": "−4 (extreme)",
+     "internal": "cmn_statmod_wheel_size_rear_decrease_04",
+     "note": "joaat(cmn_statmod_wheel_size_rear_decrease_04)==593400df. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 15 of 183 model-pack cars. Extreme: outside the shop range −3..+8 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "a6269ab7",
+     "label": "−3",
+     "internal": "cmn_statmod_wheel_size_rear_decrease_03"
+    },
+    {
+     "w": "7cb747e5",
+     "label": "−2",
+     "internal": "cmn_statmod_wheel_size_rear_decrease_02",
+     "note": "joaat(cmn_statmod_wheel_size_rear_decrease_02)==7cb747e5. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 15 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "c188d17b",
+     "label": "−1",
+     "internal": "cmn_statmod_wheel_size_rear_decrease_01",
+     "note": "joaat(cmn_statmod_wheel_size_rear_decrease_01)==c188d17b. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 15 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "0089a21f",
+     "label": "+1",
+     "internal": "cmn_statmod_wheel_size_rear_increase_01"
+    },
+    {
+     "w": "12cf46aa",
+     "label": "+2",
+     "models": [
+      "jugular"
+     ],
+     "internal": "cmn_statmod_wheel_size_rear_increase_02"
+    },
+    {
+     "w": "91fbc50d",
+     "label": "+3",
+     "models": [
+      "gauntlet5"
+     ],
+     "internal": "cmn_statmod_wheel_size_rear_increase_03"
+    },
+    {
+     "w": "a6b5ee81",
+     "label": "+4",
+     "internal": "cmn_statmod_wheel_size_rear_increase_04"
+    },
+    {
+     "w": "b5988c46",
+     "label": "+5",
+     "models": [
+      "hustler"
+     ],
+     "internal": "cmn_statmod_wheel_size_rear_increase_05"
+    },
+    {
+     "w": "d857d1c4",
+     "label": "+6",
+     "internal": "cmn_statmod_wheel_size_rear_increase_06",
+     "note": "joaat(cmn_statmod_wheel_size_rear_increase_06)==d857d1c4. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 15 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "7acc96a3",
+     "label": "+7",
+     "internal": "cmn_statmod_wheel_size_rear_increase_07",
+     "note": "joaat(cmn_statmod_wheel_size_rear_increase_07)==7acc96a3. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 15 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "8c12b92f",
+     "label": "+8",
+     "models": [
+      "hustler"
+     ],
+     "internal": "cmn_statmod_wheel_size_rear_increase_08"
+    },
+    {
+     "w": "9f375f78",
+     "label": "+9 (extreme)",
+     "internal": "cmn_statmod_wheel_size_rear_increase_09",
+     "note": "joaat(cmn_statmod_wheel_size_rear_increase_09)==9f375f78. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 15 of 183 model-pack cars. Extreme: outside the shop range −3..+8 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "4c70bb58",
+     "label": "+10 (extreme)",
+     "internal": "cmn_statmod_wheel_size_rear_increase_10",
+     "note": "joaat(cmn_statmod_wheel_size_rear_increase_10)==4c70bb58. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 15 of 183 model-pack cars. Extreme: outside the shop range −3..+8 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "116d453e",
+     "label": "+11 (extreme)",
+     "internal": "cmn_statmod_wheel_size_rear_increase_11",
+     "note": "joaat(cmn_statmod_wheel_size_rear_increase_11)==116d453e. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 15 of 183 model-pack cars. Extreme: outside the shop range −3..+8 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "3f932189",
+     "label": "+12 (extreme)",
+     "internal": "cmn_statmod_wheel_size_rear_increase_12",
+     "note": "joaat(cmn_statmod_wheel_size_rear_increase_12)==3f932189. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 15 of 183 model-pack cars. Extreme: outside the shop range −3..+8 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "34f90c55",
+     "label": "+13 (extreme)",
+     "internal": "cmn_statmod_wheel_size_rear_increase_13",
+     "note": "joaat(cmn_statmod_wheel_size_rear_increase_13)==34f90c55. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 15 of 183 model-pack cars. Extreme: outside the shop range −3..+8 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "632de8be",
+     "label": "+14 (extreme)",
+     "internal": "cmn_statmod_wheel_size_rear_increase_14",
+     "note": "joaat(cmn_statmod_wheel_size_rear_increase_14)==632de8be. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 15 of 183 model-pack cars. Extreme: outside the shop range −3..+8 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "e4656b37",
+     "label": "+15 (extreme)",
+     "internal": "cmn_statmod_wheel_size_rear_increase_15",
+     "note": "joaat(cmn_statmod_wheel_size_rear_increase_15)==e4656b37. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 15 of 183 model-pack cars. Extreme: outside the shop range −3..+8 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "rim_size_front",
+   "label": "Rim size, front",
+   "options": [
+    {
+     "w": "d5061ac9",
+     "label": "−15 (extreme)",
+     "internal": "cmn_statmod_rim_size_front_decrease_15",
+     "note": "joaat(cmn_statmod_rim_size_front_decrease_15)==d5061ac9. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Extreme: outside the shop range −3..+12 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "bb7fe7bd",
+     "label": "−14 (extreme)",
+     "internal": "cmn_statmod_rim_size_front_decrease_14",
+     "note": "joaat(cmn_statmod_rim_size_front_decrease_14)==bb7fe7bd. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Extreme: outside the shop range −3..+12 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "f5bb5c33",
+     "label": "−13 (extreme)",
+     "internal": "cmn_statmod_rim_size_front_decrease_13",
+     "note": "joaat(cmn_statmod_rim_size_front_decrease_13)==f5bb5c33. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Extreme: outside the shop range −3..+12 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "e3c9b850",
+     "label": "−12 (extreme)",
+     "internal": "cmn_statmod_rim_size_front_decrease_12",
+     "note": "joaat(cmn_statmod_rim_size_front_decrease_12)==e3c9b850. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Extreme: outside the shop range −3..+12 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "8c0088bf",
+     "label": "−11 (extreme)",
+     "internal": "cmn_statmod_rim_size_front_decrease_11",
+     "note": "joaat(cmn_statmod_rim_size_front_decrease_11)==8c0088bf. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Extreme: outside the shop range −3..+12 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "725a556f",
+     "label": "−10 (extreme)",
+     "internal": "cmn_statmod_rim_size_front_decrease_10",
+     "note": "joaat(cmn_statmod_rim_size_front_decrease_10)==725a556f. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Extreme: outside the shop range −3..+12 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "b6195b90",
+     "label": "−9 (extreme)",
+     "internal": "cmn_statmod_rim_size_front_decrease_09",
+     "note": "joaat(cmn_statmod_rim_size_front_decrease_09)==b6195b90. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Extreme: outside the shop range −3..+12 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "9a6c2436",
+     "label": "−8 (extreme)",
+     "internal": "cmn_statmod_rim_size_front_decrease_08",
+     "note": "joaat(cmn_statmod_rim_size_front_decrease_08)==9a6c2436. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Extreme: outside the shop range −3..+12 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "d0d51107",
+     "label": "−7 (extreme)",
+     "internal": "cmn_statmod_rim_size_front_decrease_07",
+     "note": "joaat(cmn_statmod_rim_size_front_decrease_07)==d0d51107. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Extreme: outside the shop range −3..+12 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "c692fc83",
+     "label": "−6 (extreme)",
+     "internal": "cmn_statmod_rim_size_front_decrease_06",
+     "note": "joaat(cmn_statmod_rim_size_front_decrease_06)==c692fc83. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Extreme: outside the shop range −3..+12 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "ff7eee5a",
+     "label": "−5 (extreme)",
+     "internal": "cmn_statmod_rim_size_front_decrease_05",
+     "note": "joaat(cmn_statmod_rim_size_front_decrease_05)==ff7eee5a. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Extreme: outside the shop range −3..+12 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "e325b5a8",
+     "label": "−4 (extreme)",
+     "internal": "cmn_statmod_rim_size_front_decrease_04",
+     "note": "joaat(cmn_statmod_rim_size_front_decrease_04)==e325b5a8. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Extreme: outside the shop range −3..+12 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "1bdaa715",
+     "label": "−3",
+     "internal": "cmn_statmod_rim_size_front_decrease_03"
+    },
+    {
+     "w": "09940288",
+     "label": "−2",
+     "internal": "cmn_statmod_rim_size_front_decrease_02",
+     "note": "joaat(cmn_statmod_rim_size_front_decrease_02)==09940288. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "46767c4c",
+     "label": "−1",
+     "internal": "cmn_statmod_rim_size_front_decrease_01",
+     "note": "joaat(cmn_statmod_rim_size_front_decrease_01)==46767c4c. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "2b860175",
+     "label": "0",
+     "internal": "cmn_statmod_rim_size_front_increase_00",
+     "note": "joaat(cmn_statmod_rim_size_front_increase_00)==2b860175. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "2a0cfe83",
+     "label": "+1",
+     "internal": "cmn_statmod_rim_size_front_increase_01",
+     "note": "joaat(cmn_statmod_rim_size_front_increase_01)==2a0cfe83. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "18095a7c",
+     "label": "+2",
+     "internal": "cmn_statmod_rim_size_front_increase_02"
+    },
+    {
+     "w": "06973798",
+     "label": "+3",
+     "internal": "cmn_statmod_rim_size_front_increase_03"
+    },
+    {
+     "w": "f470934b",
+     "label": "+4",
+     "internal": "cmn_statmod_rim_size_front_increase_04"
+    },
+    {
+     "w": "d69dd7aa",
+     "label": "+5",
+     "internal": "cmn_statmod_rim_size_front_increase_05"
+    },
+    {
+     "w": "8466b33d",
+     "label": "+6",
+     "internal": "cmn_statmod_rim_size_front_increase_06"
+    },
+    {
+     "w": "ab118092",
+     "label": "+7",
+     "internal": "cmn_statmod_rim_size_front_increase_07",
+     "note": "joaat(cmn_statmod_rim_size_front_increase_07)==ab118092. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "e0f0ec50",
+     "label": "+8",
+     "models": [
+      "sanchez"
+     ],
+     "internal": "cmn_statmod_rim_size_front_increase_08"
+    },
+    {
+     "w": "97b7d9df",
+     "label": "+9",
+     "internal": "cmn_statmod_rim_size_front_increase_09",
+     "note": "joaat(cmn_statmod_rim_size_front_increase_09)==97b7d9df. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "4df242e5",
+     "label": "+10",
+     "internal": "cmn_statmod_rim_size_front_increase_10"
+    },
+    {
+     "w": "777e1604",
+     "label": "+11",
+     "internal": "cmn_statmod_rim_size_front_increase_11",
+     "note": "joaat(cmn_statmod_rim_size_front_increase_11)==777e1604. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "eb54fdb0",
+     "label": "+12",
+     "internal": "cmn_statmod_rim_size_front_increase_12"
+    },
+    {
+     "w": "94cd50a2",
+     "label": "+13 (extreme)",
+     "internal": "cmn_statmod_rim_size_front_increase_13",
+     "note": "joaat(cmn_statmod_rim_size_front_increase_13)==94cd50a2. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Extreme: outside the shop range −3..+12 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "8697b437",
+     "label": "+14 (extreme)",
+     "internal": "cmn_statmod_rim_size_front_increase_14",
+     "note": "joaat(cmn_statmod_rim_size_front_increase_14)==8697b437. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Extreme: outside the shop range −3..+12 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "acd180aa",
+     "label": "+15 (extreme)",
+     "internal": "cmn_statmod_rim_size_front_increase_15",
+     "note": "joaat(cmn_statmod_rim_size_front_increase_15)==acd180aa. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Extreme: outside the shop range −3..+12 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "2074e7ef",
+     "label": "+16 (extreme)",
+     "internal": "cmn_statmod_rim_size_front_increase_16",
+     "note": "joaat(cmn_statmod_rim_size_front_increase_16)==2074e7ef. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Extreme: outside the shop range −3..+12 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "da285b57",
+     "label": "+17 (extreme)",
+     "internal": "cmn_statmod_rim_size_front_increase_17",
+     "note": "joaat(cmn_statmod_rim_size_front_increase_17)==da285b57. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Extreme: outside the shop range −3..+12 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "cbddbec2",
+     "label": "+18 (extreme)",
+     "internal": "cmn_statmod_rim_size_front_increase_18",
+     "note": "joaat(cmn_statmod_rim_size_front_increase_18)==cbddbec2. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Extreme: outside the shop range −3..+12 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "65adf260",
+     "label": "+19 (extreme)",
+     "internal": "cmn_statmod_rim_size_front_increase_19",
+     "note": "joaat(cmn_statmod_rim_size_front_increase_19)==65adf260. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Extreme: outside the shop range −3..+12 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "752c0dfc",
+     "label": "+20 (extreme)",
+     "internal": "cmn_statmod_rim_size_front_increase_20",
+     "note": "joaat(cmn_statmod_rim_size_front_increase_20)==752c0dfc. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 18 of 183 model-pack cars. Extreme: outside the shop range −3..+12 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "rim_size_rear",
+   "label": "Rim size, rear",
+   "options": [
+    {
+     "w": "1076392c",
+     "label": "−15 (extreme)",
+     "internal": "cmn_statmod_rim_size_rear_decrease_15",
+     "note": "joaat(cmn_statmod_rim_size_rear_decrease_15)==1076392c. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 26 of 183 model-pack cars. Extreme: outside the shop range −14..+10 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "fe3814b0",
+     "label": "−14",
+     "internal": "cmn_statmod_rim_size_rear_decrease_14"
+    },
+    {
+     "w": "fe1e1404",
+     "label": "−13",
+     "internal": "cmn_statmod_rim_size_rear_decrease_13",
+     "note": "joaat(cmn_statmod_rim_size_rear_decrease_13)==fe1e1404. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 26 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "107838b8",
+     "label": "−12",
+     "internal": "cmn_statmod_rim_size_rear_decrease_12"
+    },
+    {
+     "w": "59c14b49",
+     "label": "−11",
+     "internal": "cmn_statmod_rim_size_rear_decrease_11",
+     "note": "joaat(cmn_statmod_rim_size_rear_decrease_11)==59c14b49. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 26 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "6c06efd4",
+     "label": "−10",
+     "internal": "cmn_statmod_rim_size_rear_decrease_10",
+     "note": "joaat(cmn_statmod_rim_size_rear_decrease_10)==6c06efd4. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 26 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "950e333a",
+     "label": "−9",
+     "internal": "cmn_statmod_rim_size_rear_decrease_09",
+     "note": "joaat(cmn_statmod_rim_size_rear_decrease_09)==950e333a. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 26 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "f29eee5a",
+     "label": "−8",
+     "internal": "cmn_statmod_rim_size_rear_decrease_08",
+     "note": "joaat(cmn_statmod_rim_size_rear_decrease_08)==f29eee5a. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 26 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "b66175e0",
+     "label": "−7",
+     "internal": "cmn_statmod_rim_size_rear_decrease_07",
+     "note": "joaat(cmn_statmod_rim_size_rear_decrease_07)==b66175e0. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 26 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "a682d623",
+     "label": "−6",
+     "internal": "cmn_statmod_rim_size_rear_decrease_06"
+    },
+    {
+     "w": "59863c27",
+     "label": "−5",
+     "internal": "cmn_statmod_rim_size_rear_decrease_05"
+    },
+    {
+     "w": "47c698a8",
+     "label": "−4",
+     "internal": "cmn_statmod_rim_size_rear_decrease_04",
+     "note": "joaat(cmn_statmod_rim_size_rear_decrease_04)==47c698a8. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 26 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "06221560",
+     "label": "−3",
+     "internal": "cmn_statmod_rim_size_rear_decrease_03",
+     "note": "joaat(cmn_statmod_rim_size_rear_decrease_03)==06221560. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 26 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "744c71b3",
+     "label": "−2",
+     "internal": "cmn_statmod_rim_size_rear_decrease_02",
+     "note": "joaat(cmn_statmod_rim_size_rear_decrease_02)==744c71b3. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 26 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "2981dc1f",
+     "label": "−1",
+     "internal": "cmn_statmod_rim_size_rear_decrease_01"
+    },
+    {
+     "w": "e611c63c",
+     "label": "0",
+     "internal": "cmn_statmod_rim_size_rear_increase_00",
+     "note": "joaat(cmn_statmod_rim_size_rear_increase_00)==e611c63c. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 26 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "987e2b16",
+     "label": "+1",
+     "internal": "cmn_statmod_rim_size_rear_increase_01"
+    },
+    {
+     "w": "8a408e9b",
+     "label": "+2",
+     "internal": "cmn_statmod_rim_size_rear_increase_02"
+    },
+    {
+     "w": "bb5af0cf",
+     "label": "+3",
+     "internal": "cmn_statmod_rim_size_rear_increase_03"
+    },
+    {
+     "w": "ad145442",
+     "label": "+4",
+     "models": [
+      "sanchez"
+     ],
+     "internal": "cmn_statmod_rim_size_rear_increase_04"
+    },
+    {
+     "w": "5fb2b980",
+     "label": "+5",
+     "internal": "cmn_statmod_rim_size_rear_increase_05"
+    },
+    {
+     "w": "51791d0d",
+     "label": "+6",
+     "internal": "cmn_statmod_rim_size_rear_increase_06",
+     "note": "joaat(cmn_statmod_rim_size_rear_increase_06)==51791d0d. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 26 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "3474e309",
+     "label": "+7",
+     "internal": "cmn_statmod_rim_size_rear_increase_07",
+     "note": "joaat(cmn_statmod_rim_size_rear_increase_07)==3474e309. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 26 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "26324684",
+     "label": "+8",
+     "models": [
+      "forklift"
+     ],
+     "internal": "cmn_statmod_rim_size_rear_increase_08"
+    },
+    {
+     "w": "d716a84e",
+     "label": "+9",
+     "internal": "cmn_statmod_rim_size_rear_increase_09"
+    },
+    {
+     "w": "6bf6556f",
+     "label": "+10",
+     "internal": "cmn_statmod_rim_size_rear_increase_10"
+    },
+    {
+     "w": "5342a408",
+     "label": "+11 (extreme)",
+     "internal": "cmn_statmod_rim_size_rear_increase_11",
+     "note": "joaat(cmn_statmod_rim_size_rear_increase_11)==5342a408. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 26 of 183 model-pack cars. Extreme: outside the shop range −14..+10 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "48db8f3a",
+     "label": "+12 (extreme)",
+     "internal": "cmn_statmod_rim_size_rear_increase_12",
+     "note": "joaat(cmn_statmod_rim_size_rear_increase_12)==48db8f3a. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 26 of 183 model-pack cars. Extreme: outside the shop range −14..+10 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "0fb69cf1",
+     "label": "+13 (extreme)",
+     "internal": "cmn_statmod_rim_size_rear_increase_13",
+     "note": "joaat(cmn_statmod_rim_size_rear_increase_13)==0fb69cf1. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 26 of 183 model-pack cars. Extreme: outside the shop range −14..+10 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "3d797876",
+     "label": "+14 (extreme)",
+     "internal": "cmn_statmod_rim_size_rear_increase_14",
+     "note": "joaat(cmn_statmod_rim_size_rear_increase_14)==3d797876. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 26 of 183 model-pack cars. Extreme: outside the shop range −14..+10 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "0e411a02",
+     "label": "+15 (extreme)",
+     "internal": "cmn_statmod_rim_size_rear_increase_15",
+     "note": "joaat(cmn_statmod_rim_size_rear_increase_15)==0e411a02. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 26 of 183 model-pack cars. Extreme: outside the shop range −14..+10 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "4080fe81",
+     "label": "+16 (extreme)",
+     "internal": "cmn_statmod_rim_size_rear_increase_16",
+     "note": "joaat(cmn_statmod_rim_size_rear_increase_16)==4080fe81. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 26 of 183 model-pack cars. Extreme: outside the shop range −14..+10 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "e8d74f2f",
+     "label": "+17 (extreme)",
+     "internal": "cmn_statmod_rim_size_rear_increase_17",
+     "note": "joaat(cmn_statmod_rim_size_rear_increase_17)==e8d74f2f. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 26 of 183 model-pack cars. Extreme: outside the shop range −14..+10 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "13ec2558",
+     "label": "+18 (extreme)",
+     "internal": "cmn_statmod_rim_size_rear_increase_18",
+     "note": "joaat(cmn_statmod_rim_size_rear_increase_18)==13ec2558. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 26 of 183 model-pack cars. Extreme: outside the shop range −14..+10 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "dd693853",
+     "label": "+19 (extreme)",
+     "internal": "cmn_statmod_rim_size_rear_increase_19",
+     "note": "joaat(cmn_statmod_rim_size_rear_increase_19)==dd693853. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 26 of 183 model-pack cars. Extreme: outside the shop range −14..+10 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "21493eee",
+     "label": "+20 (extreme)",
+     "internal": "cmn_statmod_rim_size_rear_increase_20",
+     "note": "joaat(cmn_statmod_rim_size_rear_increase_20)==21493eee. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 26 of 183 model-pack cars. Extreme: outside the shop range −14..+10 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "rim_offset",
+   "label": "Rim offset",
+   "options": [
+    {
+     "w": "bc9a8c9d",
+     "label": "−3 (extreme)",
+     "internal": "cmn_statmod_rim_offset_decrease_03",
+     "note": "joaat(cmn_statmod_rim_offset_decrease_03)==bc9a8c9d. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 135 of 183 model-pack cars. Extreme: outside the shop range 0..+2 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "c684a071",
+     "label": "−2 (extreme)",
+     "internal": "cmn_statmod_rim_offset_decrease_02",
+     "note": "joaat(cmn_statmod_rim_offset_decrease_02)==c684a071. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 135 of 183 model-pack cars. Extreme: outside the shop range 0..+2 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "612f55c4",
+     "label": "−1 (extreme)",
+     "internal": "cmn_statmod_rim_offset_decrease_01",
+     "note": "joaat(cmn_statmod_rim_offset_decrease_01)==612f55c4. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 135 of 183 model-pack cars. Extreme: outside the shop range 0..+2 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    },
+    {
+     "w": "da67d6f3",
+     "label": "+1",
+     "internal": "cmn_statmod_rim_offset_increase_01",
+     "note": "joaat(cmn_statmod_rim_offset_increase_01)==da67d6f3. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 135 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "e8b5738e",
+     "label": "+2",
+     "models": [
+      "walton"
+     ],
+     "internal": "cmn_statmod_rim_offset_increase_02"
+    },
+    {
+     "w": "fe8a9f38",
+     "label": "+3 (extreme)",
+     "internal": "cmn_statmod_rim_offset_increase_03",
+     "note": "joaat(cmn_statmod_rim_offset_increase_03)==fe8a9f38. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 135 of 183 model-pack cars. Extreme: outside the shop range 0..+2 (steps in the family before, in upstream shop lists or seen in saves). Untested.",
+     "tested": false
+    }
+   ]
+  }
+ ],
+ "presets": []
+}

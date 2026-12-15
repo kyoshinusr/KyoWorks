@@ -1,0 +1,2354 @@
+{
+ "format": "saveflow-family/1",
+ "id": "handling",
+ "label": "Handling",
+ "order": 10,
+ "note": "Forced: none of these is a shop part. A pick adds its word to the car’s record and takes every other word of that type out (Apply writes it, with the other queued changes). On a model that doesn’t use a word the game may ignore it or drop it when it saves.",
+ "about": "Built by scripts/gen_handling.py from upstream Save Garage's ui/studio/studio-handling.json and studio-cars.json (GPL-3.0; the hidden handling lists are expcodes' idea); tyre names from the gta6-hash-database (MIT), hash-checked. See CREDITS.md.",
+ "kinds": [
+  {
+   "kind": "steer",
+   "label": "Steering angle",
+   "cat": "4c41a65e",
+   "options": [
+    {
+     "w": "831d42b5",
+     "label": "Steering angle 54°",
+     "models": [
+      "'78 Tulip M-100"
+     ]
+    },
+    {
+     "w": "ae9699a7",
+     "label": "Steering angle 75°",
+     "models": [
+      "'78 Tulip M-100"
+     ]
+    }
+   ],
+   "also": [
+    "14d18e6b",
+    "33d4605e",
+    "7f9363ed",
+    "a2afe62a",
+    "c5b10419",
+    "df13dedd"
+   ]
+  },
+  {
+   "kind": "traction",
+   "label": "Traction",
+   "cat": "40665bb5",
+   "options": [
+    {
+     "w": "a4066ee5",
+     "label": "All-terrain 1A (1)",
+     "models": [
+      "Trailer"
+     ]
+    },
+    {
+     "w": "ba00a9c0",
+     "label": "All-terrain 1A (2)",
+     "models": [
+      "Trailer"
+     ]
+    },
+    {
+     "w": "be1b0f1e",
+     "label": "All-terrain 1A (3)",
+     "models": [
+      "Trailer"
+     ]
+    },
+    {
+     "w": "7a74463b",
+     "label": "All-terrain 2A (1)",
+     "models": [
+      "Trailer"
+     ]
+    },
+    {
+     "w": "cc136e67",
+     "label": "All-terrain 2A (2)",
+     "models": [
+      "Trailer"
+     ]
+    },
+    {
+     "w": "edf3063f",
+     "label": "All-terrain 2A (3)",
+     "models": [
+      "Trailer"
+     ]
+    },
+    {
+     "w": "fd1a432b",
+     "label": "All-terrain 2A (4)",
+     "models": [
+      "Trailer"
+     ]
+    },
+    {
+     "w": "151aa2d5",
+     "label": "All-terrain 3A (1)",
+     "models": [
+      "Trailer"
+     ]
+    },
+    {
+     "w": "1b27527e",
+     "label": "All-terrain 3A (2)",
+     "models": [
+      "Trailer"
+     ]
+    },
+    {
+     "w": "707ccc52",
+     "label": "All-terrain 3A (3)",
+     "models": [
+      "Trailer"
+     ]
+    },
+    {
+     "w": "5aa7d621",
+     "label": "Average (1)",
+     "models": [
+      "Trailer"
+     ]
+    },
+    {
+     "w": "c4048873",
+     "label": "Average (2)",
+     "models": [
+      "Trailer"
+     ]
+    },
+    {
+     "w": "f120ed66",
+     "label": "Average (3)",
+     "models": [
+      "Trailer"
+     ]
+    },
+    {
+     "w": "c1c0b104",
+     "label": "Motocross bike",
+     "models": [
+      "Trailer"
+     ]
+    },
+    {
+     "w": "26421c2b",
+     "label": "Road bike",
+     "models": [
+      "Trailer"
+     ]
+    },
+    {
+     "w": "d3312f9d",
+     "label": "Superbike",
+     "models": [
+      "Trailer"
+     ]
+    },
+    {
+     "w": "1a42d237",
+     "label": "Track 1A (1)",
+     "models": [
+      "Trailer"
+     ]
+    },
+    {
+     "w": "a6231a8b",
+     "label": "Track 1A (2)",
+     "models": [
+      "Trailer"
+     ]
+    },
+    {
+     "w": "a63dc3f8",
+     "label": "Track 1A (3)",
+     "models": [
+      "Trailer"
+     ]
+    },
+    {
+     "w": "b309cc08",
+     "label": "Track 1A (4)",
+     "models": [
+      "Trailer"
+     ]
+    },
+    {
+     "w": "277fa04d",
+     "label": "Track 2A (1)",
+     "models": [
+      "Trailer"
+     ]
+    },
+    {
+     "w": "e135d040",
+     "label": "Track 2A (2)",
+     "models": [
+      "Trailer"
+     ]
+    },
+    {
+     "w": "f6a7ec8d",
+     "label": "Track 2A (3)",
+     "models": [
+      "Trailer"
+     ]
+    },
+    {
+     "w": "06dca2df",
+     "label": "Track 3A (1)",
+     "models": [
+      "Trailer"
+     ]
+    },
+    {
+     "w": "7591a50c",
+     "label": "Track 3A (2)",
+     "models": [
+      "Trailer"
+     ]
+    },
+    {
+     "w": "899a9b73",
+     "label": "Track 3A (3)",
+     "models": [
+      "Trailer"
+     ]
+    },
+    {
+     "w": "ff4219f8",
+     "label": "Track 3A (4)",
+     "models": [
+      "Trailer"
+     ]
+    },
+    {
+     "w": "e6018088",
+     "label": "Tyre type 042a49be",
+     "models": [
+      "Trailer"
+     ]
+    },
+    {
+     "w": "39f64f9c",
+     "label": "Tyre type 346ca18a",
+     "models": [
+      "Trailer"
+     ]
+    },
+    {
+     "w": "25608a07",
+     "label": "Tyre type 4a31910e",
+     "models": [
+      "Trailer"
+     ]
+    },
+    {
+     "w": "31f35263",
+     "label": "Tyre type fefd644f",
+     "models": [
+      "Bison 3800"
+     ]
+    }
+   ],
+   "also": []
+  },
+  {
+   "kind": "tyres",
+   "label": "Tyres",
+   "cat": "tyres",
+   "options": [
+    {
+     "w": "cb364a52",
+     "label": "Aircraft 1",
+     "internal": "tyre_aircraft_001",
+     "models": [
+      "015A",
+      "300-H",
+      "Cargobob",
+      "Duster",
+      "Mallard",
+      "Mammatus",
+      "Nimbus",
+      "P-996 LAZER",
+      "Shamal",
+      "Swift",
+      "Volatus"
+     ]
+    },
+    {
+     "w": "13aa41ed",
+     "label": "Bicycle BMX 1",
+     "internal": "tyre_bicycle_bmx_001",
+     "models": [
+      "BMX",
+      "Crusher",
+      "Erode",
+      "Scorcher"
+     ]
+    },
+    {
+     "w": "6d37131e",
+     "label": "Bicycle fat 1",
+     "internal": "tyre_bicycle_fat_001",
+     "models": [
+      "Wheelchair"
+     ]
+    },
+    {
+     "w": "e75ef7af",
+     "label": "Bicycle hybrid 1",
+     "internal": "tyre_bicycle_hybrid_001",
+     "models": [
+      "Cruiser",
+      "Erode"
+     ]
+    },
+    {
+     "w": "35864086",
+     "label": "Bicycle mountain 1",
+     "internal": "tyre_bicycle_mountain_001",
+     "models": [
+      "Erode",
+      "Scorcher"
+     ]
+    },
+    {
+     "w": "b3445731",
+     "label": "Bicycle road 1",
+     "internal": "tyre_bicycle_road_001",
+     "models": [
+      "Aerobike",
+      "Lombike"
+     ]
+    },
+    {
+     "w": "56544852",
+     "label": "Car 1",
+     "internal": "tyre_car_001",
+     "models": [
+      "'07 Buffalo",
+      "'19 Buffalo",
+      "'20 Impaler",
+      "'32 Golfer",
+      "'32 Hustler",
+      "'50 Hermes",
+      "'55 Bobcat 500",
+      "'55 Stanier",
+      "'56 Slamvan",
+      "'59 Devanity",
+      "'61 Sungrazer",
+      "'64 Coquette",
+      "'64 Mamba GT",
+      "'65 Buccaneer",
+      "'65 Chino",
+      "'65 Dominator",
+      "'67 Transgressor",
+      "'67 Yosemite",
+      "'68 Stallion",
+      "'70 Ganado",
+      "'70 Reclaimer",
+      "'71 Parkland",
+      "'72 Deviant",
+      "'72 Picador",
+      "'72 Tulip",
+      "'74 Vamos",
+      "'74 Youga",
+      "'77 Manana",
+      "'77 Phoenix",
+      "'78 Journey",
+      "'78 Tulip M-100",
+      "'79 Youga XL",
+      "'80 Impaler",
+      "'81 Walton",
+      "'82 Caddy",
+      "'82 Ruiner",
+      "'84 Bobcat XL",
+      "'84 Rebel",
+      "'85 Blista",
+      "'85 Emperor",
+      "'85 Futo",
+      "'85 Sentinel",
+      "'85 Woodland",
+      "'86 Rancher",
+      "'90 Elegy",
+      "'90 Lasso",
+      "'92 Grouse",
+      "'93 Arcturus",
+      "'95 Bison 900",
+      "'95 Cheetah",
+      "'95 Hellion",
+      "'95 Impaler SZ",
+      "'95 Trotter",
+      "'96 Infernus",
+      "'97 Penumbra FF",
+      "'98 Burrito",
+      "'98 Feroci",
+      "'98 Stanier",
+      "8F Drafter",
+      "APOC",
+      "Akane",
+      "Aleutian",
+      "Allander",
+      "Animus",
+      "Asterope GZ",
+      "Astron",
+      "Baller",
+      "Baller ST-D",
+      "Banshee",
+      "Bison",
+      "Bison 1800",
+      "Bison 3800",
+      "Boat Trailer",
+      "Bogan",
+      "Boomazoom",
+      "Caddy",
+      "Cavalcade XL",
+      "Chavos XS",
+      "Comet S2",
+      "Coquette",
+      "Coquette D10",
+      "Cypher",
+      "Dominator ASP",
+      "Dorado '00",
+      "Dubsta",
+      "FR36",
+      "Gauntlet Hellfire",
+      "Granger",
+      "Granger 3600LX",
+      "Gresley XT",
+      "Greta",
+      "Growler",
+      "Intruder",
+      "Jubilee",
+      "Jugular",
+      "Landstalker XL",
+      "Lowline",
+      "Mesa",
+      "Metromule",
+      "Montagne",
+      "Montagne Pickup",
+      "Montagne XL",
+      "Mule",
+      "PMP 700",
+      "Packer",
+      "Paragon",
+      "Penumbra",
+      "Primo",
+      "Quad Trailer",
+      "Raiden",
+      "Rebla GTS",
+      "Reclaimer",
+      "Rumpo",
+      "Sandking XT",
+      "Schafter S",
+      "Schafter V12",
+      "Schutzen",
+      "Shifter",
+      "Shuttle",
+      "Sojourn",
+      "Speedo",
+      "Spritz",
+      "Stanier G2",
+      "Sugoi",
+      "Sultan",
+      "Tailgater S",
+      "Tempesta",
+      "Toros",
+      "Trailer",
+      "Transient",
+      "V-STR",
+      "Vectre",
+      "Verus",
+      "Vivanite",
+      "Voyager",
+      "Windsor Drop",
+      "Wyman Trailer",
+      "XLS",
+      "Yosemite 1500"
+     ]
+    },
+    {
+     "w": "168c3d09",
+     "label": "Drag 1",
+     "internal": "tyre_drag_001",
+     "models": [
+      "'32 Golfer",
+      "'32 Hustler",
+      "'55 Stanier",
+      "'56 Slamvan",
+      "'64 Mamba GT",
+      "'65 Chino",
+      "'67 Transgressor",
+      "'69 Gauntlet Custom",
+      "'72 Picador",
+      "'77 Phoenix",
+      "'95 Impaler SZ"
+     ]
+    },
+    {
+     "w": "e03cd06b",
+     "label": "Drag 2",
+     "internal": "tyre_drag_002",
+     "models": [
+      "'56 Slamvan",
+      "'64 Mamba GT",
+      "'67 Transgressor",
+      "'68 Stallion",
+      "'74 Vamos",
+      "'77 Phoenix",
+      "'78 Tulip M-100",
+      "'95 Hellion",
+      "Gauntlet Hellfire",
+      "Kit Car",
+      "Vigero ZX"
+     ]
+    },
+    {
+     "w": "d3688fd7",
+     "label": "Drift 1",
+     "internal": "tyre_drift_001",
+     "models": [
+      "'90 Elegy",
+      "Sugoi"
+     ]
+    },
+    {
+     "w": "4046e992",
+     "label": "Drift 2",
+     "internal": "tyre_drift_002",
+     "models": [
+      "'78 Tulip M-100",
+      "'85 Sentinel",
+      "'97 Penumbra FF",
+      "Jugular",
+      "Landstalker XL"
+     ]
+    },
+    {
+     "w": "2de5c4d0",
+     "label": "Drift 3",
+     "internal": "tyre_drift_003",
+     "models": [
+      "'85 Sentinel",
+      "FR36",
+      "Itali RSX"
+     ]
+    },
+    {
+     "w": "1c882215",
+     "label": "Drift 4",
+     "internal": "tyre_drift_004",
+     "models": [
+      "Jugular"
+     ]
+    },
+    {
+     "w": "1b521fa9",
+     "label": "Drift 5",
+     "internal": "tyre_drift_005",
+     "models": [
+      "'19 Buffalo",
+      "Montagne",
+      "Schafter S"
+     ]
+    },
+    {
+     "w": "b2144570",
+     "label": "Dump 1",
+     "internal": "tyre_dump_001",
+     "models": [
+      "Airtug",
+      "Dump",
+      "Lifta",
+      "Ripley",
+      "Trailer"
+     ]
+    },
+    {
+     "w": "e00aa295",
+     "label": "Low-profile 1",
+     "internal": "tyre_lowpro_001",
+     "models": [
+      "'71 Parkland",
+      "'77 Phoenix",
+      "'82 Ruiner",
+      "'90 Elegy",
+      "'95 Cheetah",
+      "'96 Infernus",
+      "'97 Penumbra FF",
+      "'98 Burrito",
+      "'98 Feroci",
+      "8F Drafter",
+      "APOC",
+      "Astron",
+      "Banshee",
+      "Carbonizzare",
+      "Cavalcade XL",
+      "Comet S2",
+      "Coquette",
+      "Coquette D10",
+      "Cypher",
+      "Dominator",
+      "Dominator GT",
+      "Dubsta",
+      "Emerus",
+      "Furia",
+      "Gauntlet Hellfire",
+      "Greta",
+      "Growler",
+      "Itali RSX",
+      "Jubilee",
+      "Jugular",
+      "Neon",
+      "Paragon",
+      "Schafter S",
+      "Schafter V12",
+      "Sultan",
+      "Tailgater S",
+      "Tempesta",
+      "Thrax",
+      "Toros",
+      "Vigero ZX",
+      "Vitello",
+      "Windsor Drop",
+      "Zorrusso"
+     ]
+    },
+    {
+     "w": "ad823d7d",
+     "label": "Low-profile 2",
+     "internal": "tyre_lowpro_002",
+     "models": [
+      "Furia"
+     ]
+    },
+    {
+     "w": "99efa6cc",
+     "label": "Lowrider 1",
+     "internal": "tyre_lowrider_001",
+     "models": [
+      "'61 Sungrazer",
+      "'64 Mamba GT",
+      "'65 Buccaneer",
+      "'65 Chino",
+      "'72 Picador",
+      "'77 Manana",
+      "'80 Impaler",
+      "'82 Caddy",
+      "'85 Emperor",
+      "Primo"
+     ]
+    },
+    {
+     "w": "ad43cd58",
+     "label": "Lowrider 2",
+     "internal": "tyre_lowrider_002",
+     "models": [
+      "'81 Walton",
+      "Cruiser"
+     ]
+    },
+    {
+     "w": "c81d4e5b",
+     "label": "Monster 1",
+     "internal": "tyre_monster_001",
+     "models": [
+      "'84 Rebel",
+      "'86 Rancher",
+      "Banshee",
+      "Caracara 4x4",
+      "Wastelander"
+     ]
+    },
+    {
+     "w": "d651eac4",
+     "label": "Monster 2",
+     "internal": "tyre_monster_002",
+     "models": [
+      "'20 Marshall",
+      "'68 Stallion",
+      "'77 Bandito",
+      "Swamp Blaster"
+     ]
+    },
+    {
+     "w": "33bc8b03",
+     "label": "Motorbike 1",
+     "internal": "tyre_motorbike_001",
+     "models": [
+      "'03 Double-T",
+      "Alvino V1",
+      "Aphid",
+      "Avarus",
+      "Carbon RS",
+      "Esskey",
+      "FAN-E",
+      "FCR 1000",
+      "Lectro",
+      "Manchez",
+      "Nightblade",
+      "Nimbe",
+      "Pulsebike",
+      "Ragno",
+      "SFB 1000",
+      "Sanchez",
+      "Sovereign 107",
+      "Zombie Bobber"
+     ]
+    },
+    {
+     "w": "63f59c43",
+     "label": "Motorbike american 1",
+     "internal": "tyre_motorbike_american_001",
+     "models": [
+      "Alvino V1",
+      "Avarus",
+      "Carbon RS",
+      "Esskey",
+      "FCR 1000"
+     ]
+    },
+    {
+     "w": "9fdfdd32",
+     "label": "Motorbike off-road 1",
+     "internal": "tyre_motorbike_offroad_001",
+     "models": [
+      "'72 Cliffhanger",
+      "'72 Enduro",
+      "Manchez",
+      "Nimbe",
+      "Sanchez"
+     ]
+    },
+    {
+     "w": "d2d6d515",
+     "label": "Motorbike vintage 1",
+     "internal": "tyre_motorbike_vintage_001",
+     "models": [
+      "Nightblade",
+      "Ragno",
+      "Sovereign 107",
+      "Zombie Bobber"
+     ]
+    },
+    {
+     "w": "d79b0f83",
+     "label": "Mud 1",
+     "internal": "tyre_mud_001",
+     "models": [
+      "'82 Crawler",
+      "'84 Rebel",
+      "'86 Rancher",
+      "'95 Bison 900",
+      "Caracara 4x4",
+      "Kamacho",
+      "Outlaw",
+      "Wastelander"
+     ]
+    },
+    {
+     "w": "2ef6707a",
+     "label": "Muscle 1",
+     "internal": "tyre_muscle_001",
+     "models": [
+      "'07 Buffalo",
+      "'32 Hustler",
+      "'55 Bobcat 500",
+      "'56 Slamvan",
+      "'59 Devanity",
+      "'61 Sungrazer",
+      "'64 Mamba GT",
+      "'65 Buccaneer",
+      "'65 Chino",
+      "'65 Dominator",
+      "'67 Transgressor",
+      "'68 Stallion",
+      "'69 Gauntlet Custom",
+      "'70 Ganado",
+      "'70 Reclaimer",
+      "'71 Parkland",
+      "'72 Deviant",
+      "'72 Picador",
+      "'74 Vamos",
+      "'74 Youga",
+      "'77 Manana",
+      "'77 Phoenix",
+      "'78 Tulip M-100",
+      "'79 Youga XL",
+      "'80 Impaler",
+      "'81 Walton",
+      "'82 Ruiner",
+      "'84 Bobcat XL",
+      "'84 Rebel",
+      "'85 Emperor",
+      "'85 Woodland",
+      "'86 Rancher",
+      "Dominator",
+      "Dominator ASP",
+      "Primo",
+      "Toros",
+      "Windsor Drop"
+     ]
+    },
+    {
+     "w": "05381cfe",
+     "label": "Muscle 2",
+     "internal": "tyre_muscle_002",
+     "models": [
+      "'32 Hustler",
+      "'65 Chino",
+      "'65 Dominator",
+      "'68 Stallion",
+      "'69 Gauntlet Custom",
+      "'70 Ganado",
+      "'72 Picador",
+      "'72 Tulip",
+      "'74 Vamos",
+      "'77 Phoenix",
+      "'78 Tulip M-100",
+      "'82 Ruiner",
+      "Gauntlet Hellfire",
+      "Kit Car",
+      "Vigero ZX"
+     ]
+    },
+    {
+     "w": "14d06071",
+     "label": "Off-road 1",
+     "internal": "tyre_offroad_001",
+     "models": [
+      "'73 Injection",
+      "'78 Tulip M-100",
+      "'84 Rebel",
+      "'85 Emperor",
+      "'86 Rancher",
+      "APC",
+      "Astron",
+      "Bison 1800",
+      "Blast",
+      "Caracara 4x4",
+      "Contender",
+      "Dorado '00",
+      "Grain Trailer",
+      "Verus",
+      "Wastelander"
+     ]
+    },
+    {
+     "w": "a70104d4",
+     "label": "Off-road 2",
+     "internal": "tyre_offroad_002",
+     "models": [
+      "'59 Devanity",
+      "'65 Chino",
+      "'67 Dominator Buggy",
+      "'67 Yosemite",
+      "'70 Reclaimer",
+      "'70 Riata",
+      "'71 Parkland",
+      "'72 Enduro",
+      "'72 Picador",
+      "'73 Injection",
+      "'74 Vamos",
+      "'77 Bandito",
+      "'77 Phoenix",
+      "'81 Walton",
+      "'82 Crawler",
+      "'84 Bobcat XL",
+      "'84 Rebel",
+      "'85 Futo",
+      "'86 Rancher",
+      "'92 Patriot",
+      "'95 Bison",
+      "'95 Bison 900",
+      "'95 Hellion",
+      "'95 Impaler SZ",
+      "APC",
+      "Baller ST-D",
+      "Bison 1800",
+      "Bison 3800",
+      "Blast",
+      "Boomazoom",
+      "Brigade",
+      "Caddy",
+      "Caracara 4x4",
+      "Contender",
+      "Dorado '00",
+      "Dubsta",
+      "Kamacho",
+      "Manchez",
+      "Mesa",
+      "Montagne Pickup",
+      "Montagne XL",
+      "Outlaw",
+      "Ridgway",
+      "Sandking XL",
+      "Sandking XT",
+      "Street Blazer",
+      "Verus"
+     ]
+    },
+    {
+     "w": "33ab00cf",
+     "label": "Off-road 2D 1",
+     "internal": "tyre_offroad2d_001",
+     "models": [
+      "'65 Buccaneer",
+      "'67 Dominator Buggy",
+      "'70 Reclaimer",
+      "'70 Riata",
+      "'71 Parkland",
+      "'72 Tulip",
+      "'73 Injection",
+      "'77 Bandito",
+      "'78 Journey",
+      "'80 Impaler",
+      "'81 Walton",
+      "'82 Crawler",
+      "'82 Ruiner",
+      "'83 Moocher",
+      "'84 Bobcat XL",
+      "'84 Rebel",
+      "'85 Futo",
+      "'86 Rancher",
+      "'90 Elegy",
+      "'92 Patriot",
+      "'95 Bison 900",
+      "'95 Hellion",
+      "'98 Stanier",
+      "Baller ST-D",
+      "Bison",
+      "Bison 1800",
+      "Boomazoom",
+      "Boxville",
+      "Brigade",
+      "Caddy",
+      "Caracara 4x4",
+      "Contender",
+      "Dorado '00",
+      "Dubsta",
+      "Greta",
+      "Jubilee",
+      "Kamacho",
+      "Landstalker XL",
+      "Mesa",
+      "Montagne Pickup",
+      "Montagne XL",
+      "Outlaw",
+      "Primo",
+      "Riata",
+      "Ridgway",
+      "Ripley",
+      "Sandking XL",
+      "Sultan",
+      "Tempesta",
+      "Trailer",
+      "Wastelander"
+     ]
+    },
+    {
+     "w": "9cd63c42",
+     "label": "Quad american 1",
+     "internal": "tyre_quad_american_001",
+     "models": [
+      "'82 Crawler",
+      "'84 Bobcat XL",
+      "'86 Rancher",
+      "'95 Bison 900",
+      "Bison 1800",
+      "Bison 3800",
+      "Blast",
+      "Contender",
+      "Dorado '00",
+      "Outlaw",
+      "Sandking XL",
+      "Verus"
+     ]
+    },
+    {
+     "w": "6abd5811",
+     "label": "Quad american 2",
+     "internal": "tyre_quad_american_002",
+     "models": [
+      "'73 Injection",
+      "Street Blazer",
+      "Verus"
+     ]
+    },
+    {
+     "w": "786b0099",
+     "label": "Quad off-road 1",
+     "internal": "tyre_quad_offroad_001",
+     "models": [
+      "'67 Yosemite",
+      "'84 Rebel",
+      "'86 Rancher",
+      "'95 Bison 900",
+      "Bison 1800",
+      "Blast",
+      "Caracara 4x4",
+      "Contender",
+      "Outlaw",
+      "Verus"
+     ]
+    },
+    {
+     "w": "421e1400",
+     "label": "Quad off-road 2",
+     "internal": "tyre_quad_offroad_002",
+     "models": [
+      "'77 Bandito",
+      "'81 Walton",
+      "'84 Rebel",
+      "Caddy",
+      "Street Blazer"
+     ]
+    },
+    {
+     "w": "c2a89517",
+     "label": "Quad off-road 5",
+     "internal": "tyre_quad_offroad_005",
+     "models": [
+      "'73 Injection",
+      "Dorado '00",
+      "Verus"
+     ]
+    },
+    {
+     "w": "93184c07",
+     "label": "Race 1",
+     "internal": "tyre_race_001",
+     "models": [
+      "'19 Buffalo",
+      "8F Drafter",
+      "Comet S2",
+      "Coquette D10",
+      "Growler",
+      "Tempesta",
+      "V-STR",
+      "Vitello"
+     ]
+    },
+    {
+     "w": "a240ea58",
+     "label": "Race 2",
+     "internal": "tyre_race_002",
+     "models": [
+      "'70 Ganado",
+      "'95 Cheetah",
+      "'97 Penumbra FF",
+      "Banshee",
+      "Emerus",
+      "Growler",
+      "Tempesta",
+      "Thrax"
+     ]
+    },
+    {
+     "w": "7edd9473",
+     "label": "Rally 1",
+     "internal": "tyre_rally_001",
+     "models": [
+      "'65 Dominator",
+      "'96 Infernus",
+      "Chavos XS",
+      "Coquette D10",
+      "Cypher",
+      "Emerus",
+      "Growler",
+      "Jugular",
+      "Kit Car",
+      "V-STR",
+      "Vitello"
+     ]
+    },
+    {
+     "w": "8d7c31b0",
+     "label": "Rally 2",
+     "internal": "tyre_rally_002",
+     "models": [
+      "'61 Sungrazer",
+      "Caddy",
+      "Caracara 4x4",
+      "Cypher",
+      "Sugoi",
+      "Sultan",
+      "Tailgater S"
+     ]
+    },
+    {
+     "w": "c50b83f2",
+     "label": "Track 1",
+     "internal": "tyre_track_001",
+     "models": [
+      "'90 Elegy",
+      "FR36",
+      "Mule"
+     ]
+    },
+    {
+     "w": "8f161808",
+     "label": "Track 2",
+     "internal": "tyre_track_002",
+     "models": [
+      "'64 Coquette",
+      "'79 Youga XL",
+      "'85 Blista",
+      "'90 Elegy",
+      "'95 Cheetah",
+      "'97 Penumbra FF",
+      "Baller",
+      "Banshee",
+      "Carbonizzare",
+      "Comet S2",
+      "Coquette",
+      "Coquette D10",
+      "Cypher",
+      "Dominator",
+      "Dominator ASP",
+      "Dominator GT",
+      "Emerus",
+      "FR36",
+      "Furia",
+      "Gauntlet Hellfire",
+      "Growler",
+      "Itali RSX",
+      "Neon",
+      "Paragon",
+      "Rebla GTS",
+      "Schafter S",
+      "Schutzen",
+      "Sugoi",
+      "Sultan",
+      "Tempesta",
+      "Thrax",
+      "Transient",
+      "Verus",
+      "Vigero ZX",
+      "Vitello",
+      "Zorrusso"
+     ]
+    },
+    {
+     "w": "18c4f848",
+     "label": "Tractor 1",
+     "internal": "tyre_tractor_001",
+     "models": [
+      "'67 Dominator Buggy",
+      "'67 Yosemite",
+      "'86 Rancher",
+      "'99 Fieldmaster",
+      "Dorado '00",
+      "Furrow TC 2350",
+      "Mucker",
+      "Sprayer",
+      "Swamp Blaster",
+      "TH42 Telehandler"
+     ]
+    },
+    {
+     "w": "56da48e9",
+     "label": "Truck 1",
+     "internal": "tyre_truck_001",
+     "models": [
+      "'74 Youga",
+      "'78 Journey",
+      "'80 Yankee",
+      "'81 Phantom Custom",
+      "'83 Moocher",
+      "'84 Bobcat XL",
+      "'84 Rebel",
+      "'95 Bison 900",
+      "'95 Hellion",
+      "'97 Benson",
+      "'98 Burrito",
+      "'99 Stockade",
+      "Advert Trailer",
+      "Airport Bus",
+      "Aleutian",
+      "Ambulance",
+      "Baggage Trailer",
+      "Bale Trailer",
+      "Biff",
+      "Bison",
+      "Bison 1800",
+      "Bison 3800",
+      "Boat Trailer",
+      "Boxville",
+      "Bus",
+      "Contender",
+      "Dashound",
+      "Dorado '00",
+      "Gooseneck Trailer",
+      "Greta",
+      "Guardian TX2",
+      "Hauler",
+      "Iota",
+      "Landstalker XL",
+      "MB2-10",
+      "Montagne",
+      "Montagne Pickup",
+      "Mule",
+      "Packer",
+      "Police Riot",
+      "Pumper",
+      "Quad Trailer",
+      "Rental Bus",
+      "Rubble",
+      "Rumpo",
+      "Sandking XL",
+      "Sandking XT",
+      "Shifter",
+      "Sojourn",
+      "Speedo",
+      "Spritz",
+      "Taco Van",
+      "Tipper",
+      "Trailer",
+      "Trailers",
+      "Yosemite 1500",
+      "bus2_dmg"
+     ]
+    },
+    {
+     "w": "273dd8e8",
+     "label": "V-drag 2",
+     "internal": "tyre_vdrag_002",
+     "models": [
+      "'32 Hustler",
+      "'56 Slamvan"
+     ]
+    },
+    {
+     "w": "e03b3294",
+     "label": "Vintage 1",
+     "internal": "tyre_vintage_001",
+     "models": [
+      "'50 Hermes",
+      "'55 Bobcat 500",
+      "'55 Stanier",
+      "'59 Devanity",
+      "'61 Sungrazer",
+      "'65 Chino",
+      "'68 Stallion",
+      "'77 Manana",
+      "'81 Walton",
+      "'82 Crawler",
+      "'82 Ruiner",
+      "'84 Rebel",
+      "'86 Rancher",
+      "Guardian TX2",
+      "Kit Car",
+      "Speedo"
+     ]
+    },
+    {
+     "w": "d2059629",
+     "label": "Vintage 2",
+     "internal": "tyre_vintage_002",
+     "models": [
+      "'56 Slamvan",
+      "'64 Coquette"
+     ]
+    },
+    {
+     "w": "0757f1a8",
+     "label": "Tyres 0757f1a8",
+     "internal": null,
+     "models": [
+      "Metromule"
+     ]
+    },
+    {
+     "w": "2235db34",
+     "label": "Tyres 2235db34",
+     "internal": null,
+     "models": [
+      "Freight Trailer",
+      "Trailer"
+     ]
+    },
+    {
+     "w": "ff386b0f",
+     "label": "Tyres ff386b0f",
+     "internal": null,
+     "models": [
+      "Sprayer"
+     ]
+    }
+   ],
+   "also": []
+  },
+  {
+   "kind": "susp",
+   "label": "Suspension (ride height)",
+   "cat": "e6de018f",
+   "options": [
+    {
+     "w": "36061667",
+     "label": "Lower 0.3",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "103049d4",
+     "label": "Lower 0.29",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "01e6ad41",
+     "label": "Lower 0.28",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "c725b7bc",
+     "label": "Lower 0.27",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "204d6a0e",
+     "label": "Lower 0.26",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "e85b7a27",
+     "label": "Lower 0.25",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "da9cdeaa",
+     "label": "Lower 0.24",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "7c2c21ca",
+     "label": "Lower 0.23",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "6d6a8447",
+     "label": "Lower 0.22",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "355b942e",
+     "label": "Lower 0.21",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "8fb548dc",
+     "label": "Lower 0.2",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "4c773c35",
+     "label": "Lower 0.19",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "3ab998ba",
+     "label": "Lower 0.18",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "28eb751e",
+     "label": "Lower 0.17",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "1732d1ad",
+     "label": "Lower 0.16",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "8602af4b",
+     "label": "Lower 0.15",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "73b70ab4",
+     "label": "Lower 0.14",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "6a7e7843",
+     "label": "Lower 0.13",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "502a439b",
+     "label": "Lower 0.12",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "5d36de10",
+     "label": "Lower 0.11",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "6d067daf",
+     "label": "Lower 0.1",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "e46beb24",
+     "label": "Lower 0.09",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "b6a20f91",
+     "label": "Lower 0.08",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "0944b4cd",
+     "label": "Lower 0.07",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "d32f48ab",
+     "label": "Lower 0.06",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "2e337eaa",
+     "label": "Lower 0.05",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "f865130e",
+     "label": "Lower 0.04",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "31c205c7",
+     "label": "Lower 0.03",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "1bf8da35",
+     "label": "Lower 0.02",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "5aac579b",
+     "label": "Lower 0.01",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "a43dc78e",
+     "label": "Raise 0.01",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "96b2ac78",
+     "label": "Raise 0.02",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "87d10eb5",
+     "label": "Raise 0.03",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "6a52d3b9",
+     "label": "Raise 0.04",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "203b4013",
+     "label": "Raise 0.05",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "37106dbd",
+     "label": "Raise 0.06",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "4bef977b",
+     "label": "Raise 0.07",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "5a7a3490",
+     "label": "Raise 0.08",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "df853ea8",
+     "label": "Raise 0.09",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "756154f6",
+     "label": "Raise 0.1",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "270fb850",
+     "label": "Raise 0.11",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "1ae61ffd",
+     "label": "Raise 0.12",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "bcb963a5",
+     "label": "Raise 0.13",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "ae72c718",
+     "label": "Raise 0.14",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "602d2a8e",
+     "label": "Raise 0.15",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "51ef8e13",
+     "label": "Raise 0.16",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "ed21c475",
+     "label": "Raise 0.17",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "a0dd2bf1",
+     "label": "Raise 0.18",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "92a38f7e",
+     "label": "Raise 0.19",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "5c912476",
+     "label": "Raise 0.2",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "b7e8db30",
+     "label": "Raise 0.21",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "5aa020a0",
+     "label": "Raise 0.22",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "513e0ddc",
+     "label": "Raise 0.23",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "7efde95b",
+     "label": "Raise 0.24",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "f5a5d6a5",
+     "label": "Raise 0.25",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "a49b3495",
+     "label": "Raise 0.26",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "960c9778",
+     "label": "Raise 0.27",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "c418738f",
+     "label": "Raise 0.28",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "ddff275c",
+     "label": "Raise 0.29",
+     "models": [
+      "Alvino V1"
+     ]
+    },
+    {
+     "w": "597180f7",
+     "label": "Raise 0.3",
+     "models": [
+      "Alvino V1"
+     ]
+    }
+   ],
+   "also": []
+  },
+  {
+   "kind": "suspFront",
+   "label": "Front suspension",
+   "cat": "5dabd1fe",
+   "options": [
+    {
+     "w": "6bf6e389",
+     "label": "Lower 0.22",
+     "models": [
+      "Guardian TX2"
+     ]
+    },
+    {
+     "w": "57fdba73",
+     "label": "Lower 0.11",
+     "models": [
+      "'79 Youga XL"
+     ]
+    },
+    {
+     "w": "aa2fded6",
+     "label": "Lower 0.1",
+     "models": [
+      "'84 Rebel"
+     ]
+    },
+    {
+     "w": "2754539d",
+     "label": "Lower 0.09",
+     "models": [
+      "'56 Slamvan"
+     ]
+    },
+    {
+     "w": "85048f00",
+     "label": "Lower 0.07",
+     "models": [
+      "'56 Slamvan"
+     ]
+    },
+    {
+     "w": "93642bbf",
+     "label": "Lower 0.06",
+     "models": [
+      "'72 Picador"
+     ]
+    },
+    {
+     "w": "e0bac66b",
+     "label": "Lower 0.05",
+     "models": [
+      "'77 Bandito"
+     ]
+    },
+    {
+     "w": "ee496188",
+     "label": "Lower 0.04",
+     "models": [
+      "Outlaw"
+     ]
+    },
+    {
+     "w": "5a0338fa",
+     "label": "Lower 0.03",
+     "models": [
+      "'55 Bobcat 500"
+     ]
+    },
+    {
+     "w": "a78cd40c",
+     "label": "Lower 0.02",
+     "models": [
+      "Dominator"
+     ]
+    },
+    {
+     "w": "85658fbe",
+     "label": "Lower 0.01",
+     "models": [
+      "Dominator ASP"
+     ]
+    },
+    {
+     "w": "4271d8de",
+     "label": "Raise 0.02",
+     "models": [
+      "'67 Yosemite"
+     ]
+    },
+    {
+     "w": "707a34da",
+     "label": "Raise 0.03",
+     "models": [
+      "'65 Chino"
+     ]
+    },
+    {
+     "w": "5e279035",
+     "label": "Raise 0.04",
+     "models": [
+      "Verus"
+     ]
+    },
+    {
+     "w": "70973528",
+     "label": "Raise 0.05",
+     "models": [
+      "'78 Tulip M-100"
+     ]
+    },
+    {
+     "w": "5f0091fb",
+     "label": "Raise 0.06",
+     "models": [
+      "Blast"
+     ]
+    },
+    {
+     "w": "8d21ee3d",
+     "label": "Raise 0.07",
+     "models": [
+      "Blast"
+     ]
+    },
+    {
+     "w": "7b444a82",
+     "label": "Raise 0.08",
+     "models": [
+      "'85 Futo"
+     ]
+    },
+    {
+     "w": "a66ea0d6",
+     "label": "Raise 0.09",
+     "models": [
+      "Caddy"
+     ]
+    },
+    {
+     "w": "33513931",
+     "label": "Raise 0.1",
+     "models": [
+      "Sandking XL"
+     ]
+    }
+   ],
+   "also": [
+    "069598c4",
+    "081e1ab5",
+    "19d7be28",
+    "20671351",
+    "232151db",
+    "25ef9e6e",
+    "261a9a58",
+    "35e8f0c6",
+    "36d8f82a",
+    "38557c43",
+    "4184558b",
+    "4fa56d6d",
+    "502df2ea",
+    "52a0f7c4",
+    "541d7c35",
+    "5abd8809",
+    "5d4808b6",
+    "5db34702",
+    "648f539a",
+    "6b202466",
+    "6f4bacb9",
+    "7675f767",
+    "7955c0d1",
+    "79644556",
+    "7cfc481a",
+    "828d90b6",
+    "8589da19",
+    "879ee1cb",
+    "8bd065c2",
+    "9836bc08",
+    "99aa0175",
+    "b3faba82",
+    "baf0805b",
+    "c5ab96f1",
+    "cdaf25d8",
+    "d4cb3530",
+    "e2d213c8",
+    "ef6dea75",
+    "f12aeccf",
+    "fe6f8534"
+   ]
+  },
+  {
+   "kind": "suspRear",
+   "label": "Rear suspension",
+   "cat": "d2ba6a19",
+   "options": [
+    {
+     "w": "d1793dc2",
+     "label": "Lower 0.2",
+     "models": [
+      "Guardian TX2"
+     ]
+    },
+    {
+     "w": "9e9e4c8d",
+     "label": "Lower 0.07",
+     "models": [
+      "'67 Yosemite"
+     ]
+    },
+    {
+     "w": "d58a3a68",
+     "label": "Lower 0.06",
+     "models": [
+      "'77 Phoenix"
+     ]
+    },
+    {
+     "w": "bb4905e6",
+     "label": "Lower 0.05",
+     "models": [
+      "Dominator ASP"
+     ]
+    },
+    {
+     "w": "f1c5f2df",
+     "label": "Lower 0.04",
+     "models": [
+      "'65 Chino"
+     ]
+    },
+    {
+     "w": "e777de43",
+     "label": "Lower 0.03",
+     "models": [
+      "Dominator ASP"
+     ]
+    },
+    {
+     "w": "fa1183d2",
+     "label": "Lower 0.02",
+     "models": [
+      "'78 Tulip M-100"
+     ]
+    },
+    {
+     "w": "e4605870",
+     "label": "Lower 0.01",
+     "models": [
+      "'65 Chino"
+     ]
+    },
+    {
+     "w": "f4554a3a",
+     "label": "Raise 0.01",
+     "models": [
+      "'65 Chino"
+     ]
+    },
+    {
+     "w": "e9de354c",
+     "label": "Raise 0.02",
+     "models": [
+      "Outlaw"
+     ]
+    },
+    {
+     "w": "0fb100f1",
+     "label": "Raise 0.03",
+     "models": [
+      "'78 Tulip M-100"
+     ]
+    },
+    {
+     "w": "0572ec75",
+     "label": "Raise 0.04",
+     "models": [
+      "'56 Slamvan"
+     ]
+    },
+    {
+     "w": "4efcff88",
+     "label": "Raise 0.05",
+     "models": [
+      "'77 Bandito"
+     ]
+    },
+    {
+     "w": "3cd35b35",
+     "label": "Raise 0.06",
+     "models": [
+      "'56 Slamvan"
+     ]
+    },
+    {
+     "w": "2aa636d3",
+     "label": "Raise 0.07",
+     "models": [
+      "Blast"
+     ]
+    },
+    {
+     "w": "17e3914e",
+     "label": "Raise 0.08",
+     "models": [
+      "'70 Riata"
+     ]
+    },
+    {
+     "w": "45f7ed76",
+     "label": "Raise 0.09",
+     "models": [
+      "'32 Hustler"
+     ]
+    },
+    {
+     "w": "5afc18da",
+     "label": "Raise 0.1",
+     "models": [
+      "'79 Youga XL"
+     ]
+    },
+    {
+     "w": "a4beac5e",
+     "label": "Raise 0.12",
+     "models": [
+      "'85 Futo"
+     ]
+    },
+    {
+     "w": "c17465c9",
+     "label": "Raise 0.14",
+     "models": [
+      "'78 Tulip M-100"
+     ]
+    },
+    {
+     "w": "ee3c3f60",
+     "label": "Raise 0.16",
+     "models": [
+      "Blast"
+     ]
+    },
+    {
+     "w": "f7d65294",
+     "label": "Raise 0.17",
+     "models": [
+      "'74 Vamos"
+     ]
+    }
+   ],
+   "also": [
+    "099bf61f",
+    "12b90859",
+    "19751239",
+    "24fe64cb",
+    "452e2522",
+    "51a70298",
+    "5df8d6b7",
+    "6dd879c2",
+    "6fcafa5b",
+    "720d736c",
+    "797b9164",
+    "7a3e8f42",
+    "7d1bd981",
+    "8b653537",
+    "8ef97d3c",
+    "938009e1",
+    "94ca4459",
+    "96084a7d",
+    "9af2952e",
+    "a79069e5",
+    "a7caee02",
+    "a8d86101",
+    "acc57803",
+    "b12b006a",
+    "b20cc6fa",
+    "b4b9c8bc",
+    "c6756c33",
+    "d7f30f36",
+    "daaa5020",
+    "dc839bef",
+    "de31dd23",
+    "df8d5d2e",
+    "e3b226b4",
+    "f0a1ff57",
+    "f5614b12",
+    "f748095f",
+    "fdf15b32",
+    "fed69bc0"
+   ]
+  },
+  {
+   "kind": "profile",
+   "label": "Handling profile",
+   "cat": "fb1f80ff",
+   "options": [
+    {
+     "w": "50c3d8a4",
+     "label": "Drag +0.033 (1)",
+     "models": [
+      "'77 Bandito"
+     ]
+    },
+    {
+     "w": "7f7cd1b1",
+     "label": "Drag +0.033 (2)",
+     "models": [
+      "Outlaw"
+     ]
+    },
+    {
+     "w": "a6e56797",
+     "label": "Drag +0.033 (3)",
+     "models": [
+      "'90 Elegy"
+     ]
+    },
+    {
+     "w": "82956b82",
+     "label": "Drag +0.066 · Grip to the front -0.015 · Steering -0.12",
+     "models": [
+      "'78 Tulip M-100"
+     ]
+    },
+    {
+     "w": "5e75f408",
+     "label": "Drag +0.067",
+     "models": [
+      "'77 Bandito"
+     ]
+    },
+    {
+     "w": "fc452fa8",
+     "label": "Drag +0.1",
+     "models": [
+      "Outlaw"
+     ]
+    },
+    {
+     "w": "19b04f79",
+     "label": "Drag +0.1 · Grip to the front +0.015 (1)",
+     "models": [
+      "'86 Rancher"
+     ]
+    },
+    {
+     "w": "fc52ca02",
+     "label": "Drag +0.1 · Grip to the front +0.015 (2)",
+     "models": [
+      "Outlaw"
+     ]
+    },
+    {
+     "w": "5d62bd20",
+     "label": "Drag +0.1 · Grip to the front +0.015 · Damping +0.033",
+     "models": [
+      "Sultan"
+     ]
+    },
+    {
+     "w": "74da500c",
+     "label": "Drag +0.132 · Grip to the front -0.03 · Steering -0.12",
+     "models": [
+      "'77 Manana"
+     ]
+    },
+    {
+     "w": "2321ac94",
+     "label": "Drag +0.2 · Grip to the front -0.045 · Steering -0.12",
+     "models": [
+      "Windsor Drop"
+     ]
+    },
+    {
+     "w": "b8de9df3",
+     "label": "Drag +0.25 · Grip to the front = 0.525",
+     "models": [
+      "'90 Elegy"
+     ]
+    },
+    {
+     "w": "6367f6d8",
+     "label": "Drag -0.005 · Grip to the front -0.01 · Damping +0.05 · Brake force +0.02",
+     "models": [
+      "'95 Cheetah"
+     ]
+    },
+    {
+     "w": "1eec6c20",
+     "label": "Drag -0.01 · Grip to the front -0.005 · Damping +0.05 · Brake force +0.02",
+     "models": [
+      "Dominator"
+     ]
+    },
+    {
+     "w": "891b731f",
+     "label": "Drag -0.016 · Damping +0.05",
+     "models": [
+      "Tempesta"
+     ]
+    },
+    {
+     "w": "dee549ae",
+     "label": "Drag -0.025 · Grip to the front -0.033 · Damping +0.05",
+     "models": [
+      "'90 Elegy"
+     ]
+    },
+    {
+     "w": "7d4602ed",
+     "label": "Drag -0.03 · Grip to the front -0.002 · Damping +0.06 · Brake force +0.04 (1)",
+     "models": [
+      "Dominator"
+     ]
+    },
+    {
+     "w": "ae88ca7d",
+     "label": "Drag -0.03 · Grip to the front -0.002 · Damping +0.06 · Brake force +0.04 (2)",
+     "models": [
+      "Carbon RS"
+     ]
+    },
+    {
+     "w": "db9bef32",
+     "label": "Drag -0.03 · Grip to the front -0.005 · Damping +0.06 · Brake force +0.04",
+     "models": [
+      "Schafter V12"
+     ]
+    },
+    {
+     "w": "b110157c",
+     "label": "Drag -0.04 · Damping +0.1",
+     "models": [
+      "'77 Manana"
+     ]
+    },
+    {
+     "w": "80856686",
+     "label": "Drag -0.04 · Damping +0.15",
+     "models": [
+      "Dominator"
+     ]
+    },
+    {
+     "w": "1b14fc1c",
+     "label": "Drag -0.05 · Damping +0.15",
+     "models": [
+      "'80 Impaler"
+     ]
+    },
+    {
+     "w": "dfb7f2cb",
+     "label": "Drag -0.06 · Damping +0.15",
+     "models": [
+      "'65 Chino"
+     ]
+    },
+    {
+     "w": "35b6a877",
+     "label": "Drag -0.08 · Damping +0.02",
+     "models": [
+      "'77 Phoenix"
+     ]
+    },
+    {
+     "w": "a1da3120",
+     "label": "Drag -0.09 · Grip to the front -0.006 · Damping +0.08 · Brake force +0.12",
+     "models": [
+      "'79 Youga XL"
+     ]
+    },
+    {
+     "w": "bf8a46da",
+     "label": "Drag -0.09 · Grip to the front -0.006 · Damping +0.12 · Brake force +0.06",
+     "models": [
+      "Dominator"
+     ]
+    },
+    {
+     "w": "00304a04",
+     "label": "Drag -0.6 · Low-speed wheelspin -0.3",
+     "models": [
+      "'78 Tulip M-100"
+     ]
+    }
+   ],
+   "also": [
+    "00ff9c2a",
+    "02407c3f",
+    "13d529fb",
+    "20270ff2",
+    "2408851b",
+    "27155086",
+    "52e84fff",
+    "57646bfa",
+    "598482b8",
+    "63ba6cca",
+    "6cb2a914",
+    "6d5512a6",
+    "75bbb519",
+    "7e41b47f",
+    "7e563d36",
+    "7f65c86d",
+    "87fc5082",
+    "91e0dbbd",
+    "95eb379f",
+    "988e30a9",
+    "9b3076ea",
+    "9b31705c",
+    "9dfe81f1",
+    "a6fb75ac",
+    "ad5d20ae",
+    "adfb0f56",
+    "bb2dfc9f",
+    "e0b7aeda",
+    "e79fe20c",
+    "f0a4ed2d",
+    "f2bb54a6"
+   ]
+  }
+ ],
+ "presets": [
+  {
+   "id": "drift",
+   "label": "Drift kit",
+   "words": [
+    "ae9699a7",
+    "7591a50c",
+    "2de5c4d0",
+    "31c205c7",
+    "b8de9df3",
+    "9b50ce8f",
+    "3356e64f"
+   ],
+   "tested": "Tested on the Xbox (12 Dec 2026) on the Iota GT3 65W: all 7 words forced at once."
+  }
+ ]
+}

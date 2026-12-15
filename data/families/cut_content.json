@@ -1,0 +1,297 @@
+{
+ "format": "saveflow-family/1",
+ "id": "cut_content",
+ "label": "Cut parts (guess: in the game files, in no option list; the game may ignore the…",
+ "order": 71,
+ "note": "Second drag chutes and other parts whose drawables exist in the game files but whose words are in no option list, no record and no save. Guess level: the game may ignore them. Untested: found by research, not tried on a console yet.",
+ "about": "Overnight research run 2026-12-13 (build_out/overnight, topic r2_carangles): see build_out/overnight/r2_carangles/notes.md",
+ "kinds": [
+  {
+   "kind": "drag_chute",
+   "label": "Drag Chute",
+   "options": [
+    {
+     "w": "7e67b105",
+     "label": "Drag Chute Mu 02 (cut)",
+     "models": [
+      "gauntlet4"
+     ],
+     "internal": "gauntlet4_drag_chute_mu_02",
+     "note": "joaat(gauntlet4_drag_chute_mu_02)==7e67b105, computed from a game-file drawable name in the hash DB (.#dr/.#ft). No model's option list, no game record and no save holds the word; the model lists its siblings (gauntlet4_drag_chute_mu_01). The game may ignore a part outside the model's list: test before trusting. r2_carangles a3. Confidence: guess.",
+     "tested": false
+    },
+    {
+     "w": "db2b626d",
+     "label": "Drag Chute Mu 02 (cut)",
+     "models": [
+      "deviant"
+     ],
+     "internal": "deviant_drag_chute_mu_02",
+     "note": "joaat(deviant_drag_chute_mu_02)==db2b626d, computed from a game-file drawable name in the hash DB (.#dr/.#ft). No model's option list, no game record and no save holds the word; the model lists its siblings (deviant_drag_chute_mu_01). The game may ignore a part outside the model's list: test before trusting. r2_carangles a3. Confidence: guess.",
+     "tested": false
+    },
+    {
+     "w": "dc3b813e",
+     "label": "Drag Chute Mu 02 (cut)",
+     "models": [
+      "tulip2"
+     ],
+     "internal": "tulip2_drag_chute_mu_02",
+     "note": "joaat(tulip2_drag_chute_mu_02)==dc3b813e, computed from a game-file drawable name in the hash DB (.#dr/.#ft). No model's option list, no game record and no save holds the word; the model lists its siblings (tulip2_drag_chute_mu_01). The game may ignore a part outside the model's list: test before trusting. r2_carangles a3. Confidence: guess.",
+     "tested": false
+    },
+    {
+     "w": "5c3be7e9",
+     "label": "Drag Chute Mu 02 (cut)",
+     "models": [
+      "vamos"
+     ],
+     "internal": "vamos_drag_chute_mu_02",
+     "note": "joaat(vamos_drag_chute_mu_02)==5c3be7e9, computed from a game-file drawable name in the hash DB (.#dr/.#ft). No model's option list, no game record and no save holds the word; the model lists its siblings (vamos_drag_chute_mu_01). The game may ignore a part outside the model's list: test before trusting. r2_carangles a3. Confidence: guess.",
+     "tested": false
+    },
+    {
+     "w": "99b1f74a",
+     "label": "Drag Chute Mu 02 (cut)",
+     "models": [
+      "dominator"
+     ],
+     "internal": "dominator_drag_chute_mu_02",
+     "note": "joaat(dominator_drag_chute_mu_02)==99b1f74a, computed from a game-file drawable name in the hash DB (.#dr/.#ft). No model's option list, no game record and no save holds the word; the model lists its siblings (dominator_drag_chute_mu_01). The game may ignore a part outside the model's list: test before trusting. r2_carangles a3. Confidence: guess.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "roof_attachments",
+   "label": "Roof Attachments",
+   "options": [
+    {
+     "w": "bdbddef5",
+     "label": "Roof Att Offr 03a (cut)",
+     "models": [
+      "montagnexl"
+     ],
+     "internal": "montagnexl_roof_att_offr_03a",
+     "note": "joaat(montagnexl_roof_att_offr_03a)==bdbddef5, computed from a game-file drawable name in the hash DB (.#dr/.#ft). No model's option list, no game record and no save holds the word; the model lists its siblings (montagnexl_roof_att_offr_lrg_12, montagnexl_roof_att_offr_med_05a, montagnexl_roof_att_offr_med_05b). The game may ignore a part outside the model's list: test before trusting. r2_carangles a3. Confidence: guess.",
+     "tested": false
+    },
+    {
+     "w": "ef1f3081",
+     "label": "Roof Att Offr Lrg 11 (cut)",
+     "models": [
+      "mesa"
+     ],
+     "internal": "mesa_roof_att_offr_lrg_11",
+     "note": "joaat(mesa_roof_att_offr_lrg_11)==ef1f3081, computed from a game-file drawable name in the hash DB (.#dr/.#ft). No model's option list, no game record and no save holds the word; the model lists its siblings (mesa_roof_att_offr_lrg_10). The game may ignore a part outside the model's list: test before trusting. r2_carangles a3. Confidence: guess.",
+     "tested": false
+    },
+    {
+     "w": "0d82d0d1",
+     "label": "Roof Att Histr 12 (cut)",
+     "models": [
+      "baller8"
+     ],
+     "internal": "baller8_roof_att_histr_12",
+     "note": "joaat(baller8_roof_att_histr_12)==0d82d0d1, computed from a game-file drawable name in the hash DB (.#dr/.#ft). No model's option list, no game record and no save holds the word; the model lists its siblings (baller8_roof_att_histr_mnt_03, baller8_roof_att_histr_mnt_04, baller8_roof_att_histr_mnt_08). The game may ignore a part outside the model's list: test before trusting. r2_carangles a3. Confidence: guess.",
+     "tested": false
+    },
+    {
+     "w": "74328546",
+     "label": "Roof Att Histr 12 (cut)",
+     "models": [
+      "toros"
+     ],
+     "internal": "toros_roof_att_histr_12",
+     "note": "joaat(toros_roof_att_histr_12)==74328546, computed from a game-file drawable name in the hash DB (.#dr/.#ft). No model's option list, no game record and no save holds the word; the model lists its siblings (toros_roof_att_histr_15, toros_roof_att_histr_mnt_03, toros_roof_att_histr_mnt_04). The game may ignore a part outside the model's list: test before trusting. r2_carangles a3. Confidence: guess.",
+     "tested": false
+    },
+    {
+     "w": "21240d40",
+     "label": "Roof Att Histr 13 (cut)",
+     "models": [
+      "tempesta"
+     ],
+     "internal": "tempesta_roof_att_histr_13",
+     "note": "joaat(tempesta_roof_att_histr_13)==21240d40, computed from a game-file drawable name in the hash DB (.#dr/.#ft). No model's option list, no game record and no save holds the word; the model lists its siblings (tempesta_roof_att_histr_mnt_01, tempesta_roof_att_histr_mnt_07). The game may ignore a part outside the model's list: test before trusting. r2_carangles a3. Confidence: guess.",
+     "tested": false
+    },
+    {
+     "w": "56797d54",
+     "label": "Roof Att Histr 13 (cut)",
+     "models": [
+      "emerus"
+     ],
+     "internal": "emerus_roof_att_histr_13",
+     "note": "joaat(emerus_roof_att_histr_13)==56797d54, computed from a game-file drawable name in the hash DB (.#dr/.#ft). No model's option list, no game record and no save holds the word; the model lists its siblings (emerus_roof_att_histr_15, emerus_roof_att_histr_mnt_01, emerus_roof_att_histr_mnt_07). The game may ignore a part outside the model's list: test before trusting. r2_carangles a3. Confidence: guess.",
+     "tested": false
+    },
+    {
+     "w": "aa316491",
+     "label": "Roof Att Offr 05a (cut)",
+     "models": [
+      "montagnepu"
+     ],
+     "internal": "montagnepu_roof_att_offr_05a",
+     "note": "joaat(montagnepu_roof_att_offr_05a)==aa316491, computed from a game-file drawable name in the hash DB (.#dr/.#ft). No model's option list, no game record and no save holds the word; the model lists its siblings (montagnepu_roof_att_offr_med_11, montagnepu_roof_att_offr_med_12, montagnepu_roof_att_offr_mnt_07). The game may ignore a part outside the model's list: test before trusting. r2_carangles a3. Confidence: guess.",
+     "tested": false
+    },
+    {
+     "w": "65e74d33",
+     "label": "Roof Att Offr 03a (cut)",
+     "models": [
+      "dorado"
+     ],
+     "internal": "dorado_roof_att_offr_03a",
+     "note": "joaat(dorado_roof_att_offr_03a)==65e74d33, computed from a game-file drawable name in the hash DB (.#dr/.#ft). No model's option list, no game record and no save holds the word; the model lists its siblings (dorado_roof_att_offr_med_11, dorado_roof_att_offr_mnt_03, dorado_roof_att_offr_mnt_06). The game may ignore a part outside the model's list: test before trusting. r2_carangles a3. Confidence: guess.",
+     "tested": false
+    },
+    {
+     "w": "2878e11a",
+     "label": "Roof Att Offr 05b (cut)",
+     "models": [
+      "montagnepu"
+     ],
+     "internal": "montagnepu_roof_att_offr_05b",
+     "note": "joaat(montagnepu_roof_att_offr_05b)==2878e11a, computed from a game-file drawable name in the hash DB (.#dr/.#ft). No model's option list, no game record and no save holds the word; the model lists its siblings (montagnepu_roof_att_offr_med_11, montagnepu_roof_att_offr_med_12, montagnepu_roof_att_offr_mnt_07). The game may ignore a part outside the model's list: test before trusting. r2_carangles a3. Confidence: guess.",
+     "tested": false
+    },
+    {
+     "w": "d3bddd44",
+     "label": "Roof Att Histr 16 (cut)",
+     "models": [
+      "baller8"
+     ],
+     "internal": "baller8_roof_att_histr_16",
+     "note": "joaat(baller8_roof_att_histr_16)==d3bddd44, computed from a game-file drawable name in the hash DB (.#dr/.#ft). No model's option list, no game record and no save holds the word; the model lists its siblings (baller8_roof_att_histr_mnt_03, baller8_roof_att_histr_mnt_04, baller8_roof_att_histr_mnt_08). The game may ignore a part outside the model's list: test before trusting. r2_carangles a3. Confidence: guess.",
+     "tested": false
+    },
+    {
+     "w": "68bc7b30",
+     "label": "Roof Att Histr 12 (cut)",
+     "models": [
+      "baller2"
+     ],
+     "internal": "baller2_roof_att_histr_12",
+     "note": "joaat(baller2_roof_att_histr_12)==68bc7b30, computed from a game-file drawable name in the hash DB (.#dr/.#ft). No model's option list, no game record and no save holds the word; the model lists its siblings (baller2_roof_att_histr_15, baller2_roof_att_histr_mnt_03, baller2_roof_att_histr_mnt_04). The game may ignore a part outside the model's list: test before trusting. r2_carangles a3. Confidence: guess.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "diffuser",
+   "label": "Diffuser",
+   "options": [
+    {
+     "w": "dc2d2e46",
+     "label": "Diffuser Histr 06 (cut)",
+     "models": [
+      "fr36"
+     ],
+     "internal": "fr36_diffuser_histr_06",
+     "note": "joaat(fr36_diffuser_histr_06)==dc2d2e46, computed from a game-file drawable name in the hash DB (.#dr/.#ft). No model's option list, no game record and no save holds the word; the model lists its siblings (fr36_diffuser_histr_19, fr36_diffuser_histr_24). The game may ignore a part outside the model's list: test before trusting. r2_carangles a3. Confidence: guess.",
+     "tested": false
+    },
+    {
+     "w": "70e872e3",
+     "label": "Diffuser 01 (cut)",
+     "models": [
+      "elegy"
+     ],
+     "internal": "elegy_diffuser_01",
+     "note": "joaat(elegy_diffuser_01)==70e872e3, computed from a game-file drawable name in the hash DB (.#dr/.#ft). No model's option list, no game record and no save holds the word; the model lists its siblings (elegy_diffuser_histr_04, elegy_diffuser_histr_14, elegy_diffuser_histr_24). The game may ignore a part outside the model's list: test before trusting. r2_carangles a3. Confidence: guess.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "spoiler",
+   "label": "Spoiler",
+   "options": [
+    {
+     "w": "f6736510",
+     "label": "Spoiler 00 (cut)",
+     "models": [
+      "toros"
+     ],
+     "internal": "toros_spoiler_00",
+     "note": "joaat(toros_spoiler_00)==f6736510, computed from a game-file drawable name in the hash DB (.#dr/.#ft). No model's option list, no game record and no save holds the word; the model lists its siblings (toros_spoiler_01, toros_spoiler_02). The game may ignore a part outside the model's list: test before trusting. r2_carangles a3. Confidence: guess.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "bike_forks",
+   "label": "Bike Forks",
+   "options": [
+    {
+     "w": "356922d0",
+     "label": "Forks Sprtbk 01 (cut)",
+     "models": [
+      "sfb1000"
+     ],
+     "internal": "sfb1000_forks_sprtbk_01",
+     "note": "joaat(sfb1000_forks_sprtbk_01)==356922d0, computed from a game-file drawable name in the hash DB (.#dr/.#ft). No model's option list, no game record and no save holds the word; the model lists its siblings (sfb1000_forks_sprtbk_03). The game may ignore a part outside the model's list: test before trusting. r2_carangles a3. Confidence: guess.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "bonnet",
+   "label": "Bonnet",
+   "options": [
+    {
+     "w": "b0b3f002",
+     "label": "Bonnet 002 (cut)",
+     "models": [
+      "primo"
+     ],
+     "internal": "primo_bonnet_002",
+     "note": "joaat(primo_bonnet_002)==b0b3f002, computed from a game-file drawable name in the hash DB (.#dr/.#ft). No model's option list, no game record and no save holds the word; the model lists its siblings (primo_bonnet_01, primo_bonnet_catches_derby_01). The game may ignore a part outside the model's list: test before trusting. r2_carangles a3. Confidence: guess.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "interior_accessories",
+   "label": "Interior Accessories",
+   "options": [
+    {
+     "w": "d4170958",
+     "label": "Int Acc Cabinet 04 (cut)",
+     "models": [
+      "shifter"
+     ],
+     "internal": "shifter_int_acc_cabinet_04",
+     "note": "joaat(shifter_int_acc_cabinet_04)==d4170958, computed from a game-file drawable name in the hash DB (.#dr/.#ft). No model's option list, no game record and no save holds the word; the model lists its siblings (shifter_int_acc_cabinet_03_flipped). The game may ignore a part outside the model's list: test before trusting. r2_carangles a3. Confidence: guess.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "skidplate",
+   "label": "Skidplate",
+   "options": [
+    {
+     "w": "a77f2d4a",
+     "label": "Skidplate Offr 11a (cut)",
+     "models": [
+      "bison1800"
+     ],
+     "internal": "bison1800_skidplate_offr_11a",
+     "note": "joaat(bison1800_skidplate_offr_11a)==a77f2d4a, computed from a game-file drawable name in the hash DB (.#dr/.#ft). No model's option list, no game record and no save holds the word; the model lists its siblings (bison1800_skidplate_offr_01, bison1800_skidplate_offr_02). The game may ignore a part outside the model's list: test before trusting. r2_carangles a3. Confidence: guess.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  }
+ ],
+ "presets": []
+}

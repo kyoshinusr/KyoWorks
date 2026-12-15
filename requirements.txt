@@ -1,0 +1,3 @@
+# KyoWorks' app window (scripts/kyoworks_serve.py --app; the release build bundles it). The server itself needs only
+# Python 3.12's standard library.
+pywebview>=6.2,<7

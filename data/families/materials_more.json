@@ -1,0 +1,1510 @@
+{
+ "format": "saveflow-family/1",
+ "id": "materials_more",
+ "label": "More part finishes",
+ "order": 68,
+ "note": "Respray finish words (cmn_respray_<slot>_<material>) of slots no shop list offers: door handles (165 models), badges, badge2, accents 1/2, headlight covers, skid plates, chassis frame/frame2/fuel tank, engine cover, wheel guards, plus finishes of known slots that the shop lists lack (e.g. doors/wings paint1 on most cars). Slot names joaat-checked against the option-list slot hashes. Untested: found by research, not tried on a console yet.",
+ "about": "Overnight research run 2026-12-13 (build_out/overnight, topic other): see build_out/overnight/other/notes.md",
+ "kinds": [
+  {
+   "kind": "chs_frame",
+   "label": "chs frame",
+   "options": [
+    {
+     "w": "703a8afe",
+     "label": "Chs Frame: Carbon Matte",
+     "models": [
+      "tempesta"
+     ],
+     "internal": "cmn_respray_chs_frame_carbon_matte",
+     "note": "joaat(cmn_respray_chs_frame_carbon_matte)==703a8afe; in 1 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: tempesta NA6 5NY.",
+     "tested": false
+    },
+    {
+     "w": "a6cfb4ef",
+     "label": "Chs Frame: Metal Gold 12k",
+     "models": [
+      "emperor",
+      "stanier55"
+     ],
+     "internal": "cmn_respray_chs_frame_metal_gold_12k",
+     "note": "joaat(cmn_respray_chs_frame_metal_gold_12k)==a6cfb4ef; in 2 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: emperor BT4 38U, stanier55 TH3 0VH.",
+     "tested": false
+    },
+    {
+     "w": "2eac7586",
+     "label": "Chs Frame: Metal Steel",
+     "models": [
+      "trailers"
+     ],
+     "internal": "cmn_respray_chs_frame_metal_steel",
+     "note": "joaat(cmn_respray_chs_frame_metal_steel)==2eac7586; in the game option list (studio o, slot 58ebcb76) of 1 model(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "877cfbae",
+     "label": "Chs Frame: Paint2",
+     "models": [
+      "blazer4",
+      "bulldozer",
+      "manchez",
+      "sanchez",
+      "trailers"
+     ],
+     "internal": "cmn_respray_chs_frame_paint2",
+     "note": "joaat(cmn_respray_chs_frame_paint2)==877cfbae; in the game option list (studio o, slot 58ebcb76) of 5 model(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "322e2292",
+     "label": "Chs Frame: Metal Painted Red",
+     "models": [
+      "bfinjection4",
+      "dominator7"
+     ],
+     "internal": "cmn_respray_chs_frame_metal_painted_red",
+     "note": "joaat(cmn_respray_chs_frame_metal_painted_red)==322e2292; in no model's option list; in game records: STANDOUTS,STOCK. Found by a colour-swap sweep (j4): every known cmn_ prefix that ends in a colour, x every colour stem. r2_carangles. Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "68f8d5a2",
+     "label": "Chs Frame: Metal Painted White",
+     "models": [
+      "carbonrs",
+      "declasse500",
+      "picador",
+      "riataclassic",
+      "sungrazer",
+      "trailers"
+     ],
+     "internal": "cmn_respray_chs_frame_metal_painted_white",
+     "note": "joaat(cmn_respray_chs_frame_metal_painted_white)==68f8d5a2; game list (studio o) of 1 model(s); in game records: RECIPE,STANDOUTS,STOCK. Found by a colour-swap sweep (j4): every known cmn_ prefix that ends in a colour, x every colour stem. r2_carangles. Confidence: confirmed.",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "chs_frame2",
+   "label": "chs frame2",
+   "options": [
+    {
+     "w": "aed10a5c",
+     "label": "Chs Frame2: Paint3",
+     "models": [
+      "lombike"
+     ],
+     "internal": "cmn_respray_chs_frame2_paint3",
+     "note": "joaat(cmn_respray_chs_frame2_paint3)==aed10a5c; in the game option list (studio o, slot 6f176fac) of 1 model(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed.",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "chs_fuel_tank",
+   "label": "chs fuel tank",
+   "options": [
+    {
+     "w": "1e65a928",
+     "label": "Chs Fuel Tank: Metal Anodized Black",
+     "models": [
+      "88093e1b",
+      "elegy",
+      "thrax"
+     ],
+     "internal": "cmn_respray_chs_fuel_tank_metal_anodized_black",
+     "note": "joaat(cmn_respray_chs_fuel_tank_metal_anodized_black)==1e65a928; in 5 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: 88093e1b VBFIGHTR, elegy ?, elegy VBFIGHTR, elegy WDE BDY, thrax ?.",
+     "tested": false
+    },
+    {
+     "w": "18d45d54",
+     "label": "Chs Fuel Tank: Metal Gold 12k",
+     "models": [
+      "emperor",
+      "stanier55"
+     ],
+     "internal": "cmn_respray_chs_fuel_tank_metal_gold_12k",
+     "note": "joaat(cmn_respray_chs_fuel_tank_metal_gold_12k)==18d45d54; in 2 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: emperor BT4 38U, stanier55 TH3 0VH.",
+     "tested": false
+    },
+    {
+     "w": "077d721a",
+     "label": "Chs Fuel Tank: Metal Steel",
+     "models": [
+      "iota"
+     ],
+     "internal": "cmn_respray_chs_fuel_tank_metal_steel",
+     "note": "joaat(cmn_respray_chs_fuel_tank_metal_steel)==077d721a; in 1 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: iota GT3 65W.",
+     "tested": false
+    },
+    {
+     "w": "91c34993",
+     "label": "Chs Fuel Tank: Paint1",
+     "models": [
+      "pulsebike"
+     ],
+     "internal": "cmn_respray_chs_fuel_tank_paint1",
+     "note": "joaat(cmn_respray_chs_fuel_tank_paint1)==91c34993; in 1 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: pulsebike ?.",
+     "tested": false
+    },
+    {
+     "w": "9f91652f",
+     "label": "Chs Fuel Tank: Paint2",
+     "models": [
+      "outlaw"
+     ],
+     "internal": "cmn_respray_chs_fuel_tank_paint2",
+     "note": "joaat(cmn_respray_chs_fuel_tank_paint2)==9f91652f; in 1 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: outlaw ?.",
+     "tested": false
+    },
+    {
+     "w": "03f0d4fd",
+     "label": "Chs Fuel Tank: Metal Anodized Red",
+     "models": [
+      "bfinjection4"
+     ],
+     "internal": "cmn_respray_chs_fuel_tank_metal_anodized_red",
+     "note": "joaat(cmn_respray_chs_fuel_tank_metal_anodized_red)==03f0d4fd; in no model's option list; in game records: STANDOUTS,STOCK. Found by a colour-swap sweep (j4): every known cmn_ prefix that ends in a colour, x every colour stem. r2_carangles. Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "0f4a58e9",
+     "label": "Chs Fuel Tank: Metal Painted Red",
+     "models": [
+      "bandito"
+     ],
+     "internal": "cmn_respray_chs_fuel_tank_metal_painted_red",
+     "note": "joaat(cmn_respray_chs_fuel_tank_metal_painted_red)==0f4a58e9; in no model's option list; in game records: STANDOUTS. Found by a colour-swap sweep (j4): every known cmn_ prefix that ends in a colour, x every colour stem. r2_carangles. Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "266f11b2",
+     "label": "Chs Fuel Tank: Metal Painted Orange",
+     "models": [
+      "vitello"
+     ],
+     "internal": "cmn_respray_chs_fuel_tank_metal_painted_orange",
+     "note": "joaat(cmn_respray_chs_fuel_tank_metal_painted_orange)==266f11b2; in no model's option list; in game records: STANDOUTS. Found by a colour-swap sweep (j4): every known cmn_ prefix that ends in a colour, x every colour stem. r2_carangles. Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "3373396e",
+     "label": "Chs Fuel Tank: Metal Painted White",
+     "models": [
+      "declasse500"
+     ],
+     "internal": "cmn_respray_chs_fuel_tank_metal_painted_white",
+     "note": "joaat(cmn_respray_chs_fuel_tank_metal_painted_white)==3373396e; in no model's option list; in game records: STANDOUTS. Found by a colour-swap sweep (j4): every known cmn_ prefix that ends in a colour, x every colour stem. r2_carangles. Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "41cafdfc",
+     "label": "Chs Fuel Tank: Metal Anodized Orange",
+     "models": [
+      "cliffhanger"
+     ],
+     "internal": "cmn_respray_chs_fuel_tank_metal_anodized_orange",
+     "note": "joaat(cmn_respray_chs_fuel_tank_metal_anodized_orange)==41cafdfc; in no model's option list; in game records: STANDOUTS. Found by a colour-swap sweep (j4): every known cmn_ prefix that ends in a colour, x every colour stem. r2_carangles. Confidence: confirmed.",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "eng_cover",
+   "label": "eng cover",
+   "options": [
+    {
+     "w": "d2752d68",
+     "label": "Eng Cover: Carbon Glossy",
+     "models": [
+      "gresleyxt"
+     ],
+     "internal": "cmn_respray_eng_cover_carbon_glossy",
+     "note": "joaat(cmn_respray_eng_cover_carbon_glossy)==d2752d68; in the game option list (studio o, slot 8be1dc83) of 1 model(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "65a09c50",
+     "label": "Eng Cover: Carbon Matte",
+     "models": [
+      "bison3800",
+      "caracara4x4",
+      "contender",
+      "dorado",
+      "dubsta",
+      "feroci",
+      "outlaw",
+      "reblagts",
+      "sultan",
+      "xls"
+     ],
+     "internal": "cmn_respray_eng_cover_carbon_matte",
+     "note": "joaat(cmn_respray_eng_cover_carbon_matte)==65a09c50; in 16 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: bison3800 ?, caracara4x4 ?, contender ?, contender HY6 08P, dorado ?, dorado HF2 62G.",
+     "tested": false
+    },
+    {
+     "w": "fb957d63",
+     "label": "Eng Cover: Metal Chrome",
+     "models": [
+      "cometretro"
+     ],
+     "internal": "cmn_respray_eng_cover_metal_chrome",
+     "note": "joaat(cmn_respray_eng_cover_metal_chrome)==fb957d63; in 1 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: cometretro ID9 16C.",
+     "tested": false
+    },
+    {
+     "w": "b652a0bb",
+     "label": "Eng Cover: Plastic Black",
+     "models": [
+      "baller8",
+      "buffalo6",
+      "chavosxs",
+      "cypher",
+      "dubsta",
+      "fr36",
+      "montagne",
+      "tailgater2",
+      "toros"
+     ],
+     "internal": "cmn_respray_eng_cover_plastic_black",
+     "note": "joaat(cmn_respray_eng_cover_plastic_black)==b652a0bb; in 13 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: baller8 FT6 08M, baller8 FX2S341K, buffalo6 SAV GAR, chavosxs CD1 23E, cypher ?, dubsta BD5 12L.",
+     "tested": false
+    },
+    {
+     "w": "ea1cf010",
+     "label": "Eng Cover: Plastic Red",
+     "models": [
+      "furia",
+      "infernus2"
+     ],
+     "internal": "cmn_respray_eng_cover_plastic_red",
+     "note": "joaat(cmn_respray_eng_cover_plastic_red)==ea1cf010; in 3 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: likely. Seen on: furia AE7 54E, furia HY8 36Q, infernus2 GG2 35K.",
+     "tested": false
+    },
+    {
+     "w": "e751b5c8",
+     "label": "Eng Cover: Plastic Shiny Black",
+     "models": [
+      "marshall"
+     ],
+     "internal": "cmn_respray_eng_cover_plastic_shiny_black",
+     "note": "joaat(cmn_respray_eng_cover_plastic_shiny_black)==e751b5c8; in 1 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: marshall LIF TED.",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "ext_accent1",
+   "label": "ext accent1",
+   "options": [
+    {
+     "w": "3d240f27",
+     "label": "Ext Accent1: Carbon Matte",
+     "models": [
+      "thrax"
+     ],
+     "internal": "cmn_respray_ext_accent1_carbon_matte",
+     "note": "joaat(cmn_respray_ext_accent1_carbon_matte)==3d240f27; in the game option list (studio o, slot 71101f81) of 1 model(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "5e4ebf3b",
+     "label": "Ext Accent1: Metal Chrome",
+     "models": [
+      "asterope2",
+      "impaler5",
+      "intruder",
+      "minivan",
+      "primo"
+     ],
+     "internal": "cmn_respray_ext_accent1_metal_chrome",
+     "note": "joaat(cmn_respray_ext_accent1_metal_chrome)==5e4ebf3b; in the game option list (studio o, slot 71101f81) of 5 model(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "dec600c1",
+     "label": "Ext Accent1: Paint2",
+     "models": [
+      "bulldozer",
+      "journey",
+      "trotter"
+     ],
+     "internal": "cmn_respray_ext_accent1_paint2",
+     "note": "joaat(cmn_respray_ext_accent1_paint2)==dec600c1; in the game option list (studio o, slot 71101f81) of 3 model(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "1097e464",
+     "label": "Ext Accent1: Paint3",
+     "models": [
+      "bandito",
+      "bfinjection4"
+     ],
+     "internal": "cmn_respray_ext_accent1_paint3",
+     "note": "joaat(cmn_respray_ext_accent1_paint3)==1097e464; in the game option list (studio o, slot 71101f81) of 2 model(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed.",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "ext_accent2",
+   "label": "ext accent2",
+   "options": [
+    {
+     "w": "3260d0d8",
+     "label": "Ext Accent2: Carbon Glossy",
+     "models": [
+      "vitello"
+     ],
+     "internal": "cmn_respray_ext_accent2_carbon_glossy",
+     "note": "joaat(cmn_respray_ext_accent2_carbon_glossy)==3260d0d8; in the game option list (studio o, slot 58236da8) of 1 model(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "17cc5b4b",
+     "label": "Ext Accent2: Plastic Shiny Black",
+     "models": [
+      "carbonizzare",
+      "dominator9",
+      "thrax"
+     ],
+     "internal": "cmn_respray_ext_accent2_plastic_shiny_black",
+     "note": "joaat(cmn_respray_ext_accent2_plastic_shiny_black)==17cc5b4b; in the game option list (studio o, slot 58236da8) of 3 model(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed.",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "ext_badge",
+   "label": "ext badge",
+   "options": [
+    {
+     "w": "1770f17b",
+     "label": "Ext Badge: Carbon Glossy",
+     "models": [
+      "88093e1b",
+      "comet7",
+      "emerus",
+      "tempesta",
+      "vitello"
+     ],
+     "internal": "cmn_respray_ext_badge_carbon_glossy",
+     "note": "joaat(cmn_respray_ext_badge_carbon_glossy)==1770f17b; in 6 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: 88093e1b VBFIGHTR, comet7 ?, emerus BK2 52F, tempesta ?, tempesta CUS TOM, vitello EE0 36I.",
+     "tested": false
+    },
+    {
+     "w": "5ece076f",
+     "label": "Ext Badge: Metal Anodized Orange",
+     "models": [
+      "dubsta"
+     ],
+     "internal": "cmn_respray_ext_badge_metal_anodized_orange",
+     "note": "joaat(cmn_respray_ext_badge_metal_anodized_orange)==5ece076f; in 1 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: dubsta IS6 43H.",
+     "tested": false
+    },
+    {
+     "w": "5395730e",
+     "label": "Ext Badge: Paint1",
+     "models": [
+      "comet7",
+      "elegy",
+      "sugoi"
+     ],
+     "internal": "cmn_respray_ext_badge_paint1",
+     "note": "joaat(cmn_respray_ext_badge_paint1)==5395730e; in 5 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: comet7 ?, elegy ?, elegy BX9 50W, elegy WDE BDY, sugoi HGR 0531.",
+     "tested": false
+    },
+    {
+     "w": "2a19a9bb",
+     "label": "Ext Badge: Metal Anodized Red",
+     "models": [
+      "dominator7"
+     ],
+     "internal": "cmn_respray_ext_badge_metal_anodized_red",
+     "note": "joaat(cmn_respray_ext_badge_metal_anodized_red)==2a19a9bb; in no model's option list; in game records: STANDOUTS. Found by a colour-swap sweep (j4): every known cmn_ prefix that ends in a colour, x every colour stem. r2_carangles. Confidence: confirmed.",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "ext_badge2",
+   "label": "ext badge2",
+   "options": [
+    {
+     "w": "94a4acd7",
+     "label": "Ext Badge2: Carbon Glossy",
+     "models": [
+      "88093e1b",
+      "comet7",
+      "tempesta",
+      "vitello"
+     ],
+     "internal": "cmn_respray_ext_badge2_carbon_glossy",
+     "note": "joaat(cmn_respray_ext_badge2_carbon_glossy)==94a4acd7; in 5 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: 88093e1b VBFIGHTR, comet7 ?, tempesta ?, tempesta CUS TOM, vitello EE0 36I.",
+     "tested": false
+    },
+    {
+     "w": "8bb78387",
+     "label": "Ext Badge2: Metal Anodized Black",
+     "models": [
+      "dubsta"
+     ],
+     "internal": "cmn_respray_ext_badge2_metal_anodized_black",
+     "note": "joaat(cmn_respray_ext_badge2_metal_anodized_black)==8bb78387; in 2 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: dubsta ?, dubsta HF9 13P.",
+     "tested": false
+    },
+    {
+     "w": "eae6af13",
+     "label": "Ext Badge2: Metal Anodized Orange",
+     "models": [
+      "dubsta"
+     ],
+     "internal": "cmn_respray_ext_badge2_metal_anodized_orange",
+     "note": "joaat(cmn_respray_ext_badge2_metal_anodized_orange)==eae6af13; in 1 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: dubsta IS6 43H.",
+     "tested": false
+    },
+    {
+     "w": "b7a50394",
+     "label": "Ext Badge2: Metal Gold 18k",
+     "models": [
+      "jubilee"
+     ],
+     "internal": "cmn_respray_ext_badge2_metal_gold_18k",
+     "note": "joaat(cmn_respray_ext_badge2_metal_gold_18k)==b7a50394; in the game option list (studio o, slot 228a800e) of 1 model(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "1ca1e218",
+     "label": "Ext Badge2: Metal Anodized Red",
+     "models": [
+      "dominator7"
+     ],
+     "internal": "cmn_respray_ext_badge2_metal_anodized_red",
+     "note": "joaat(cmn_respray_ext_badge2_metal_anodized_red)==1ca1e218; in no model's option list; in game records: STANDOUTS. Found by a colour-swap sweep (j4): every known cmn_ prefix that ends in a colour, x every colour stem. r2_carangles. Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "adf26b77",
+     "label": "Ext Badge2: Plastic Shiny Lava Grey",
+     "models": [
+      "toros"
+     ],
+     "internal": "cmn_respray_ext_badge2_plastic_shiny_lava_grey",
+     "note": "joaat(cmn_respray_ext_badge2_plastic_shiny_lava_grey)==adf26b77; in no model's option list; in game records: RECIPE,SAVE. Found by a colour-swap sweep (j4): every known cmn_ prefix that ends in a colour, x every colour stem. r2_carangles. Confidence: confirmed. Seen on: toros None.",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "ext_bumper_f_detail",
+   "label": "ext bumper f detail",
+   "options": [
+    {
+     "w": "7838890c",
+     "label": "Ext Bumper F Detail: Paint1",
+     "models": [
+      "88093e1b",
+      "elegy",
+      "thrax"
+     ],
+     "internal": "cmn_respray_ext_bumper_f_detail_paint1",
+     "note": "joaat(cmn_respray_ext_bumper_f_detail_paint1)==7838890c; in 5 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: 88093e1b VBFIGHTR, elegy ?, elegy VBFIGHTR, elegy WDE BDY, thrax ?.",
+     "tested": false
+    },
+    {
+     "w": "e06458fe",
+     "label": "Ext Bumper F Detail: Paint2",
+     "models": [
+      "cypher",
+      "emerus"
+     ],
+     "internal": "cmn_respray_ext_bumper_f_detail_paint2",
+     "note": "joaat(cmn_respray_ext_bumper_f_detail_paint2)==e06458fe; in 2 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: cypher ?, emerus BK2 52F.",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "ext_bumper_r_detail",
+   "label": "ext bumper r detail",
+   "options": [
+    {
+     "w": "1b80dd7b",
+     "label": "Ext Bumper R Detail: Paint1",
+     "models": [
+      "dubsta"
+     ],
+     "internal": "cmn_respray_ext_bumper_r_detail_paint1",
+     "note": "joaat(cmn_respray_ext_bumper_r_detail_paint1)==1b80dd7b; in 3 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: dubsta ?, dubsta BD5 12L, dubsta SVE FLW.",
+     "tested": false
+    },
+    {
+     "w": "c298abac",
+     "label": "Ext Bumper R Detail: Paint2",
+     "models": [
+      "cypher",
+      "emerus"
+     ],
+     "internal": "cmn_respray_ext_bumper_r_detail_paint2",
+     "note": "joaat(cmn_respray_ext_bumper_r_detail_paint2)==c298abac; in 2 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: cypher ?, emerus BK2 52F.",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "ext_door_handle",
+   "label": "ext door handle",
+   "options": [
+    {
+     "w": "7a1f0e14",
+     "label": "Ext Door Handle: Carbon Glossy",
+     "models": [
+      "88093e1b",
+      "comet7",
+      "cypher",
+      "vitello"
+     ],
+     "internal": "cmn_respray_ext_door_handle_carbon_glossy",
+     "note": "joaat(cmn_respray_ext_door_handle_carbon_glossy)==7a1f0e14; in 4 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: 88093e1b VBFIGHTR, comet7 ?, cypher ?, vitello EE0 36I.",
+     "tested": false
+    },
+    {
+     "w": "d7d84f94",
+     "label": "Ext Door Handle: Metal Anodized Black",
+     "models": [
+      "dubsta"
+     ],
+     "internal": "cmn_respray_ext_door_handle_metal_anodized_black",
+     "note": "joaat(cmn_respray_ext_door_handle_metal_anodized_black)==d7d84f94; in 2 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: dubsta ?, dubsta HF9 13P.",
+     "tested": false
+    },
+    {
+     "w": "059165cc",
+     "label": "Ext Door Handle: Metal Anodized Orange",
+     "models": [
+      "dubsta"
+     ],
+     "internal": "cmn_respray_ext_door_handle_metal_anodized_orange",
+     "note": "joaat(cmn_respray_ext_door_handle_metal_anodized_orange)==059165cc; in 1 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: dubsta IS6 43H.",
+     "tested": false
+    },
+    {
+     "w": "39adfdf0",
+     "label": "Ext Door Handle: Metal Black",
+     "models": [
+      "hermes",
+      "riot"
+     ],
+     "internal": "cmn_respray_ext_door_handle_metal_black",
+     "note": "joaat(cmn_respray_ext_door_handle_metal_black)==39adfdf0; in the game option list (studio o, slot 35c7e31d) of 2 model(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed.",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "ext_doors",
+   "label": "ext doors",
+   "options": [
+    {
+     "w": "0d4b6f95",
+     "label": "Ext Doors: Paint1",
+     "models": [
+      "88093e1b",
+      "baller8",
+      "bison3800",
+      "bison900",
+      "buffalo6",
+      "burrito",
+      "caracara4x4",
+      "carbonizzare",
+      "chavosxs",
+      "comet7",
+      "cometretro",
+      "contender"
+     ],
+     "internal": "cmn_respray_ext_doors_paint1",
+     "note": "joaat(cmn_respray_ext_doors_paint1)==0d4b6f95; in 71 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: 88093e1b VBFIGHTR, baller8 FT6 08M, baller8 FX2S341K, bison3800 ?, bison900 ZPN 8236, buffalo6 ?.",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "ext_grill_detail",
+   "label": "ext grill detail",
+   "options": [
+    {
+     "w": "a39a23e1",
+     "label": "Ext Grill Detail: Carbon Glossy",
+     "models": [
+      "tempesta"
+     ],
+     "internal": "cmn_respray_ext_grill_detail_carbon_glossy",
+     "note": "joaat(cmn_respray_ext_grill_detail_carbon_glossy)==a39a23e1; in 2 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: tempesta ?, tempesta CUS TOM.",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "ext_skirt_detail",
+   "label": "ext skirt detail",
+   "options": [
+    {
+     "w": "ec1df686",
+     "label": "Ext Skirt Detail: Paint2",
+     "models": [
+      "thrax"
+     ],
+     "internal": "cmn_respray_ext_skirt_detail_paint2",
+     "note": "joaat(cmn_respray_ext_skirt_detail_paint2)==ec1df686; in 1 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: thrax ?.",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "ext_splitter_f",
+   "label": "ext splitter f",
+   "options": [
+    {
+     "w": "7adc4f9f",
+     "label": "Ext Splitter F: Paint1",
+     "models": [
+      "feroci",
+      "phoenix"
+     ],
+     "internal": "cmn_respray_ext_splitter_f_paint1",
+     "note": "joaat(cmn_respray_ext_splitter_f_paint1)==7adc4f9f; in 2 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: feroci GA2 31Z, phoenix ASS MAN.",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "ext_wheel_guard_f",
+   "label": "ext wheel guard f",
+   "options": [
+    {
+     "w": "dad7e5b3",
+     "label": "Ext Wheel Guard F: Paint1",
+     "models": [
+      "pulsebike"
+     ],
+     "internal": "cmn_respray_ext_wheel_guard_f_paint1",
+     "note": "joaat(cmn_respray_ext_wheel_guard_f_paint1)==dad7e5b3; in 1 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: pulsebike ?.",
+     "tested": false
+    },
+    {
+     "w": "015e32bf",
+     "label": "Ext Wheel Guard F: Paint3",
+     "models": [
+      "lombike"
+     ],
+     "internal": "cmn_respray_ext_wheel_guard_f_paint3",
+     "note": "joaat(cmn_respray_ext_wheel_guard_f_paint3)==015e32bf; in the game option list (studio o, slot 7845c833) of 1 model(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed.",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "ext_wheel_guard_r",
+   "label": "ext wheel guard r",
+   "options": [
+    {
+     "w": "16e7f8d6",
+     "label": "Ext Wheel Guard R: Paint3",
+     "models": [
+      "lombike"
+     ],
+     "internal": "cmn_respray_ext_wheel_guard_r_paint3",
+     "note": "joaat(cmn_respray_ext_wheel_guard_r_paint3)==16e7f8d6; in the game option list (studio o, slot 2618a3d2) of 1 model(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed.",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "ext_wings",
+   "label": "ext wings",
+   "options": [
+    {
+     "w": "547568b0",
+     "label": "Ext Wings: Paint1",
+     "models": [
+      "88093e1b",
+      "baller8",
+      "bison3800",
+      "bison900",
+      "buffalo6",
+      "burrito",
+      "caracara4x4",
+      "carbonizzare",
+      "chavosxs",
+      "comet7",
+      "cometretro",
+      "contender"
+     ],
+     "internal": "cmn_respray_ext_wings_paint1",
+     "note": "joaat(cmn_respray_ext_wings_paint1)==547568b0; in 63 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: 88093e1b VBFIGHTR, baller8 FT6 08M, baller8 FX2S341K, bison3800 ?, bison900 ZPN 8236, buffalo6 ?.",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "eng_belt",
+   "label": "eng belt",
+   "options": [
+    {
+     "w": "42f9fbfd",
+     "label": "eng belt: Rubber Black (likely name)",
+     "models": [
+      "baller8",
+      "bison3800",
+      "bison900",
+      "burrito",
+      "caracara4x4",
+      "carbonizzare",
+      "chavosxs",
+      "cometretro",
+      "contender",
+      "coquette",
+      "cypher",
+      "dorado"
+     ],
+     "internal": "cmn_respray_eng_belt_rubber_black",
+     "note": "Run #2 integrity check: name downgraded to likely (ONE sibling run: stem \"cmn_respray_eng_belt_rubber_\" (joaat prefix state 5a82b982, 2 members) is the only evidence for the text \"belt_rubber\"; no slot/item/hash-DB witness in another joaat context. Stem cracked by colour). joaat match from gpu_crack (cmn_respray_<area>_<part>_<material>, overnight/colours g6/g7) on an unnamed record word; meaningful part+material name, but joaat suffix siblings share state so it is not proven; in 47 corpus car(s), 130 game standout(s)/config(s). Confidence: likely. Seen on: baller8 FT6 08M, baller8 FX2S341K, b",
+     "tested": false
+    },
+    {
+     "w": "fd3fc63e",
+     "label": "Eng Belt: Rubber Red (likely name)",
+     "models": [
+      "hustler"
+     ],
+     "internal": "cmn_respray_eng_belt_rubber_red",
+     "note": "Run #2 integrity check: name downgraded to likely (ONE sibling run: stem \"cmn_respray_eng_belt_rubber_\" (joaat prefix state 5a82b982, 2 members) is the only evidence for the text \"belt_rubber\"; no slot/item/hash-DB witness in another joaat context. Stem cracked by colour). joaat(cmn_respray_eng_belt_rubber_red)==fd3fc63e; in no model's option list; in game records: STANDOUTS. Found by a colour-swap sweep (j4): every known cmn_ prefix that ends in a colour, x every colour stem. r2_carangles. Confidence: confirmed.",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "eng_braided_hose",
+   "label": "eng braided hose",
+   "options": [
+    {
+     "w": "2b2811f6",
+     "label": "eng braided hose: Metal Stainless (likely name)",
+     "models": [
+      "bison900",
+      "cometretro",
+      "elegy"
+     ],
+     "internal": "cmn_respray_eng_braided_hose_metal_stainless",
+     "note": "Run #2 integrity check: name downgraded to likely (ONE sibling run: stem \"cmn_respray_eng_braided_hose_metal_st\" (joaat prefix state 315c65ff, 2 members) is the only evidence for the text \"braided_hose_metal_st\"; no slot/item/hash-DB witness in another joaat context. Ste). joaat match from gpu_crack (cmn_respray_<area>_<part>_<material>, overnight/colours g6/g7) on an unnamed record word; meaningful part+material name, but joaat suffix siblings share state so it is not proven; in 6 corpus car(s), 10 game standout(s)/config(s). Confidence: likely. Seen on: bison900 ZPN 8236, cometretro ID9 16C,",
+     "tested": false
+    },
+    {
+     "w": "faf93ca8",
+     "label": "eng braided hose: Metal Steel (likely name)",
+     "models": [
+      "bison3800",
+      "caracara4x4",
+      "contender",
+      "dorado"
+     ],
+     "internal": "cmn_respray_eng_braided_hose_metal_steel",
+     "note": "Run #2 integrity check: name downgraded to likely (ONE sibling run: stem \"cmn_respray_eng_braided_hose_metal_st\" (joaat prefix state 315c65ff, 2 members) is the only evidence for the text \"braided_hose_metal_st\"; no slot/item/hash-DB witness in another joaat context. Ste). joaat match from gpu_crack (cmn_respray_<area>_<part>_<material>, overnight/colours g6/g7) on an unnamed record word; meaningful part+material name, but joaat suffix siblings share state so it is not proven; in 6 corpus car(s), 2 game standout(s)/config(s). Confidence: likely. Seen on: bison3800 8f4020, caracara4x4 d160c2, c",
+     "tested": false
+    },
+    {
+     "w": "0aa235cb",
+     "label": "Eng Braided Hose: Metal Black (likely name)",
+     "internal": "cmn_respray_eng_braided_hose_metal_black",
+     "note": "Run #2 integrity check: name downgraded to likely (ONE sibling run: stem \"cmn_respray_eng_braided_hose_metal_\" (joaat prefix state bc3ad09d, 3 members) is the only evidence for the text \"braided_hose_metal\"; no slot/item/hash-DB witness in another joaat context. Stem cra). Run #2 (r2_verify): joaat(cmn_respray_eng_braided_hose_metal_black)==0aa235cb; a named sibling of a confirmed finish family, in game data or saves. Untested.",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "eng_cables",
+   "label": "eng cables",
+   "options": [
+    {
+     "w": "f3dd47ef",
+     "label": "eng cables: Plastic Black (likely name)",
+     "models": [
+      "baller8",
+      "bison900",
+      "burrito",
+      "chavosxs",
+      "cypher",
+      "dubsta",
+      "elegy",
+      "emperor",
+      "fr36",
+      "furia",
+      "ganado",
+      "infernus2"
+     ],
+     "internal": "cmn_respray_eng_cables_plastic_black",
+     "note": "Run #2 integrity check: name downgraded to likely (ONE sibling run: stem \"cmn_respray_eng_cables_plastic_bl\" (joaat prefix state 8e081bde, 2 members) is the only evidence for the text \"cables_plastic_bl\"; no slot/item/hash-DB witness in another joaat context. Stem cracke). joaat match from gpu_crack (cmn_respray_<area>_<part>_<material>, overnight/colours g6/g7) on an unnamed record word; meaningful part+material name, but joaat suffix siblings share state so it is not proven; in 23 corpus car(s), 131 game standout(s)/config(s). Confidence: likely. Seen on: baller8 FT6 08M, baller8 FX2S341K, b",
+     "tested": false
+    },
+    {
+     "w": "65e4753e",
+     "label": "Eng Cables: Plastic Red (likely name)",
+     "models": [
+      "avarus",
+      "bandito",
+      "carbonrs",
+      "chino",
+      "coquette2",
+      "elegy",
+      "gauntlet5",
+      "kamacho",
+      "lectro",
+      "picador",
+      "sanchez",
+      "slamvan",
+      "sovereign107",
+      "stallion",
+      "sultan",
+      "vitello",
+      "wastelander",
+      "zombieb"
+     ],
+     "internal": "cmn_respray_eng_cables_plastic_red",
+     "note": "Run #2 integrity check: name downgraded to likely (ONE sibling run: stem \"cmn_respray_eng_cables_plastic_\" (joaat prefix state c67a048f, 6 members) is the only evidence for the text \"cables_plastic\"; no slot/item/hash-DB witness in another joaat context. Stem cracked by ). joaat(cmn_respray_eng_cables_plastic_red)==65e4753e; in no model's option list; in game records: RECIPE,STANDOUTS,STOCK. Found by a colour-swap sweep (j4): every known cmn_ prefix that ends in a colour, x every colour stem. r2_carangles. Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "77792e9a",
+     "label": "Eng Cables: Plastic Green (likely name)",
+     "models": [
+      "banshee",
+      "blazer4",
+      "buccaneer",
+      "caracara4x4",
+      "cheetah2",
+      "declasse500",
+      "dominatorclassic",
+      "ganado",
+      "gauntlet4",
+      "gauntlet5",
+      "hustler",
+      "italirsx",
+      "marshall",
+      "sovereign107",
+      "tempesta"
+     ],
+     "internal": "cmn_respray_eng_cables_plastic_green",
+     "note": "Run #2 integrity check: name downgraded to likely (ONE sibling run: stem \"cmn_respray_eng_cables_plastic_\" (joaat prefix state c67a048f, 6 members) is the only evidence for the text \"cables_plastic\"; no slot/item/hash-DB witness in another joaat context. Stem cracked by ). joaat(cmn_respray_eng_cables_plastic_green)==77792e9a; in no model's option list; in game records: RECIPE,STANDOUTS,STOCK. Found by a colour-swap sweep (j4): every known cmn_ prefix that ends in a colour, x every colour stem. r2_carangles. Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "984e7c00",
+     "label": "Eng Cables: Plastic White (likely name)",
+     "models": [
+      "bmx",
+      "chino",
+      "enduro",
+      "manchez",
+      "nightblade2",
+      "sanchez",
+      "zorrusso"
+     ],
+     "internal": "cmn_respray_eng_cables_plastic_white",
+     "note": "Run #2 integrity check: name downgraded to likely (ONE sibling run: stem \"cmn_respray_eng_cables_plastic_\" (joaat prefix state c67a048f, 6 members) is the only evidence for the text \"cables_plastic\"; no slot/item/hash-DB witness in another joaat context. Stem cracked by ). joaat(cmn_respray_eng_cables_plastic_white)==984e7c00; in no model's option list; in game records: RECIPE,STANDOUTS. Found by a colour-swap sweep (j4): every known cmn_ prefix that ends in a colour, x every colour stem. r2_carangles. Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "ba6bf7c3",
+     "label": "Eng Cables: Plastic Orange (likely name)",
+     "models": [
+      "cliffhanger",
+      "vitello"
+     ],
+     "internal": "cmn_respray_eng_cables_plastic_orange",
+     "note": "Run #2 integrity check: name downgraded to likely (ONE sibling run: stem \"cmn_respray_eng_cables_plastic_\" (joaat prefix state c67a048f, 6 members) is the only evidence for the text \"cables_plastic\"; no slot/item/hash-DB witness in another joaat context. Stem cracked by ). joaat(cmn_respray_eng_cables_plastic_orange)==ba6bf7c3; in no model's option list; in game records: RECIPE,STANDOUTS,STOCK. Found by a colour-swap sweep (j4): every known cmn_ prefix that ends in a colour, x every colour stem. r2_carangles. Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "ea2437a1",
+     "label": "Eng Cables: Plastic Blue (likely name)",
+     "models": [
+      "88093e1b",
+      "coquette2",
+      "dominator7",
+      "elegy",
+      "gauntlet5",
+      "golfcarthotrod",
+      "jugular",
+      "marshall",
+      "penumbraff",
+      "phoenix",
+      "picador",
+      "sanchez",
+      "vigero3",
+      "walton",
+      "yosemite"
+     ],
+     "internal": "cmn_respray_eng_cables_plastic_blue",
+     "note": "Run #2 integrity check: name downgraded to likely (ONE sibling run: stem \"cmn_respray_eng_cables_plastic_bl\" (joaat prefix state 8e081bde, 2 members) is the only evidence for the text \"cables_plastic_bl\"; no slot/item/hash-DB witness in another joaat context. Stem cracke). joaat(cmn_respray_eng_cables_plastic_blue)==ea2437a1; in no model's option list; in game records: LOOKS,RECIPE,SAVE,STANDOUTS,STOCK. Found by a colour-swap sweep (j4): every known cmn_ prefix that ends in a colour, x every colour stem. r2_carangles. Confidence: confirmed. Seen on: None VBFIGHTR, elegy VBFIGHTR, marshall LIF ",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "eng_fan",
+   "label": "eng fan",
+   "options": [
+    {
+     "w": "7f9f2e82",
+     "label": "eng fan: Carbon Matte (likely name)",
+     "models": [
+      "carbonizzare",
+      "coquette",
+      "elegy",
+      "emerus",
+      "jubilee",
+      "schafter3",
+      "schutzen"
+     ],
+     "internal": "cmn_respray_eng_fan_carbon_matte",
+     "note": "Run #2 integrity check: name downgraded to likely (ONE sibling run: stem \"cmn_respray_eng_fan_\" (joaat prefix state b5c8e34e, 3 members) is the only evidence for the text \"fan\"; no slot/item/hash-DB witness in another joaat context. Stem cracked by colours\\g6_hits.tsv pa). joaat match from gpu_crack (cmn_respray_<area>_<part>_<material>, overnight/colours g6/g7) on an unnamed record word; meaningful part+material name, but joaat suffix siblings share state so it is not proven; in 7 corpus car(s), 6 game standout(s)/config(s). Confidence: likely. Seen on: carbonizzare BM4 72H, coquette 72a079, ",
+     "tested": false
+    },
+    {
+     "w": "fa130baf",
+     "label": "eng fan: Plastic Shiny Black (likely name)",
+     "models": [
+      "bison3800",
+      "caracara4x4",
+      "cometretro",
+      "dorado",
+      "dubsta",
+      "elegy",
+      "feroci",
+      "marshall",
+      "outlaw",
+      "reblagts",
+      "xls"
+     ],
+     "internal": "cmn_respray_eng_fan_plastic_shiny_black",
+     "note": "Run #2 integrity check: name downgraded to likely (ONE sibling run: stem \"cmn_respray_eng_fan_\" (joaat prefix state b5c8e34e, 3 members) is the only evidence for the text \"fan\"; no slot/item/hash-DB witness in another joaat context. Stem cracked by colours\\g6_hits.tsv pa). joaat match from gpu_crack (cmn_respray_<area>_<part>_<material>, overnight/colours g6/g7) on an unnamed record word; meaningful part+material name, but joaat suffix siblings share state so it is not proven; in 17 corpus car(s), 5 game standout(s)/config(s). Confidence: likely. Seen on: bison3800 8f4020, caracara4x4 d160c2, ",
+     "tested": false
+    },
+    {
+     "w": "4e4dec13",
+     "label": "Eng Fan: Metal Chrome (likely name)",
+     "internal": "cmn_respray_eng_fan_metal_chrome",
+     "note": "Run #2 integrity check: name downgraded to likely (ONE sibling run: stem \"cmn_respray_eng_fan_\" (joaat prefix state b5c8e34e, 3 members) is the only evidence for the text \"fan\"; no slot/item/hash-DB witness in another joaat context. Stem cracked by colours\\g6_hits.tsv pa). Run #2 (r2_verify): joaat(cmn_respray_eng_fan_metal_chrome)==4e4dec13; a named sibling of a confirmed finish family, in game data or saves. Untested.",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "ext_bodyshell",
+   "label": "ext bodyshell",
+   "options": [
+    {
+     "w": "86dc1a2a",
+     "label": "ext bodyshell: Paint1",
+     "models": [
+      "baller8",
+      "bison3800",
+      "bison900",
+      "buffalo6",
+      "burrito",
+      "caracara4x4",
+      "carbonizzare",
+      "chavosxs",
+      "comet7",
+      "cometretro",
+      "contender",
+      "coquette"
+     ],
+     "internal": "cmn_respray_ext_bodyshell_paint1",
+     "note": "joaat match from gpu_crack (cmn_respray_<area>_<part>_<material>, overnight/colours g6/g7) on an unnamed record word; meaningful part+material name, but joaat suffix siblings share state so it is not proven; in 63 corpus car(s), 181 game standout(s)/config(s). Confidence: likely. Seen on: baller8 FT6 08M, baller8 FX2S341K, bison3800 8f4020, bison900 ZPN 8236, '70 Reclaimer (mission version 74b7bc25) (mission), '70 Reclaimer (mission version ee6d0531) (mission).",
+     "tested": false
+    },
+    {
+     "w": "f1366edd",
+     "label": "Ext Bodyshell: Paint2",
+     "internal": "cmn_respray_ext_bodyshell_paint2",
+     "note": "Run #2 (r2_verify): joaat(cmn_respray_ext_bodyshell_paint2)==f1366edd; a named sibling of a confirmed finish family, in game data or saves. Untested.",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "ext_bumper_canards",
+   "label": "ext bumper canards",
+   "options": [
+    {
+     "w": "24498d7e",
+     "label": "ext bumper canards: Carbon Glossy",
+     "models": [
+      "carbonizzare",
+      "comet7",
+      "coquette",
+      "reblagts",
+      "sugoi",
+      "tempesta",
+      "toros"
+     ],
+     "internal": "cmn_respray_ext_bumper_canards_carbon_glossy",
+     "note": "joaat match from gpu_crack (cmn_respray_<area>_<part>_<material>, overnight/colours g6/g7) on an unnamed record word; meaningful part+material name, but joaat suffix siblings share state so it is not proven; in 8 corpus car(s), 0 game standout(s)/config(s). Confidence: likely. Seen on: carbonizzare BM4 72H, comet7 BN8 21X, comet7 ae5f6c, coquette 72a079.",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "ext_roof_att",
+   "label": "ext roof att",
+   "options": [
+    {
+     "w": "d7ee46de",
+     "label": "ext roof att: Metal Black",
+     "models": [
+      "bison900",
+      "caracara4x4",
+      "cometretro",
+      "contender",
+      "elegy",
+      "tempesta"
+     ],
+     "internal": "cmn_respray_ext_roof_att_metal_black",
+     "note": "joaat match from gpu_crack (cmn_respray_<area>_<part>_<material>, overnight/colours g6/g7) on an unnamed record word; meaningful part+material name, but joaat suffix siblings share state so it is not proven; in 8 corpus car(s), 0 game standout(s)/config(s). Confidence: likely. Seen on: bison900 ZPN 8236, caracara4x4 d160c2, cometretro ID9 16C, contender 413706.",
+     "tested": false
+    },
+    {
+     "w": "71faaddf",
+     "label": "Ext Roof Att: Metal Stainless",
+     "internal": "cmn_respray_ext_roof_att_metal_stainless",
+     "note": "Run #2 (r2_verify): joaat(cmn_respray_ext_roof_att_metal_stainless)==71faaddf; a named sibling of a confirmed finish family, in game data or saves. Untested.",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "ext_splitter_r",
+   "label": "ext splitter r",
+   "options": [
+    {
+     "w": "0e03f508",
+     "label": "ext splitter r: Plastic Black",
+     "models": [
+      "buffalo6",
+      "dubsta",
+      "elegy",
+      "sultan",
+      "xls"
+     ],
+     "internal": "cmn_respray_ext_splitter_r_plastic_black",
+     "note": "joaat match from gpu_crack (cmn_respray_<area>_<part>_<material>, overnight/colours g6/g7) on an unnamed record word; meaningful part+material name, but joaat suffix siblings share state so it is not proven; in 7 corpus car(s), 1 game standout(s)/config(s). Confidence: likely. Seen on: buffalo6 32a554, dubsta 916fa7, dubsta HF9 13P, elegy VBFIGHTR, standout Queen Bee Paragon.",
+     "tested": false
+    },
+    {
+     "w": "526c5a4f",
+     "label": "ext splitter r: Carbon Glossy",
+     "models": [
+      "carbonizzare",
+      "comet7",
+      "elegy",
+      "jubilee",
+      "reblagts",
+      "sugoi",
+      "tempesta",
+      "thrax",
+      "toros",
+      "vitello"
+     ],
+     "internal": "cmn_respray_ext_splitter_r_carbon_glossy",
+     "note": "joaat match from gpu_crack (cmn_respray_<area>_<part>_<material>, overnight/colours g6/g7) on an unnamed record word; meaningful part+material name, but joaat suffix siblings share state so it is not proven; in 13 corpus car(s), 1 game standout(s)/config(s). Confidence: likely. Seen on: carbonizzare BM4 72H, comet7 BN8 21X, comet7 ae5f6c, elegy VBFIGHTR, '90 Elegy widebody (configuration 18) (looks).",
+     "tested": false
+    },
+    {
+     "w": "9833ea97",
+     "label": "Ext Splitter R: Paint1",
+     "internal": "cmn_respray_ext_splitter_r_paint1",
+     "note": "Run #2 (r2_verify): joaat(cmn_respray_ext_splitter_r_paint1)==9833ea97; a named sibling of a confirmed finish family, in game data or saves. Untested.",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "int_door_lower",
+   "label": "int door lower",
+   "options": [
+    {
+     "w": "35ded11f",
+     "label": "int door lower: Plastic Black",
+     "models": [
+      "buffalo6",
+      "carbonizzare",
+      "comet7",
+      "contender",
+      "dubsta",
+      "reblagts",
+      "sultan",
+      "tempesta",
+      "toros",
+      "vitello",
+      "xls"
+     ],
+     "internal": "cmn_respray_int_door_lower_plastic_black",
+     "note": "joaat match from gpu_crack (cmn_respray_<area>_<part>_<material>, overnight/colours g6/g7) on an unnamed record word; meaningful part+material name, but joaat suffix siblings share state so it is not proven; in 15 corpus car(s), 10 game standout(s)/config(s). Confidence: likely. Seen on: buffalo6 32a554, carbonizzare BM4 72H, comet7 2ba25e, comet7 BN8 21X, standout Beer Nuts Yosemite, standout Cheshire Rebel.",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "int_seat_back",
+   "label": "int seat back",
+   "options": [
+    {
+     "w": "9514316c",
+     "label": "int seat back: Carbon Glossy",
+     "models": [
+      "dubsta",
+      "emerus",
+      "thrax"
+     ],
+     "internal": "cmn_respray_int_seat_back_carbon_glossy",
+     "note": "joaat match from gpu_crack (cmn_respray_<area>_<part>_<material>, overnight/colours g6/g7) on an unnamed record word; meaningful part+material name, but joaat suffix siblings share state so it is not proven; in 5 corpus car(s), 5 game standout(s)/config(s). Confidence: likely. Seen on: dubsta 916fa7, dubsta BRA BUS, dubsta HF9 13P, emerus BK2 52F, standout Beer Monster Marshall, standout Gold Rope Infernus.",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "int_steer_center",
+   "label": "int steer center",
+   "options": [
+    {
+     "w": "f20d3e14",
+     "label": "int steer center: Metal Chrome (likely name)",
+     "models": [
+      "baller8",
+      "bison3800",
+      "bison900",
+      "buffalo6",
+      "burrito",
+      "caracara4x4",
+      "carbonizzare",
+      "chavosxs",
+      "comet7",
+      "cometretro",
+      "contender",
+      "cypher"
+     ],
+     "internal": "cmn_respray_int_steer_center_metal_chrome",
+     "note": "Run #2 integrity check: name downgraded to likely (ONE sibling run: stem \"cmn_respray_int_steer_center_metal_\" (joaat prefix state 0d874cf3, 2 members) is the only evidence for the text \"steer_center_metal\"; no slot/item/hash-DB witness in another joaat context. Stem cra). joaat match from gpu_crack (cmn_respray_<area>_<part>_<material>, overnight/colours g6/g7) on an unnamed record word; meaningful part+material name, but joaat suffix siblings share state so it is not proven; in 47 corpus car(s), 82 game standout(s)/config(s). Confidence: likely. Seen on: baller8 FT6 08M, baller8 FX2S341K, bi",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "wheel_center_cap",
+   "label": "wheel center cap",
+   "options": [
+    {
+     "w": "09ad1256",
+     "label": "wheel center cap: Plastic Shiny Black (likely name)",
+     "models": [
+      "baller8",
+      "bison900",
+      "buffalo6",
+      "burrito",
+      "chavosxs",
+      "coquette",
+      "cypher",
+      "dorado",
+      "dubsta",
+      "elegy",
+      "emerus",
+      "feroci"
+     ],
+     "internal": "cmn_respray_wheel_center_cap_plastic_shiny_black",
+     "note": "Run #2 integrity check: name downgraded to likely (ONE sibling run: stem \"cmn_respray_wheel_center_cap_plastic_shiny_bl\" (joaat prefix state 08aad5c9, 2 members) is the only evidence for the text \"center_cap_plastic_shiny_bl\"; no slot/item/hash-DB witness in another joaa). joaat match from gpu_crack (cmn_respray_<area>_<part>_<material>, overnight/colours g6/g7) on an unnamed record word; meaningful part+material name, but joaat suffix siblings share state so it is not proven; in 35 corpus car(s), 102 game standout(s)/config(s). Confidence: likely. Seen on: baller8 FT6 08M, bison900 ZPN 8236, ",
+     "tested": false
+    },
+    {
+     "w": "11de6f65",
+     "label": "Wheel Center Cap: Plastic Shiny Orange (likely name)",
+     "models": [
+      "gauntlet5"
+     ],
+     "internal": "cmn_respray_wheel_center_cap_plastic_shiny_orange",
+     "note": "Run #2 integrity check: name downgraded to likely (ONE sibling run: stem \"cmn_respray_wheel_center_cap_plastic_shiny_\" (joaat prefix state 47ef79bb, 4 members) is the only evidence for the text \"center_cap_plastic_shiny\"; no slot/item/hash-DB witness in another joaat con). joaat(cmn_respray_wheel_center_cap_plastic_shiny_orange)==11de6f65; in no model's option list; in game records: STANDOUTS. Found by a colour-swap sweep (j4): every known cmn_ prefix that ends in a colour, x every colour stem. r2_carangles. Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "983c4807",
+     "label": "Wheel Center Cap: Plastic Shiny Blue (likely name)",
+     "models": [
+      "cypher",
+      "elegy"
+     ],
+     "internal": "cmn_respray_wheel_center_cap_plastic_shiny_blue",
+     "note": "Run #2 integrity check: name downgraded to likely (ONE sibling run: stem \"cmn_respray_wheel_center_cap_plastic_shiny_bl\" (joaat prefix state 08aad5c9, 2 members) is the only evidence for the text \"center_cap_plastic_shiny_bl\"; no slot/item/hash-DB witness in another joaa). joaat(cmn_respray_wheel_center_cap_plastic_shiny_blue)==983c4807; in no model's option list; in game records: STANDOUTS. Found by a colour-swap sweep (j4): every known cmn_ prefix that ends in a colour, x every colour stem. r2_carangles. Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "c272d630",
+     "label": "Wheel Center Cap: Plastic Shiny Red (likely name)",
+     "models": [
+      "aleutian"
+     ],
+     "internal": "cmn_respray_wheel_center_cap_plastic_shiny_red",
+     "note": "Run #2 integrity check: name downgraded to likely (ONE sibling run: stem \"cmn_respray_wheel_center_cap_plastic_shiny_\" (joaat prefix state 47ef79bb, 4 members) is the only evidence for the text \"center_cap_plastic_shiny\"; no slot/item/hash-DB witness in another joaat con). joaat(cmn_respray_wheel_center_cap_plastic_shiny_red)==c272d630; in no model's option list; in game records: STOCK. Found by a colour-swap sweep (j4): every known cmn_ prefix that ends in a colour, x every colour stem. r2_carangles. Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "7963b2d0",
+     "label": "Wheel Center Cap: Metal Chrome (likely name)",
+     "internal": "cmn_respray_wheel_center_cap_metal_chrome",
+     "note": "Run #2 integrity check: name downgraded to likely (ONE sibling run: stem \"cmn_respray_wheel_center_cap_\" (joaat prefix state 67ef78b3, 5 members) is the only evidence for the text \"center_cap\"; no slot/item/hash-DB witness in another joaat context. Stem cracked by colour). Run #2 (r2_verify): joaat(cmn_respray_wheel_center_cap_metal_chrome)==7963b2d0; a named sibling of a confirmed finish family, in game data or saves. Untested.",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "wheel_center_detail",
+   "label": "wheel center detail",
+   "options": [
+    {
+     "w": "4b52fc69",
+     "label": "wheel center detail: Metal Chrome (likely name)",
+     "models": [
+      "baller8",
+      "bison900",
+      "buffalo6",
+      "burrito",
+      "chavosxs",
+      "coquette",
+      "dorado",
+      "dubsta",
+      "elegy",
+      "feroci",
+      "fr36",
+      "furia"
+     ],
+     "internal": "cmn_respray_wheel_center_detail_metal_chrome",
+     "note": "Run #2 integrity check: name downgraded to likely (ONE sibling run: stem \"cmn_respray_wheel_center_detail_metal_\" (joaat prefix state 5625fc40, 3 members) is the only evidence for the text \"center_detail_metal\"; no slot/item/hash-DB witness in another joaat context. Stem). joaat match from gpu_crack (cmn_respray_<area>_<part>_<material>, overnight/colours g6/g7) on an unnamed record word; meaningful part+material name, but joaat suffix siblings share state so it is not proven; in 27 corpus car(s), 72 game standout(s)/config(s). Confidence: likely. Seen on: baller8 FT6 08M, bison900 ZPN 8236, b",
+     "tested": false
+    },
+    {
+     "w": "40ec67be",
+     "label": "Wheel Center Detail: Metal Gold 12K (likely name)",
+     "internal": "cmn_respray_wheel_center_detail_metal_gold_12k",
+     "note": "Run #2 integrity check: name downgraded to likely (ONE sibling run: stem \"cmn_respray_wheel_center_detail_metal_gold_\" (joaat prefix state 4028f5de, 2 members) is the only evidence for the text \"center_detail_metal_gold\"; no slot/item/hash-DB witness in another joaat con). Run #2 (r2_verify): joaat(cmn_respray_wheel_center_detail_metal_gold_12k)==40ec67be; a named sibling of a confirmed finish family, in game data or saves. Untested.",
+     "tested": false
+    },
+    {
+     "w": "dba828f8",
+     "label": "Wheel Center Detail: Metal Gold 24K (likely name)",
+     "internal": "cmn_respray_wheel_center_detail_metal_gold_24k",
+     "note": "Run #2 integrity check: name downgraded to likely (ONE sibling run: stem \"cmn_respray_wheel_center_detail_metal_gold_\" (joaat prefix state 4028f5de, 2 members) is the only evidence for the text \"center_detail_metal_gold\"; no slot/item/hash-DB witness in another joaat con). Run #2 (r2_verify): joaat(cmn_respray_wheel_center_detail_metal_gold_24k)==dba828f8; a named sibling of a confirmed finish family, in game data or saves. Untested.",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "int_rollcage_padding",
+   "label": "Roll cage padding",
+   "options": [
+    {
+     "w": "bb86aae4",
+     "label": "'73 Injection roll cage padding 1",
+     "models": [
+      "bfinjection4"
+     ],
+     "note": "Slot b19d1d1c = joaat(\"respray_int_rollcage_padding\") (second-order sweep from the roll cage finishes). In the model's game list; member names not cracked. game list (studio o) of 1 model(s); in no game record. r2_carangles. Confidence: guess.",
+     "tested": false
+    },
+    {
+     "w": "bfc93355",
+     "label": "'73 Injection roll cage padding 2",
+     "models": [
+      "bfinjection4"
+     ],
+     "note": "Slot b19d1d1c = joaat(\"respray_int_rollcage_padding\") (second-order sweep from the roll cage finishes). In the model's game list; member names not cracked. game list (studio o) of 1 model(s); in no game record. r2_carangles. Confidence: guess.",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "int_trim1",
+   "label": "Int Trim1",
+   "options": [
+    {
+     "w": "0732fed6",
+     "label": "Int Trim1: Metal Anodized Blue",
+     "models": [
+      "blazer4"
+     ],
+     "internal": "cmn_respray_int_trim1_metal_anodized_blue",
+     "note": "joaat(cmn_respray_int_trim1_metal_anodized_blue)==0732fed6; in no model's option list; in game records: GAME_STOCK. Found by a colour-swap sweep (j4): every known cmn_ prefix that ends in a colour, x every colour stem. r2_carangles. Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "742178fb",
+     "label": "Int Trim1: Metal Anodized Black",
+     "models": [
+      "vigero3"
+     ],
+     "internal": "cmn_respray_int_trim1_metal_anodized_black",
+     "note": "joaat(cmn_respray_int_trim1_metal_anodized_black)==742178fb; in no model's option list; in game records: RECIPE,STOCK. Found by a colour-swap sweep (j4): every known cmn_ prefix that ends in a colour, x every colour stem. r2_carangles. Confidence: confirmed.",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "int_rollcage",
+   "label": "Int Rollcage",
+   "options": [
+    {
+     "w": "a58ec135",
+     "label": "Int Rollcage: Metal Painted Black",
+     "internal": "cmn_respray_int_rollcage_metal_painted_black",
+     "note": "Run #2 (r2_verify): joaat(cmn_respray_int_rollcage_metal_painted_black)==a58ec135; a named sibling of a confirmed finish family, in game data or saves. Untested.",
+     "tested": false,
+     "models": [
+      "buffalo",
+      "cypher",
+      "dominator7",
+      "vstr"
+     ]
+    },
+    {
+     "w": "88044719",
+     "label": "Int Rollcage: Metal Painted Blue",
+     "internal": "cmn_respray_int_rollcage_metal_painted_blue",
+     "note": "Run #2 (r2_verify): joaat(cmn_respray_int_rollcage_metal_painted_blue)==88044719; a named sibling of a confirmed finish family, in game data or saves. Untested.",
+     "tested": false,
+     "models": [
+      "buffalo",
+      "cypher",
+      "dominator7",
+      "vstr"
+     ]
+    },
+    {
+     "w": "4d0e43e2",
+     "label": "Int Rollcage: Metal Painted Green",
+     "internal": "cmn_respray_int_rollcage_metal_painted_green",
+     "note": "Run #2 (r2_verify): joaat(cmn_respray_int_rollcage_metal_painted_green)==4d0e43e2; a named sibling of a confirmed finish family, in game data or saves. Untested.",
+     "tested": false,
+     "models": [
+      "buffalo",
+      "cypher",
+      "dominator7",
+      "vstr"
+     ]
+    },
+    {
+     "w": "b1b8b9a3",
+     "label": "Int Rollcage: Metal Painted Grey",
+     "internal": "cmn_respray_int_rollcage_metal_painted_grey",
+     "note": "Run #2 (r2_verify): joaat(cmn_respray_int_rollcage_metal_painted_grey)==b1b8b9a3; a named sibling of a confirmed finish family, in game data or saves. Untested.",
+     "tested": false,
+     "models": [
+      "buffalo",
+      "cypher",
+      "dominator7",
+      "vstr"
+     ]
+    },
+    {
+     "w": "dc229821",
+     "label": "Int Rollcage: Metal Painted Lime",
+     "internal": "cmn_respray_int_rollcage_metal_painted_lime",
+     "note": "Run #2 (r2_verify): joaat(cmn_respray_int_rollcage_metal_painted_lime)==dc229821; a named sibling of a confirmed finish family, in game data or saves. Untested.",
+     "tested": false,
+     "models": [
+      "buffalo",
+      "cypher",
+      "dominator7",
+      "vstr"
+     ]
+    },
+    {
+     "w": "d0c767e9",
+     "label": "Int Rollcage: Metal Painted Orange",
+     "internal": "cmn_respray_int_rollcage_metal_painted_orange",
+     "note": "Run #2 (r2_verify): joaat(cmn_respray_int_rollcage_metal_painted_orange)==d0c767e9; a named sibling of a confirmed finish family, in game data or saves. Untested.",
+     "tested": false,
+     "models": [
+      "buffalo",
+      "cypher",
+      "dominator7",
+      "vstr"
+     ]
+    },
+    {
+     "w": "de262017",
+     "label": "Int Rollcage: Metal Painted Pink",
+     "internal": "cmn_respray_int_rollcage_metal_painted_pink",
+     "note": "Run #2 (r2_verify): joaat(cmn_respray_int_rollcage_metal_painted_pink)==de262017; a named sibling of a confirmed finish family, in game data or saves. Untested.",
+     "tested": false,
+     "models": [
+      "buffalo",
+      "cypher",
+      "dominator7",
+      "vstr"
+     ]
+    },
+    {
+     "w": "40299324",
+     "label": "Int Rollcage: Metal Painted Purple",
+     "internal": "cmn_respray_int_rollcage_metal_painted_purple",
+     "note": "Run #2 (r2_verify): joaat(cmn_respray_int_rollcage_metal_painted_purple)==40299324; a named sibling of a confirmed finish family, in game data or saves. Untested.",
+     "tested": false,
+     "models": [
+      "buffalo",
+      "cypher",
+      "dominator7",
+      "vstr"
+     ]
+    },
+    {
+     "w": "41e7ab4a",
+     "label": "Int Rollcage: Metal Painted Red",
+     "internal": "cmn_respray_int_rollcage_metal_painted_red",
+     "note": "Run #2 (r2_verify): joaat(cmn_respray_int_rollcage_metal_painted_red)==41e7ab4a; a named sibling of a confirmed finish family, in game data or saves. Untested.",
+     "tested": false,
+     "models": [
+      "buffalo",
+      "cypher",
+      "dominator7",
+      "vstr"
+     ]
+    },
+    {
+     "w": "553fc6d4",
+     "label": "Int Rollcage: Metal Painted White",
+     "internal": "cmn_respray_int_rollcage_metal_painted_white",
+     "note": "Run #2 (r2_verify): joaat(cmn_respray_int_rollcage_metal_painted_white)==553fc6d4; a named sibling of a confirmed finish family, in game data or saves. Untested.",
+     "tested": false,
+     "models": [
+      "buffalo",
+      "cypher",
+      "dominator7",
+      "vstr"
+     ]
+    },
+    {
+     "w": "6a3065d7",
+     "label": "Int Rollcage: Metal Painted Yellow",
+     "internal": "cmn_respray_int_rollcage_metal_painted_yellow",
+     "note": "Run #2 (r2_verify): joaat(cmn_respray_int_rollcage_metal_painted_yellow)==6a3065d7; a named sibling of a confirmed finish family, in game data or saves. Untested.",
+     "tested": false,
+     "models": [
+      "buffalo",
+      "cypher",
+      "dominator7",
+      "vstr"
+     ]
+    }
+   ]
+  }
+ ],
+ "presets": [],
+ "show": "has"
+}

@@ -1,0 +1,117 @@
+# KyoWorks desktop release: on a v* tag, build KyoWorks for Windows (x64) and macOS (Apple Silicon and Intel) with
+# scripts/kyoworks_build.py (PyInstaller, the built app's self-test, the no-models/saves/tokens release check, then the
+# installer: Inno Setup KyoWorks-<v>-Setup.exe on Windows, KyoWorks-<v>-<arch>.dmg on macOS), then attach the installers,
+# the portable zips and SHA256SUMS to a GitHub prerelease for the tag. Run by hand (workflow_dispatch) it builds and
+# uploads the artifacts without a release.
+# macOS runs on macos-15 (Apple Silicon) and macos-15-intel (Intel): the macos-13 and macos-14 images are retired.
+name: KyoWorks release
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Version for the file names (a dry run: no release)'
+        required: false
+        default: '0.0.0-test'
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: build ${{ matrix.plat }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-latest
+            plat: windows-x64
+          - os: macos-15
+            plat: macos-arm64
+          - os: macos-15-intel
+            plat: macos-x64
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install build tools
+        run: python -m pip install -r requirements-dev.txt "pyinstaller==6.22.3"
+
+      - name: KyoWorks tests
+        working-directory: tests
+        run: python -m pytest -x -q
+
+      - name: Inno Setup (Windows)
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $iscc = @("${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe", "$env:ProgramFiles\Inno Setup 6\ISCC.exe") | Where-Object { Test-Path $_ } | Select-Object -First 1
+          if (-not $iscc) { choco install innosetup --no-progress -y; $iscc = "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe" }
+          if (-not (Test-Path $iscc)) { throw "Inno Setup not found" }
+          "ISCC=$iscc" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+
+      - name: Build, self-test, release check, zip, installer
+        shell: bash
+        env:
+          KW_VERSION: ${{ github.event_name == 'workflow_dispatch' && inputs.version || github.ref_name }}
+        run: python scripts/kyoworks_build.py --version "${KW_VERSION#v}" --plat "${{ matrix.plat }}"
+
+      - name: Update swap test (macOS)
+        if: runner.os == 'macOS'
+        shell: bash
+        run: python scripts/kyoworks_update.py --test-dmg "$(ls build_out/kyoworks_release/KyoWorks-*.dmg | head -1)"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: KyoWorks-${{ matrix.plat }}
+          path: |
+            build_out/kyoworks_release/KyoWorks-*.zip
+            build_out/kyoworks_release/KyoWorks-*-Setup.exe
+            build_out/kyoworks_release/KyoWorks-*.dmg
+          if-no-files-found: error
+          retention-days: 7
+
+  release:
+    needs: build
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: dist
+          merge-multiple: true
+
+      - name: SHA256SUMS
+        working-directory: dist
+        run: |
+          ls -l
+          test "$(ls KyoWorks-*.zip | wc -l)" -eq 3
+          test "$(ls KyoWorks-*-Setup.exe | wc -l)" -eq 1
+          test "$(ls KyoWorks-*.dmg | wc -l)" -eq 2
+          sha256sum KyoWorks-*-Setup.exe KyoWorks-*.dmg KyoWorks-*.zip > SHA256SUMS
+          cat SHA256SUMS
+
+      - name: Prerelease
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cat > notes.md <<'EOF'
+          KyoWorks desktop build (prerelease, unsigned).
+
+          - **Windows:** run `KyoWorks-*-Setup.exe` (installs for you only, no admin rights; Start Menu shortcut, uninstall in Settings → Apps). SmartScreen: **More info → Run anyway**. The `windows-x64.zip` is the portable version (unzip, run `KyoWorks.exe`).
+          - **macOS:** open the `.dmg` for your Mac (`arm64` = Apple Silicon, `x64` = Intel) and drag KyoWorks to Applications. First start: right-click KyoWorks → **Open** → Open; on macOS 15 or later, if Open isn't offered: try once, then **System Settings → Privacy & Security → Open Anyway**. The `macos-*.zip` files are the portable versions.
+          - KyoWorks opens in its own window; **QUIT** in the top bar or closing the window stops it.
+          - No car models are included: KyoWorks uses the same 3D models as Save Garage's HQ Studio. Install them there, then in KyoWorks click Import and pick that models folder.
+          - Check downloads against `SHA256SUMS`. Share codes are untested in the game.
+          EOF
+          gh release create "$GITHUB_REF_NAME" dist/KyoWorks-*-Setup.exe dist/KyoWorks-*.dmg dist/KyoWorks-*.zip dist/SHA256SUMS \
+            --repo "$GITHUB_REPOSITORY" --prerelease --title "KyoWorks $GITHUB_REF_NAME" --notes-file notes.md

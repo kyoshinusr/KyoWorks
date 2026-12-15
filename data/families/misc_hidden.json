@@ -1,0 +1,53 @@
+{
+ "format": "saveflow-family/1",
+ "id": "misc_hidden",
+ "label": "Other hidden words",
+ "order": 70,
+ "note": "Other named words not offered. Untested: found by research, not tried on a console yet.",
+ "about": "Overnight research run 2026-12-13 (build_out/overnight, topic other): see build_out/overnight/other/notes.md",
+ "kinds": [
+  {
+   "kind": "other",
+   "label": "other",
+   "options": [
+    {
+     "w": "7ebfae98",
+     "label": "Respray ext roof colour black1",
+     "models": [
+      "comet7",
+      "gauntlet5"
+     ],
+     "internal": "cmn_respray_ext_roof_colour_black1",
+     "note": "joaat(cmn_respray_ext_roof_colour_black1)==7ebfae98; in 3 corpus car(s); name from gpu_crack or sibling computation (overnight/other); name also in the hash DB Confidence: likely. Seen on: comet7 ?, comet7 BN8 21X, gauntlet5 ?.",
+     "tested": false
+    },
+    {
+     "w": "eecdd543",
+     "label": "Respray int carpet black",
+     "models": [
+      "dubsta",
+      "montagne",
+      "tempesta",
+      "thrax"
+     ],
+     "internal": "cmn_respray_int_carpet_black",
+     "note": "joaat(cmn_respray_int_carpet_black)==eecdd543; in 4 corpus car(s); name from gpu_crack or sibling computation (overnight/other); singleton name from a wide pattern (chance 5.8): treat as unconfirmed Confidence: guess. Seen on: dubsta BRA BUS, montagne SAV GAR, tempesta NA6 5NY, thrax ?.",
+     "tested": false
+    },
+    {
+     "w": "a2d39e3d",
+     "label": "Respray wheel rim lip gold",
+     "models": [
+      "emperor",
+      "toros"
+     ],
+     "internal": "cmn_respray_wheel_rim_lip_gold",
+     "note": "joaat(cmn_respray_wheel_rim_lip_gold)==a2d39e3d; in 2 corpus car(s); name from gpu_crack or sibling computation (overnight/other); singleton name from a wide pattern (chance 5.8): treat as unconfirmed Confidence: guess. Seen on: emperor BT4 38U, toros ?.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  }
+ ],
+ "presets": []
+}

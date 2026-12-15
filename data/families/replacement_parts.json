@@ -1,0 +1,2945 @@
+{
+ "format": "saveflow-family/1",
+ "id": "replacement_parts",
+ "label": "Replacement panel colours",
+ "order": 67,
+ "note": "cmn_replacement_part1/2_colour_<colour>: a replaced panel in a different colour (the mismatched-door look). Seen on named cars (VEH_NAME text ids) and in the option list of slot replacement_part1_colour (stanierg2, speedo). f3c0cd4e (dark silver) is on 2 named cars and no ordinary car. A replaced panel in another colour (the game writes these after repairs). Untested: found by research, not tried on a console yet.",
+ "about": "Overnight research run 2026-12-13 (build_out/overnight, topic other): see build_out/overnight/other/notes.md Extended 2026-12-14 by the car hash discovery (build_out/research/HASHES.md; untested).",
+ "kinds": [
+  {
+   "kind": "replacement_part1_colour",
+   "label": "replacement part1 colour",
+   "options": [
+    {
+     "w": "7d8c9097",
+     "label": "Replacement Part1 colour: Anthracite Grey",
+     "models": [
+      "infernus2"
+     ],
+     "internal": "cmn_replacement_part1_colour_anthracite_grey",
+     "note": "joaat(cmn_replacement_part1_colour_anthracite_grey)==7d8c9097; in 1 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: infernus2 GG2 35K.",
+     "tested": false
+    },
+    {
+     "w": "042de822",
+     "label": "Replacement Part1 colour: Black",
+     "models": [
+      "stanierg2"
+     ],
+     "internal": "cmn_replacement_part1_colour_black",
+     "note": "joaat(cmn_replacement_part1_colour_black)==042de822; in the game option list (studio o, slot 4240f27e) of 1 model(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "822181fc",
+     "label": "Replacement Part1 colour: Cabernet Red",
+     "models": [
+      "shifter"
+     ],
+     "internal": "cmn_replacement_part1_colour_cabernet_red",
+     "note": "joaat(cmn_replacement_part1_colour_cabernet_red)==822181fc; in 1 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: shifter HO5 37R.",
+     "tested": false
+    },
+    {
+     "w": "951be671",
+     "label": "Replacement Part1 colour: Canary Yellow",
+     "models": [
+      "bison900"
+     ],
+     "internal": "cmn_replacement_part1_colour_canary_yellow",
+     "note": "joaat(cmn_replacement_part1_colour_canary_yellow)==951be671; in 1 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: bison900 ZPN 8236.",
+     "tested": false
+    },
+    {
+     "w": "81fbb89f",
+     "label": "Replacement Part1 colour: Candy Red",
+     "models": [
+      "speedo"
+     ],
+     "internal": "cmn_replacement_part1_colour_candy_red",
+     "note": "joaat(cmn_replacement_part1_colour_candy_red)==81fbb89f; in the game option list (studio o, slot 4240f27e) of 1 model(s); in 1 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: buffalo6 ?.",
+     "tested": false
+    },
+    {
+     "w": "f3c0cd4e",
+     "label": "Replacement Part1 colour: Dark Silver",
+     "models": [
+      "dubsta",
+      "furia"
+     ],
+     "internal": "cmn_replacement_part1_colour_dark_silver",
+     "note": "joaat(cmn_replacement_part1_colour_dark_silver)==f3c0cd4e; in 2 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: dubsta ?, furia AE7 54E.",
+     "tested": false
+    },
+    {
+     "w": "591f72fd",
+     "label": "Replacement Part1 colour: Desert Red",
+     "models": [
+      "jubilee"
+     ],
+     "internal": "cmn_replacement_part1_colour_desert_red",
+     "note": "joaat(cmn_replacement_part1_colour_desert_red)==591f72fd; in 1 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: likely. Seen on: jubilee ?.",
+     "tested": false
+    },
+    {
+     "w": "b0ab86d2",
+     "label": "Replacement Part1 colour: Diamond Silver",
+     "models": [
+      "elegy",
+      "feroci"
+     ],
+     "internal": "cmn_replacement_part1_colour_diamond_silver",
+     "note": "joaat(cmn_replacement_part1_colour_diamond_silver)==b0ab86d2; in 2 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: elegy FH7 02X, feroci GA2 31Z.",
+     "tested": false
+    },
+    {
+     "w": "10372cea",
+     "label": "Replacement Part1 colour: Galaxy Blue",
+     "models": [
+      "gauntlet5"
+     ],
+     "internal": "cmn_replacement_part1_colour_galaxy_blue",
+     "note": "joaat(cmn_replacement_part1_colour_galaxy_blue)==10372cea; in 1 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: likely. Seen on: gauntlet5 ?.",
+     "tested": false
+    },
+    {
+     "w": "78193b12",
+     "label": "Replacement Part1 colour: Garnet Red",
+     "models": [
+      "stanierg2"
+     ],
+     "internal": "cmn_replacement_part1_colour_garnet_red",
+     "note": "joaat(cmn_replacement_part1_colour_garnet_red)==78193b12; in the game option list (studio o, slot 4240f27e) of 1 model(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "e7975bd0",
+     "label": "Replacement Part1 colour: Green",
+     "models": [
+      "schutzen"
+     ],
+     "internal": "cmn_replacement_part1_colour_green",
+     "note": "joaat(cmn_replacement_part1_colour_green)==e7975bd0; in 2 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: likely. Seen on: schutzen ?, schutzen BS7 25Z.",
+     "tested": false
+    },
+    {
+     "w": "a2098377",
+     "label": "Replacement Part1 colour: Hunter Green",
+     "models": [
+      "comet7"
+     ],
+     "internal": "cmn_replacement_part1_colour_hunter_green",
+     "note": "joaat(cmn_replacement_part1_colour_hunter_green)==a2098377; in 1 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: comet7 ?.",
+     "tested": false
+    },
+    {
+     "w": "38fd49a8",
+     "label": "Replacement Part1 colour: Mariner Blue (likely name)",
+     "models": [
+      "buffalo6"
+     ],
+     "internal": "cmn_replacement_part1_colour_mariner_blue",
+     "note": "Run #2 integrity check: name downgraded to likely (run #1 single hit (k=1; r_col pattern, 2.7 chance hits expected); sits right before replacement_part2_colour_dark_brilliant_blue, the part1 position. \"(likely name)\".). joaat(cmn_replacement_part1_colour_mariner_blue)==38fd49a8; in 1 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: likely. Seen on: buffalo6 SAV GAR.",
+     "tested": false
+    },
+    {
+     "w": "07a51890",
+     "label": "Replacement Part1 colour: Maroon",
+     "models": [
+      "stanierg2"
+     ],
+     "internal": "cmn_replacement_part1_colour_maroon",
+     "note": "joaat(cmn_replacement_part1_colour_maroon)==07a51890; in the game option list (studio o, slot 4240f27e) of 1 model(s); in 1 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: carbonizzare GK4 86R.",
+     "tested": false
+    },
+    {
+     "w": "c2ea2036",
+     "label": "Replacement Part1 colour: Midnight Blue",
+     "models": [
+      "sultan"
+     ],
+     "internal": "cmn_replacement_part1_colour_midnight_blue",
+     "note": "joaat(cmn_replacement_part1_colour_midnight_blue)==c2ea2036; in 1 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: sultan ?.",
+     "tested": false
+    },
+    {
+     "w": "7458f298",
+     "label": "Replacement Part1 colour: Midnight Silver",
+     "models": [
+      "xls"
+     ],
+     "internal": "cmn_replacement_part1_colour_midnight_silver",
+     "note": "joaat(cmn_replacement_part1_colour_midnight_silver)==7458f298; in 1 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: xls ?.",
+     "tested": false
+    },
+    {
+     "w": "99c3f7fc",
+     "label": "Replacement Part1 colour: Pure Black",
+     "models": [
+      "caracara4x4",
+      "ganado"
+     ],
+     "internal": "cmn_replacement_part1_colour_pure_black",
+     "note": "joaat(cmn_replacement_part1_colour_pure_black)==99c3f7fc; in 2 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: caracara4x4 ?, ganado J26 4B7.",
+     "tested": false
+    },
+    {
+     "w": "55ee9053",
+     "label": "Replacement Part1 colour: Red",
+     "models": [
+      "stanierg2"
+     ],
+     "internal": "cmn_replacement_part1_colour_red",
+     "note": "joaat(cmn_replacement_part1_colour_red)==55ee9053; in the game option list (studio o, slot 4240f27e) of 1 model(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "399b94cd",
+     "label": "Replacement Part1 colour: Rose Pink",
+     "models": [
+      "vitello"
+     ],
+     "internal": "cmn_replacement_part1_colour_rose_pink",
+     "note": "joaat(cmn_replacement_part1_colour_rose_pink)==399b94cd; in 1 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: likely. Seen on: vitello EE0 36I.",
+     "tested": false
+    },
+    {
+     "w": "bdd11d03",
+     "label": "Replacement Part1 colour: Smoke Grey",
+     "models": [
+      "stanierg2"
+     ],
+     "internal": "cmn_replacement_part1_colour_smoke_grey",
+     "note": "joaat(cmn_replacement_part1_colour_smoke_grey)==bdd11d03; in the game option list (studio o, slot 4240f27e) of 1 model(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "710fab30",
+     "label": "Replacement Part1 colour: Steel Grey",
+     "models": [
+      "stanierg2"
+     ],
+     "internal": "cmn_replacement_part1_colour_steel_grey",
+     "note": "joaat(cmn_replacement_part1_colour_steel_grey)==710fab30; in the game option list (studio o, slot 4240f27e) of 1 model(s); name from gpu_crack or sibling computation (overnight/other) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "af0d24ea",
+     "label": "Replacement Part1 colour: Stone Silver",
+     "models": [
+      "stanierg2"
+     ],
+     "internal": "cmn_replacement_part1_colour_stone_silver",
+     "note": "joaat(cmn_replacement_part1_colour_stone_silver)==af0d24ea; in the game option list (studio o, slot 4240f27e) of 1 model(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "d746ca24",
+     "label": "Replacement Part1 colour: Alpine White",
+     "internal": "cmn_replacement_part1_colour_alpine_white",
+     "note": "joaat(cmn_replacement_part1_colour_alpine_white)==d746ca24; colour stem cracked by gpu_crack (overnight/colours g2-g5) and confirmed by 3+ sibling words of the same stem in one record or game standout; in 0 corpus car(s), 2 game configuration(s)/standout(s). Confidence: confirmed. Seen on: standout Blue Silk Walton, standout Pop Art Cypher.",
+     "tested": false
+    },
+    {
+     "w": "b622f836",
+     "label": "Replacement Part1 colour: Black Red",
+     "internal": "cmn_replacement_part1_colour_black_red",
+     "note": "joaat(cmn_replacement_part1_colour_black_red)==b622f836; colour stem cracked by gpu_crack (overnight/colours g2-g5) and confirmed by 3+ sibling words of the same stem in one record or game standout; in 0 corpus car(s), 1 game configuration(s)/standout(s). Confidence: confirmed. Seen on: standout Fatstaks Dubsta.",
+     "tested": false
+    },
+    {
+     "w": "80be8eb2",
+     "label": "Replacement Part1 colour: Black Steel",
+     "internal": "cmn_replacement_part1_colour_black_steel",
+     "note": "joaat(cmn_replacement_part1_colour_black_steel)==80be8eb2; colour stem cracked by gpu_crack (overnight/colours g2-g5) and confirmed by 3+ sibling words of the same stem in one record or game standout; in 0 corpus car(s), 1 game configuration(s)/standout(s). Confidence: confirmed. Seen on: standout Old Glory Caracara.",
+     "tested": false
+    },
+    {
+     "w": "60edd222",
+     "label": "Replacement Part1 colour: Bright Sky Blue",
+     "models": [
+      "tempesta"
+     ],
+     "internal": "cmn_replacement_part1_colour_bright_sky_blue",
+     "note": "joaat(cmn_replacement_part1_colour_bright_sky_blue)==60edd222; colour stem cracked by gpu_crack (overnight/colours g2-g5) and confirmed by 3+ sibling words of the same stem in one record or game standout; in 1 corpus car(s), 0 game configuration(s)/standout(s). Confidence: confirmed. Seen on: tempesta 26e7a2.",
+     "tested": false
+    },
+    {
+     "w": "87b99b19",
+     "label": "Replacement Part1 colour: Dark Red",
+     "internal": "cmn_replacement_part1_colour_dark_red",
+     "note": "joaat(cmn_replacement_part1_colour_dark_red)==87b99b19; colour stem cracked by gpu_crack (overnight/colours g2-g5) and confirmed by 3+ sibling words of the same stem in one record or game standout; in 0 corpus car(s), 2 game configuration(s)/standout(s). Confidence: confirmed. Seen on: '70 Reclaimer (mission version 74b7bc25) (mission), standout Peppermint Stanier.",
+     "tested": false
+    },
+    {
+     "w": "3d0d746b",
+     "label": "Replacement Part1 colour: Fossil Grey",
+     "models": [
+      "coquette"
+     ],
+     "internal": "cmn_replacement_part1_colour_fossil_grey",
+     "note": "joaat(cmn_replacement_part1_colour_fossil_grey)==3d0d746b; colour stem cracked by gpu_crack (overnight/colours g2-g5) and confirmed by 3+ sibling words of the same stem in one record or game standout; in 1 corpus car(s), 0 game configuration(s)/standout(s). Confidence: confirmed. Seen on: coquette 72a079.",
+     "tested": false
+    },
+    {
+     "w": "cca9263b",
+     "label": "Replacement Part1 colour: Graceful Red",
+     "internal": "cmn_replacement_part1_colour_graceful_red",
+     "note": "joaat(cmn_replacement_part1_colour_graceful_red)==cca9263b; colour stem cracked by gpu_crack (overnight/colours g2-g5) and confirmed by 3+ sibling words of the same stem in one record or game standout; in 0 corpus car(s), 1 game configuration(s)/standout(s). Confidence: confirmed. Seen on: minivan config 0.",
+     "tested": false
+    },
+    {
+     "w": "91d6ac71",
+     "label": "Replacement Part1 colour: Graphite Black",
+     "internal": "cmn_replacement_part1_colour_graphite_black",
+     "note": "joaat(cmn_replacement_part1_colour_graphite_black)==91d6ac71; colour stem cracked by gpu_crack (overnight/colours g2-g5) and confirmed by 3+ sibling words of the same stem in one record or game standout; in 0 corpus car(s), 1 game configuration(s)/standout(s). Confidence: confirmed. Seen on: standout Gravekeeper Walton.",
+     "tested": false
+    },
+    {
+     "w": "ac9efaaf",
+     "label": "Replacement Part1 colour: Gunmetal",
+     "internal": "cmn_replacement_part1_colour_gunmetal",
+     "note": "joaat(cmn_replacement_part1_colour_gunmetal)==ac9efaaf; colour stem cracked by gpu_crack (overnight/colours g2-g5) and confirmed by 3+ sibling words of the same stem in one record or game standout; in 0 corpus car(s), 1 game configuration(s)/standout(s). Confidence: confirmed. Seen on: standout Beer Nuts Yosemite.",
+     "tested": false
+    },
+    {
+     "w": "fc60444b",
+     "label": "Replacement Part1 colour: Harbor Grey",
+     "internal": "cmn_replacement_part1_colour_harbor_grey",
+     "note": "joaat(cmn_replacement_part1_colour_harbor_grey)==fc60444b; colour stem cracked by gpu_crack (overnight/colours g2-g5) and confirmed by 3+ sibling words of the same stem in one record or game standout; in 0 corpus car(s), 1 game configuration(s)/standout(s). Confidence: confirmed. Seen on: jugular config 0.",
+     "tested": false
+    },
+    {
+     "w": "60a9c57f",
+     "label": "Replacement Part1 colour: Ink Black",
+     "models": [
+      "dorado"
+     ],
+     "internal": "cmn_replacement_part1_colour_ink_black",
+     "note": "joaat(cmn_replacement_part1_colour_ink_black)==60a9c57f; colour stem cracked by gpu_crack (overnight/colours g2-g5) and confirmed by 3+ sibling words of the same stem in one record or game standout; in 3 corpus car(s), 0 game configuration(s)/standout(s). Confidence: confirmed. Seen on: dorado HF2 62G, dorado HV6 71X, dorado bdfedd.",
+     "tested": false
+    },
+    {
+     "w": "63898bee",
+     "label": "Replacement Part1 colour: Iron Grey",
+     "internal": "cmn_replacement_part1_colour_iron_grey",
+     "note": "joaat(cmn_replacement_part1_colour_iron_grey)==63898bee; colour stem cracked by gpu_crack (overnight/colours g2-g5) and confirmed by 3+ sibling words of the same stem in one record or game standout; in 0 corpus car(s), 1 game configuration(s)/standout(s). Confidence: confirmed. Seen on: standout Queen Bee Paragon.",
+     "tested": false
+    },
+    {
+     "w": "952ceb2a",
+     "label": "Replacement Part1 colour: Met Blue",
+     "models": [
+      "bison3800"
+     ],
+     "internal": "cmn_replacement_part1_colour_met_blue",
+     "note": "joaat(cmn_replacement_part1_colour_met_blue)==952ceb2a; colour stem cracked by gpu_crack (overnight/colours g2-g5) and confirmed by 3+ sibling words of the same stem in one record or game standout; in 1 corpus car(s), 1 game configuration(s)/standout(s). Confidence: confirmed. Seen on: bison3800 8f4020, standout Smuggler Caracara.",
+     "tested": false
+    },
+    {
+     "w": "bf81f0e1",
+     "label": "Replacement Part1 colour: Nightshade Blue",
+     "models": [
+      "baller8"
+     ],
+     "internal": "cmn_replacement_part1_colour_nightshade_blue",
+     "note": "joaat(cmn_replacement_part1_colour_nightshade_blue)==bf81f0e1; colour stem cracked by gpu_crack (overnight/colours g2-g5) and confirmed by 3+ sibling words of the same stem in one record or game standout; in 1 corpus car(s), 0 game configuration(s)/standout(s). Confidence: confirmed. Seen on: baller8 FX2S341K.",
+     "tested": false
+    },
+    {
+     "w": "4fa8d150",
+     "label": "Replacement Part1 colour: Oat Beige",
+     "models": [
+      "speedo"
+     ],
+     "internal": "cmn_replacement_part1_colour_oat_beige",
+     "note": "joaat(cmn_replacement_part1_colour_oat_beige)==4fa8d150; colour stem cracked by gpu_crack (overnight/colours g2-g5) and confirmed by 3+ sibling words of the same stem in one record or game standout; in 0 corpus car(s), 0 game configuration(s)/standout(s). Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "b89521e7",
+     "label": "Replacement Part1 colour: Off White",
+     "models": [
+      "contender",
+      "dubsta",
+      "neon"
+     ],
+     "internal": "cmn_replacement_part1_colour_off_white",
+     "note": "joaat(cmn_replacement_part1_colour_off_white)==b89521e7; colour stem cracked by gpu_crack (overnight/colours g2-g5) and confirmed by 3+ sibling words of the same stem in one record or game standout; in 4 corpus car(s), 4 game configuration(s)/standout(s). Confidence: confirmed. Seen on: contender 413706, dubsta GG4 65Q, dubsta SVE FLW, neon 11858f, standout Burning Cypher, standout Hornet Growler.",
+     "tested": false
+    },
+    {
+     "w": "e841baf7",
+     "label": "Replacement Part1 colour: Plum Red",
+     "internal": "cmn_replacement_part1_colour_plum_red",
+     "note": "joaat(cmn_replacement_part1_colour_plum_red)==e841baf7; colour stem cracked by gpu_crack (overnight/colours g2-g5) and confirmed by 3+ sibling words of the same stem in one record or game standout; in 0 corpus car(s), 1 game configuration(s)/standout(s). Confidence: confirmed. Seen on: standout Copperheads Gauntlet.",
+     "tested": false
+    },
+    {
+     "w": "a0a2d90d",
+     "label": "Replacement Part1 colour: Torino Red",
+     "internal": "cmn_replacement_part1_colour_torino_red",
+     "note": "joaat(cmn_replacement_part1_colour_torino_red)==a0a2d90d; colour stem cracked by gpu_crack (overnight/colours g2-g5) and confirmed by 3+ sibling words of the same stem in one record or game standout; in 0 corpus car(s), 1 game configuration(s)/standout(s). Confidence: confirmed. Seen on: granger config 0.",
+     "tested": false
+    },
+    {
+     "w": "04e044a0",
+     "label": "Replacement Part1 colour: Turquoise",
+     "internal": "cmn_replacement_part1_colour_turquoise",
+     "note": "joaat(cmn_replacement_part1_colour_turquoise)==04e044a0; colour stem cracked by gpu_crack (overnight/colours g2-g5) and confirmed by 3+ sibling words of the same stem in one record or game standout; in 0 corpus car(s), 1 game configuration(s)/standout(s). Confidence: confirmed. Seen on: reclaimerclassic config 0.",
+     "tested": false
+    },
+    {
+     "w": "bfafbf8e",
+     "label": "Replacement Part1 colour: White",
+     "internal": "cmn_replacement_part1_colour_white",
+     "note": "joaat(cmn_replacement_part1_colour_white)==bfafbf8e; colour stem cracked by gpu_crack (overnight/colours g2-g5) and confirmed by 3+ sibling words of the same stem in one record or game standout; in 0 corpus car(s), 4 game configuration(s)/standout(s). Confidence: confirmed. Seen on: asterope2 config 0, standout Glitterbomb APOC.",
+     "tested": false
+    },
+    {
+     "w": "fc8a7fd0",
+     "label": "Replacement Part1 colour: Worn Dark Green",
+     "models": [
+      "sugoi"
+     ],
+     "internal": "cmn_replacement_part1_colour_worn_dark_green",
+     "note": "joaat(cmn_replacement_part1_colour_worn_dark_green)==fc8a7fd0; colour stem cracked by gpu_crack (overnight/colours g2-g5) and confirmed by 3+ sibling words of the same stem in one record or game standout; in 1 corpus car(s), 0 game configuration(s)/standout(s). Confidence: confirmed. Seen on: sugoi HGR 0531.",
+     "tested": false
+    },
+    {
+     "w": "497f2aac",
+     "label": "Panel 1 colour: Brilliant Silver",
+     "models": [
+      "hellion",
+      "penumbraff",
+      "phantom3",
+      "stanierg2"
+     ],
+     "internal": "cmn_replacement_part1_colour_brilliant_silver",
+     "note": "joaat(cmn_replacement_part1_colour_brilliant_silver)==497f2aac; game list (studio o) of 1 model(s); in game records: STANDOUTS,STOCK. Colour stem from a dictionary crack (j2/j3: colour prefixes x tokens split from every public name list on disk) confirmed by a sibling word of the same stem in another layer, then the stem computed for every colour prefix (c2_expand). r2_carangles. Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "b5256374",
+     "label": "Panel 1 colour: Chalk Grey",
+     "models": [
+      "mambagt"
+     ],
+     "internal": "cmn_replacement_part1_colour_chalk_grey",
+     "note": "joaat(cmn_replacement_part1_colour_chalk_grey)==b5256374; in no model's option list; in game records: STOCK. Colour stem from a dictionary crack (j2/j3: colour prefixes x tokens split from every public name list on disk) confirmed by a sibling word of the same stem in another layer, then the stem computed for every colour prefix (c2_expand). r2_carangles. Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "4823e0d6",
+     "label": "Panel 1 colour: Dark Beechwood Brown",
+     "models": [
+      "chavosxs"
+     ],
+     "internal": "cmn_replacement_part1_colour_dark_beechwood_brown",
+     "note": "joaat(cmn_replacement_part1_colour_dark_beechwood_brown)==4823e0d6; in no model's option list; in game records: STANDOUTS. Colour stem from a dictionary crack (j2/j3: colour prefixes x tokens split from every public name list on disk) confirmed by a sibling word of the same stem in another layer, then the stem computed for every colour prefix (c2_expand). r2_carangles. Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "f2718899",
+     "label": "Panel 1 colour: Frost White",
+     "models": [
+      "mesa"
+     ],
+     "internal": "cmn_replacement_part1_colour_frost_white",
+     "note": "joaat(cmn_replacement_part1_colour_frost_white)==f2718899; in no model's option list; in game records: STOCK. Colour stem from a dictionary crack (j2/j3: colour prefixes x tokens split from every public name list on disk) confirmed by a sibling word of the same stem in another layer, then the stem computed for every colour prefix (c2_expand). r2_carangles. Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "052a784b",
+     "label": "Panel 1 colour: Highland Green",
+     "models": [
+      "coquette",
+      "vectre"
+     ],
+     "internal": "cmn_replacement_part1_colour_highland_green",
+     "note": "joaat(cmn_replacement_part1_colour_highland_green)==052a784b; in no model's option list; in game records: STOCK. Colour stem from a dictionary crack (j2/j3: colour prefixes x tokens split from every public name list on disk) confirmed by a sibling word of the same stem in another layer, then the stem computed for every colour prefix (c2_expand). r2_carangles. Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "0cd2b1a1",
+     "label": "Panel 1 colour: Lava Red",
+     "models": [
+      "bobcatxl",
+      "rentalbus",
+      "walton"
+     ],
+     "internal": "cmn_replacement_part1_colour_lava_red",
+     "note": "joaat(cmn_replacement_part1_colour_lava_red)==0cd2b1a1; in no model's option list; in game records: STOCK. Colour stem from a dictionary crack (j2/j3: colour prefixes x tokens split from every public name list on disk) confirmed by a sibling word of the same stem in another layer, then the stem computed for every colour prefix (c2_expand). r2_carangles. Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "0c9d5382",
+     "label": "Panel 1 colour: Mahogany",
+     "models": [
+      "elegy",
+      "primo",
+      "raiden",
+      "sultan"
+     ],
+     "internal": "cmn_replacement_part1_colour_mahogany",
+     "note": "joaat(cmn_replacement_part1_colour_mahogany)==0c9d5382; in no model's option list; in game records: SAVE,STOCK. Colour stem from a dictionary crack (j2/j3: colour prefixes x tokens split from every public name list on disk) confirmed by a sibling word of the same stem in another layer, then the stem computed for every colour prefix (c2_expand). r2_carangles. Confidence: confirmed. Seen on: elegy BX9 50W.",
+     "tested": false
+    },
+    {
+     "w": "88f0c37d",
+     "label": "Panel 1 colour: Onyx Black",
+     "models": [
+      "burrito",
+      "dubsta",
+      "sugoi"
+     ],
+     "internal": "cmn_replacement_part1_colour_onyx_black",
+     "note": "joaat(cmn_replacement_part1_colour_onyx_black)==88f0c37d; in no model's option list; in game records: STOCK. Colour stem from a dictionary crack (j2/j3: colour prefixes x tokens split from every public name list on disk) confirmed by a sibling word of the same stem in another layer, then the stem computed for every colour prefix (c2_expand). r2_carangles. Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "fdeb1709",
+     "label": "Panel 1 colour: Oyster Beige",
+     "models": [
+      "reblagts"
+     ],
+     "internal": "cmn_replacement_part1_colour_oyster_beige",
+     "note": "joaat(cmn_replacement_part1_colour_oyster_beige)==fdeb1709; in no model's option list; in game records: SAVE. Colour stem from a dictionary crack (j2/j3: colour prefixes x tokens split from every public name list on disk) confirmed by a sibling word of the same stem in another layer, then the stem computed for every colour prefix (c2_expand). r2_carangles. Confidence: confirmed. Seen on: reblagts BZ7 40C, reblagts X5 BMW.",
+     "tested": false
+    },
+    {
+     "w": "a4d10587",
+     "label": "Panel 1 colour: Rhino Grey",
+     "models": [
+      "akane",
+      "baller8",
+      "boxville",
+      "burrito",
+      "chavosxs",
+      "iota",
+      "schafter3",
+      "zion2"
+     ],
+     "internal": "cmn_replacement_part1_colour_rhino_grey",
+     "note": "joaat(cmn_replacement_part1_colour_rhino_grey)==a4d10587; in no model's option list; in game records: LOOKS,SAVE,STOCK. Colour stem from a dictionary crack (j2/j3: colour prefixes x tokens split from every public name list on disk) confirmed by a sibling word of the same stem in another layer, then the stem computed for every colour prefix (c2_expand). r2_carangles. Confidence: confirmed. Seen on: baller8 FT6 08M, burrito DG9 74E, chavosxs CD1 23E, iota GT3 65W, schafter3 EL7 12D.",
+     "tested": false
+    },
+    {
+     "w": "648bcb3e",
+     "label": "Panel 1 colour: Rust Orange",
+     "models": [
+      "riata"
+     ],
+     "internal": "cmn_replacement_part1_colour_rust_orange",
+     "note": "joaat(cmn_replacement_part1_colour_rust_orange)==648bcb3e; in no model's option list; in game records: STOCK. Colour stem from a dictionary crack (j2/j3: colour prefixes x tokens split from every public name list on disk) confirmed by a sibling word of the same stem in another layer, then the stem computed for every colour prefix (c2_expand). r2_carangles. Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "9c808e26",
+     "label": "Panel 1 colour: Tanker Charcoal",
+     "models": [
+      "impaler6"
+     ],
+     "internal": "cmn_replacement_part1_colour_tanker_charcoal",
+     "note": "joaat(cmn_replacement_part1_colour_tanker_charcoal)==9c808e26; in no model's option list; in game records: STOCK. Colour stem from a dictionary crack (j2/j3: colour prefixes x tokens split from every public name list on disk) confirmed by a sibling word of the same stem in another layer, then the stem computed for every colour prefix (c2_expand). r2_carangles. Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "8cbe4dce",
+     "label": "Panel 1 colour: Util Green",
+     "models": [
+      "dominatorclassic"
+     ],
+     "internal": "cmn_replacement_part1_colour_util_green",
+     "note": "joaat(cmn_replacement_part1_colour_util_green)==8cbe4dce; in no model's option list; in game records: STOCK. Colour stem from a dictionary crack (j2/j3: colour prefixes x tokens split from every public name list on disk) confirmed by a sibling word of the same stem in another layer, then the stem computed for every colour prefix (c2_expand). r2_carangles. Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "13399a59",
+     "label": "Replacement Part1 colour: Amber Orange",
+     "internal": "cmn_replacement_part1_colour_amber_orange",
+     "note": "joaat(cmn_replacement_part1_colour_amber_orange)==13399a59. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "98635a30",
+     "label": "Replacement Part1 colour: Ash Grey",
+     "internal": "cmn_replacement_part1_colour_ash_grey",
+     "note": "joaat(cmn_replacement_part1_colour_ash_grey)==98635a30. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "1c3ff41f",
+     "label": "Replacement Part1 colour: Atomic Pink",
+     "internal": "cmn_replacement_part1_colour_atomic_pink",
+     "note": "joaat(cmn_replacement_part1_colour_atomic_pink)==1c3ff41f. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "8d9e713e",
+     "label": "Replacement Part1 colour: Azure Blue",
+     "internal": "cmn_replacement_part1_colour_azure_blue",
+     "note": "joaat(cmn_replacement_part1_colour_azure_blue)==8d9e713e. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "6bcbef01",
+     "label": "Replacement Part1 colour: Baby Blue",
+     "internal": "cmn_replacement_part1_colour_baby_blue",
+     "note": "joaat(cmn_replacement_part1_colour_baby_blue)==6bcbef01. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "6010501f",
+     "label": "Replacement Part1 colour: Baby Pink",
+     "internal": "cmn_replacement_part1_colour_baby_pink",
+     "note": "joaat(cmn_replacement_part1_colour_baby_pink)==6010501f. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "0ad011f2",
+     "label": "Replacement Part1 colour: Beach Sand",
+     "internal": "cmn_replacement_part1_colour_beach_sand",
+     "note": "joaat(cmn_replacement_part1_colour_beach_sand)==0ad011f2. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "c67dc266",
+     "label": "Replacement Part1 colour: Beechwood Brown",
+     "internal": "cmn_replacement_part1_colour_beechwood_brown",
+     "note": "joaat(cmn_replacement_part1_colour_beechwood_brown)==c67dc266. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "1f94b383",
+     "label": "Replacement Part1 colour: Black Blue",
+     "internal": "cmn_replacement_part1_colour_black_blue",
+     "note": "joaat(cmn_replacement_part1_colour_black_blue)==1f94b383. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "284666c4",
+     "label": "Replacement Part1 colour: Black Purple",
+     "internal": "cmn_replacement_part1_colour_black_purple",
+     "note": "joaat(cmn_replacement_part1_colour_black_purple)==284666c4. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "0152d96b",
+     "label": "Replacement Part1 colour: Blaze Red",
+     "internal": "cmn_replacement_part1_colour_blaze_red",
+     "note": "joaat(cmn_replacement_part1_colour_blaze_red)==0152d96b. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "fadced6c",
+     "label": "Replacement Part1 colour: Blue",
+     "internal": "cmn_replacement_part1_colour_blue",
+     "note": "joaat(cmn_replacement_part1_colour_blue)==fadced6c. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "4a0033c7",
+     "label": "Replacement Part1 colour: Blue Silver",
+     "internal": "cmn_replacement_part1_colour_blue_silver",
+     "note": "joaat(cmn_replacement_part1_colour_blue_silver)==4a0033c7. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "7b4417ac",
+     "label": "Replacement Part1 colour: Bold Blue",
+     "internal": "cmn_replacement_part1_colour_bold_blue",
+     "note": "joaat(cmn_replacement_part1_colour_bold_blue)==7b4417ac. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "a3e1be80",
+     "label": "Replacement Part1 colour: Breakfast Blue",
+     "internal": "cmn_replacement_part1_colour_breakfast_blue",
+     "note": "joaat(cmn_replacement_part1_colour_breakfast_blue)==a3e1be80. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "cc5fd651",
+     "label": "Replacement Part1 colour: Bright Blue",
+     "internal": "cmn_replacement_part1_colour_bright_blue",
+     "note": "joaat(cmn_replacement_part1_colour_bright_blue)==cc5fd651. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "b79f1858",
+     "label": "Replacement Part1 colour: Bright Breakfast Blue",
+     "internal": "cmn_replacement_part1_colour_bright_breakfast_blue",
+     "note": "joaat(cmn_replacement_part1_colour_bright_breakfast_blue)==b79f1858. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "689d5d2c",
+     "label": "Replacement Part1 colour: Bright Green",
+     "internal": "cmn_replacement_part1_colour_bright_green",
+     "note": "joaat(cmn_replacement_part1_colour_bright_green)==689d5d2c. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "cc00c8ac",
+     "label": "Replacement Part1 colour: Bright Orange",
+     "internal": "cmn_replacement_part1_colour_bright_orange",
+     "note": "joaat(cmn_replacement_part1_colour_bright_orange)==cc00c8ac. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "94ad3e86",
+     "label": "Replacement Part1 colour: Bright Red",
+     "internal": "cmn_replacement_part1_colour_bright_red",
+     "note": "joaat(cmn_replacement_part1_colour_bright_red)==94ad3e86. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "72c25e50",
+     "label": "Replacement Part1 colour: Brown",
+     "internal": "cmn_replacement_part1_colour_brown",
+     "note": "joaat(cmn_replacement_part1_colour_brown)==72c25e50. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "6b7c3930",
+     "label": "Replacement Part1 colour: Carrot Orange",
+     "internal": "cmn_replacement_part1_colour_carrot_orange",
+     "note": "joaat(cmn_replacement_part1_colour_carrot_orange)==6b7c3930. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "0f6101cb",
+     "label": "Replacement Part1 colour: Cedar Brown",
+     "internal": "cmn_replacement_part1_colour_cedar_brown",
+     "note": "joaat(cmn_replacement_part1_colour_cedar_brown)==0f6101cb. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "3c49a2c1",
+     "label": "Replacement Part1 colour: Champagne",
+     "internal": "cmn_replacement_part1_colour_champagne",
+     "note": "joaat(cmn_replacement_part1_colour_champagne)==3c49a2c1. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "43140f1c",
+     "label": "Replacement Part1 colour: Charm Pink",
+     "internal": "cmn_replacement_part1_colour_charm_pink",
+     "note": "joaat(cmn_replacement_part1_colour_charm_pink)==43140f1c. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "550333bb",
+     "label": "Replacement Part1 colour: Choco Brown",
+     "internal": "cmn_replacement_part1_colour_choco_brown",
+     "note": "joaat(cmn_replacement_part1_colour_choco_brown)==550333bb. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "e354e298",
+     "label": "Replacement Part1 colour: Choco Orange",
+     "internal": "cmn_replacement_part1_colour_choco_orange",
+     "note": "joaat(cmn_replacement_part1_colour_choco_orange)==e354e298. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "0a7d9732",
+     "label": "Replacement Part1 colour: Classic Gold",
+     "internal": "cmn_replacement_part1_colour_classic_gold",
+     "note": "joaat(cmn_replacement_part1_colour_classic_gold)==0a7d9732. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "82e166ce",
+     "label": "Replacement Part1 colour: Cloud Grey",
+     "internal": "cmn_replacement_part1_colour_cloud_grey",
+     "note": "joaat(cmn_replacement_part1_colour_cloud_grey)==82e166ce. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "c05577aa",
+     "label": "Replacement Part1 colour: Concrete Grey",
+     "internal": "cmn_replacement_part1_colour_concrete_grey",
+     "note": "joaat(cmn_replacement_part1_colour_concrete_grey)==c05577aa. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "7dedeee4",
+     "label": "Replacement Part1 colour: Cotton Brown",
+     "internal": "cmn_replacement_part1_colour_cotton_brown",
+     "note": "joaat(cmn_replacement_part1_colour_cotton_brown)==7dedeee4. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "503d7df7",
+     "label": "Replacement Part1 colour: Cream",
+     "internal": "cmn_replacement_part1_colour_cream",
+     "note": "joaat(cmn_replacement_part1_colour_cream)==503d7df7. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "94b56235",
+     "label": "Replacement Part1 colour: Cream Gold",
+     "internal": "cmn_replacement_part1_colour_cream_gold",
+     "note": "joaat(cmn_replacement_part1_colour_cream_gold)==94b56235. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "ea7831a5",
+     "label": "Replacement Part1 colour: Crocodile Green",
+     "internal": "cmn_replacement_part1_colour_crocodile_green",
+     "note": "joaat(cmn_replacement_part1_colour_crocodile_green)==ea7831a5. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "cc420664",
+     "label": "Replacement Part1 colour: Dark Beige",
+     "internal": "cmn_replacement_part1_colour_dark_beige",
+     "note": "joaat(cmn_replacement_part1_colour_dark_beige)==cc420664. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "246908b8",
+     "label": "Replacement Part1 colour: Dark Blue",
+     "internal": "cmn_replacement_part1_colour_dark_blue",
+     "note": "joaat(cmn_replacement_part1_colour_dark_blue)==246908b8. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "1a6fb3aa",
+     "label": "Replacement Part1 colour: Dark Brilliant Blue",
+     "internal": "cmn_replacement_part1_colour_dark_brilliant_blue",
+     "note": "joaat(cmn_replacement_part1_colour_dark_brilliant_blue)==1a6fb3aa. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars; on 1 car(s) in the saves. Untested.",
+     "tested": false
+    },
+    {
+     "w": "4f04ef87",
+     "label": "Replacement Part1 colour: Dark Champagne",
+     "internal": "cmn_replacement_part1_colour_dark_champagne",
+     "note": "joaat(cmn_replacement_part1_colour_dark_champagne)==4f04ef87. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "b3225ba3",
+     "label": "Replacement Part1 colour: Dark Green",
+     "internal": "cmn_replacement_part1_colour_dark_green",
+     "note": "joaat(cmn_replacement_part1_colour_dark_green)==b3225ba3. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "85decac9",
+     "label": "Replacement Part1 colour: Dark Magenta",
+     "internal": "cmn_replacement_part1_colour_dark_magenta",
+     "note": "joaat(cmn_replacement_part1_colour_dark_magenta)==85decac9. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "61096692",
+     "label": "Replacement Part1 colour: Dark Pink",
+     "internal": "cmn_replacement_part1_colour_dark_pink",
+     "note": "joaat(cmn_replacement_part1_colour_dark_pink)==61096692. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "42dd6169",
+     "label": "Replacement Part1 colour: Denim Blue",
+     "internal": "cmn_replacement_part1_colour_denim_blue",
+     "note": "joaat(cmn_replacement_part1_colour_denim_blue)==42dd6169. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "9875c40d",
+     "label": "Replacement Part1 colour: Desert Brown",
+     "internal": "cmn_replacement_part1_colour_desert_brown",
+     "note": "joaat(cmn_replacement_part1_colour_desert_brown)==9875c40d. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "bae80e6e",
+     "label": "Replacement Part1 colour: Desert Tan",
+     "internal": "cmn_replacement_part1_colour_desert_tan",
+     "note": "joaat(cmn_replacement_part1_colour_desert_tan)==bae80e6e. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "fc7fc427",
+     "label": "Replacement Part1 colour: Diamond Blue",
+     "internal": "cmn_replacement_part1_colour_diamond_blue",
+     "note": "joaat(cmn_replacement_part1_colour_diamond_blue)==fc7fc427. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "ea89a3eb",
+     "label": "Replacement Part1 colour: Eggplant Purple",
+     "internal": "cmn_replacement_part1_colour_eggplant_purple",
+     "note": "joaat(cmn_replacement_part1_colour_eggplant_purple)==ea89a3eb. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "0b253bc4",
+     "label": "Replacement Part1 colour: Electric Blue",
+     "internal": "cmn_replacement_part1_colour_electric_blue",
+     "note": "joaat(cmn_replacement_part1_colour_electric_blue)==0b253bc4. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "fa414aaa",
+     "label": "Replacement Part1 colour: Faded Brown",
+     "internal": "cmn_replacement_part1_colour_faded_brown",
+     "note": "joaat(cmn_replacement_part1_colour_faded_brown)==fa414aaa. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "2ca584a3",
+     "label": "Replacement Part1 colour: Fire Orange",
+     "internal": "cmn_replacement_part1_colour_fire_orange",
+     "note": "joaat(cmn_replacement_part1_colour_fire_orange)==2ca584a3. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "087434de",
+     "label": "Replacement Part1 colour: Forest Green",
+     "internal": "cmn_replacement_part1_colour_forest_green",
+     "note": "joaat(cmn_replacement_part1_colour_forest_green)==087434de. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "c38a78a8",
+     "label": "Replacement Part1 colour: Formula Red",
+     "internal": "cmn_replacement_part1_colour_formula_red",
+     "note": "joaat(cmn_replacement_part1_colour_formula_red)==c38a78a8. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "174dae2f",
+     "label": "Replacement Part1 colour: Gasoline Blue Green",
+     "internal": "cmn_replacement_part1_colour_gasoline_blue_green",
+     "note": "joaat(cmn_replacement_part1_colour_gasoline_blue_green)==174dae2f. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "91435e93",
+     "label": "Replacement Part1 colour: Gold Orange",
+     "internal": "cmn_replacement_part1_colour_gold_orange",
+     "note": "joaat(cmn_replacement_part1_colour_gold_orange)==91435e93. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "53e9235e",
+     "label": "Replacement Part1 colour: Golden Brown",
+     "internal": "cmn_replacement_part1_colour_golden_brown",
+     "note": "joaat(cmn_replacement_part1_colour_golden_brown)==53e9235e. Found 2026-12-14 by joaat family gap search (number/colour/finish swapped); rating neighbour; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "b2ea0686",
+     "label": "Replacement Part1 colour: Golden Red",
+     "internal": "cmn_replacement_part1_colour_golden_red",
+     "note": "joaat(cmn_replacement_part1_colour_golden_red)==b2ea0686. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "7fd3aee8",
+     "label": "Replacement Part1 colour: Granite Grey",
+     "internal": "cmn_replacement_part1_colour_granite_grey",
+     "note": "joaat(cmn_replacement_part1_colour_granite_grey)==7fd3aee8. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "792dc5bd",
+     "label": "Replacement Part1 colour: Gray Brown",
+     "internal": "cmn_replacement_part1_colour_gray_brown",
+     "note": "joaat(cmn_replacement_part1_colour_gray_brown)==792dc5bd. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "cfb4934f",
+     "label": "Replacement Part1 colour: Harbor Blue",
+     "internal": "cmn_replacement_part1_colour_harbor_blue",
+     "note": "joaat(cmn_replacement_part1_colour_harbor_blue)==cfb4934f. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "78fadc16",
+     "label": "Replacement Part1 colour: Hickory Brown",
+     "internal": "cmn_replacement_part1_colour_hickory_brown",
+     "note": "joaat(cmn_replacement_part1_colour_hickory_brown)==78fadc16. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "d879f91d",
+     "label": "Replacement Part1 colour: Honey Beige",
+     "internal": "cmn_replacement_part1_colour_honey_beige",
+     "note": "joaat(cmn_replacement_part1_colour_honey_beige)==d879f91d. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "47a5fafe",
+     "label": "Replacement Part1 colour: Honey Yellow",
+     "internal": "cmn_replacement_part1_colour_honey_yellow",
+     "note": "joaat(cmn_replacement_part1_colour_honey_yellow)==47a5fafe. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "9d769b5c",
+     "label": "Replacement Part1 colour: Hot Pink",
+     "internal": "cmn_replacement_part1_colour_hot_pink",
+     "note": "joaat(cmn_replacement_part1_colour_hot_pink)==9d769b5c. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "3a61468b",
+     "label": "Replacement Part1 colour: Inca Silver",
+     "internal": "cmn_replacement_part1_colour_inca_silver",
+     "note": "joaat(cmn_replacement_part1_colour_inca_silver)==3a61468b. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "a2f6df35",
+     "label": "Replacement Part1 colour: Indigo",
+     "internal": "cmn_replacement_part1_colour_indigo",
+     "note": "joaat(cmn_replacement_part1_colour_indigo)==a2f6df35. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "6a439526",
+     "label": "Replacement Part1 colour: Ivory Beige",
+     "internal": "cmn_replacement_part1_colour_ivory_beige",
+     "note": "joaat(cmn_replacement_part1_colour_ivory_beige)==6a439526. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "ff00050a",
+     "label": "Replacement Part1 colour: Jungle Green",
+     "internal": "cmn_replacement_part1_colour_jungle_green",
+     "note": "joaat(cmn_replacement_part1_colour_jungle_green)==ff00050a. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "a73609b8",
+     "label": "Replacement Part1 colour: Lava Grey",
+     "internal": "cmn_replacement_part1_colour_lava_grey",
+     "note": "joaat(cmn_replacement_part1_colour_lava_grey)==a73609b8. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "615e4c44",
+     "label": "Replacement Part1 colour: Lemon Yellow",
+     "internal": "cmn_replacement_part1_colour_lemon_yellow",
+     "note": "joaat(cmn_replacement_part1_colour_lemon_yellow)==615e4c44. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "a49078c9",
+     "label": "Replacement Part1 colour: Light Brown",
+     "internal": "cmn_replacement_part1_colour_light_brown",
+     "note": "joaat(cmn_replacement_part1_colour_light_brown)==a49078c9. Found 2026-12-14 by joaat family gap search (number/colour/finish swapped); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "b0ec738f",
+     "label": "Replacement Part1 colour: Light Garnet Red",
+     "internal": "cmn_replacement_part1_colour_light_garnet_red",
+     "note": "joaat(cmn_replacement_part1_colour_light_garnet_red)==b0ec738f. Found 2026-12-14 by joaat family gap search (number/colour/finish swapped); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "020d2073",
+     "label": "Replacement Part1 colour: Light Olive Green",
+     "internal": "cmn_replacement_part1_colour_light_olive_green",
+     "note": "joaat(cmn_replacement_part1_colour_light_olive_green)==020d2073. Found 2026-12-14 by joaat family gap search (number/colour/finish swapped); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "14324168",
+     "label": "Replacement Part1 colour: Light Turquoise",
+     "internal": "cmn_replacement_part1_colour_light_turquoise",
+     "note": "joaat(cmn_replacement_part1_colour_light_turquoise)==14324168. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "90ed99c4",
+     "label": "Replacement Part1 colour: Lightning Blue",
+     "internal": "cmn_replacement_part1_colour_lightning_blue",
+     "note": "joaat(cmn_replacement_part1_colour_lightning_blue)==90ed99c4. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "7e75d8f8",
+     "label": "Replacement Part1 colour: Lime",
+     "internal": "cmn_replacement_part1_colour_lime",
+     "note": "joaat(cmn_replacement_part1_colour_lime)==7e75d8f8. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "84cba0a4",
+     "label": "Replacement Part1 colour: Lime Green",
+     "internal": "cmn_replacement_part1_colour_lime_green",
+     "note": "joaat(cmn_replacement_part1_colour_lime_green)==84cba0a4. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "8a3d1984",
+     "label": "Replacement Part1 colour: Medium Brown",
+     "internal": "cmn_replacement_part1_colour_medium_brown",
+     "note": "joaat(cmn_replacement_part1_colour_medium_brown)==8a3d1984. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "290aa8c1",
+     "label": "Replacement Part1 colour: Medium Pink",
+     "internal": "cmn_replacement_part1_colour_medium_pink",
+     "note": "joaat(cmn_replacement_part1_colour_medium_pink)==290aa8c1. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "d962e3f3",
+     "label": "Replacement Part1 colour: Mocha Brown",
+     "internal": "cmn_replacement_part1_colour_mocha_brown",
+     "note": "joaat(cmn_replacement_part1_colour_mocha_brown)==d962e3f3. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "2fadf618",
+     "label": "Replacement Part1 colour: Moss Brown",
+     "internal": "cmn_replacement_part1_colour_moss_brown",
+     "note": "joaat(cmn_replacement_part1_colour_moss_brown)==2fadf618. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "0ac01df3",
+     "label": "Replacement Part1 colour: Nautical Blue",
+     "internal": "cmn_replacement_part1_colour_nautical_blue",
+     "note": "joaat(cmn_replacement_part1_colour_nautical_blue)==0ac01df3. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "fb5b52f5",
+     "label": "Replacement Part1 colour: Night Brown",
+     "internal": "cmn_replacement_part1_colour_night_brown",
+     "note": "joaat(cmn_replacement_part1_colour_night_brown)==fb5b52f5. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "ea7a1171",
+     "label": "Replacement Part1 colour: Olive Drab",
+     "internal": "cmn_replacement_part1_colour_olive_drab",
+     "note": "joaat(cmn_replacement_part1_colour_olive_drab)==ea7a1171. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "9c262fcd",
+     "label": "Replacement Part1 colour: Olive Green",
+     "internal": "cmn_replacement_part1_colour_olive_green",
+     "note": "joaat(cmn_replacement_part1_colour_olive_green)==9c262fcd. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "2fce6464",
+     "label": "Replacement Part1 colour: Orange",
+     "internal": "cmn_replacement_part1_colour_orange",
+     "note": "joaat(cmn_replacement_part1_colour_orange)==2fce6464. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "b199cb4a",
+     "label": "Replacement Part1 colour: Orange Burst",
+     "internal": "cmn_replacement_part1_colour_orange_burst",
+     "note": "joaat(cmn_replacement_part1_colour_orange_burst)==b199cb4a. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "a7b3ac0e",
+     "label": "Replacement Part1 colour: Paradise Pink",
+     "internal": "cmn_replacement_part1_colour_paradise_pink",
+     "note": "joaat(cmn_replacement_part1_colour_paradise_pink)==a7b3ac0e. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "b1d4f0f0",
+     "label": "Replacement Part1 colour: Parakeet Green",
+     "internal": "cmn_replacement_part1_colour_parakeet_green",
+     "note": "joaat(cmn_replacement_part1_colour_parakeet_green)==b1d4f0f0. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "f9fcdda3",
+     "label": "Replacement Part1 colour: Pastel Beige",
+     "internal": "cmn_replacement_part1_colour_pastel_beige",
+     "note": "joaat(cmn_replacement_part1_colour_pastel_beige)==f9fcdda3. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "86700036",
+     "label": "Replacement Part1 colour: Pearl Pink",
+     "internal": "cmn_replacement_part1_colour_pearl_pink",
+     "note": "joaat(cmn_replacement_part1_colour_pearl_pink)==86700036. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "0efbde11",
+     "label": "Replacement Part1 colour: Persian Pink",
+     "internal": "cmn_replacement_part1_colour_persian_pink",
+     "note": "joaat(cmn_replacement_part1_colour_persian_pink)==0efbde11. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "b6c618be",
+     "label": "Replacement Part1 colour: Planet Blue",
+     "internal": "cmn_replacement_part1_colour_planet_blue",
+     "note": "joaat(cmn_replacement_part1_colour_planet_blue)==b6c618be. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "165897d8",
+     "label": "Replacement Part1 colour: Pure Violet",
+     "internal": "cmn_replacement_part1_colour_pure_violet",
+     "note": "joaat(cmn_replacement_part1_colour_pure_violet)==165897d8. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "b5d95d5f",
+     "label": "Replacement Part1 colour: Pure White",
+     "internal": "cmn_replacement_part1_colour_pure_white",
+     "note": "joaat(cmn_replacement_part1_colour_pure_white)==b5d95d5f. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "5e8b8e31",
+     "label": "Replacement Part1 colour: Purple Blue",
+     "internal": "cmn_replacement_part1_colour_purple_blue",
+     "note": "joaat(cmn_replacement_part1_colour_purple_blue)==5e8b8e31. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "38758d4f",
+     "label": "Replacement Part1 colour: Purple Met",
+     "internal": "cmn_replacement_part1_colour_purple_met",
+     "note": "joaat(cmn_replacement_part1_colour_purple_met)==38758d4f. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "032363f4",
+     "label": "Replacement Part1 colour: Quartz Grey",
+     "internal": "cmn_replacement_part1_colour_quartz_grey",
+     "note": "joaat(cmn_replacement_part1_colour_quartz_grey)==032363f4. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "fbc4818c",
+     "label": "Replacement Part1 colour: Race Yellow",
+     "internal": "cmn_replacement_part1_colour_race_yellow",
+     "note": "joaat(cmn_replacement_part1_colour_race_yellow)==fbc4818c. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "42ee9224",
+     "label": "Replacement Part1 colour: Racing Green",
+     "internal": "cmn_replacement_part1_colour_racing_green",
+     "note": "joaat(cmn_replacement_part1_colour_racing_green)==42ee9224. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "e6031d90",
+     "label": "Replacement Part1 colour: Raven Black",
+     "internal": "cmn_replacement_part1_colour_raven_black",
+     "note": "joaat(cmn_replacement_part1_colour_raven_black)==e6031d90. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "3db1ae2b",
+     "label": "Replacement Part1 colour: Russian Violet",
+     "internal": "cmn_replacement_part1_colour_russian_violet",
+     "note": "joaat(cmn_replacement_part1_colour_russian_violet)==3db1ae2b. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "be00aaf4",
+     "label": "Replacement Part1 colour: Sage Green",
+     "internal": "cmn_replacement_part1_colour_sage_green",
+     "note": "joaat(cmn_replacement_part1_colour_sage_green)==be00aaf4. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "557c011f",
+     "label": "Replacement Part1 colour: Sea Green",
+     "internal": "cmn_replacement_part1_colour_sea_green",
+     "note": "joaat(cmn_replacement_part1_colour_sea_green)==557c011f. Found 2026-12-14 by joaat family gap search (number/colour/finish swapped); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "6807f8e9",
+     "label": "Replacement Part1 colour: Sea Wash",
+     "internal": "cmn_replacement_part1_colour_sea_wash",
+     "note": "joaat(cmn_replacement_part1_colour_sea_wash)==6807f8e9. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "9b6a291c",
+     "label": "Replacement Part1 colour: Shadow Silver",
+     "internal": "cmn_replacement_part1_colour_shadow_silver",
+     "note": "joaat(cmn_replacement_part1_colour_shadow_silver)==9b6a291c. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "05b097c3",
+     "label": "Replacement Part1 colour: Silver",
+     "internal": "cmn_replacement_part1_colour_silver",
+     "note": "joaat(cmn_replacement_part1_colour_silver)==05b097c3. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "90c1c3e7",
+     "label": "Replacement Part1 colour: Slime Green",
+     "internal": "cmn_replacement_part1_colour_slime_green",
+     "note": "joaat(cmn_replacement_part1_colour_slime_green)==90c1c3e7. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "806ae04f",
+     "label": "Replacement Part1 colour: Space Blue",
+     "internal": "cmn_replacement_part1_colour_space_blue",
+     "note": "joaat(cmn_replacement_part1_colour_space_blue)==806ae04f. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "dd714c63",
+     "label": "Replacement Part1 colour: Spinnaker Blue",
+     "internal": "cmn_replacement_part1_colour_spinnaker_blue",
+     "note": "joaat(cmn_replacement_part1_colour_spinnaker_blue)==dd714c63. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "47624f6d",
+     "label": "Replacement Part1 colour: Steel Blue",
+     "internal": "cmn_replacement_part1_colour_steel_blue",
+     "note": "joaat(cmn_replacement_part1_colour_steel_blue)==47624f6d. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "27c87d9f",
+     "label": "Replacement Part1 colour: Storm Grey",
+     "internal": "cmn_replacement_part1_colour_storm_grey",
+     "note": "joaat(cmn_replacement_part1_colour_storm_grey)==27c87d9f. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "55c3eb56",
+     "label": "Replacement Part1 colour: Straw Beige",
+     "internal": "cmn_replacement_part1_colour_straw_beige",
+     "note": "joaat(cmn_replacement_part1_colour_straw_beige)==55c3eb56. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "3b633a84",
+     "label": "Replacement Part1 colour: Sunrise Orange",
+     "internal": "cmn_replacement_part1_colour_sunrise_orange",
+     "note": "joaat(cmn_replacement_part1_colour_sunrise_orange)==3b633a84. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "472a9dd3",
+     "label": "Replacement Part1 colour: Tanker Blue",
+     "internal": "cmn_replacement_part1_colour_tanker_blue",
+     "note": "joaat(cmn_replacement_part1_colour_tanker_blue)==472a9dd3. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "27bda188",
+     "label": "Replacement Part1 colour: Tanker Brown",
+     "internal": "cmn_replacement_part1_colour_tanker_brown",
+     "note": "joaat(cmn_replacement_part1_colour_tanker_brown)==27bda188. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "11d0adbc",
+     "label": "Replacement Part1 colour: Tanker Green",
+     "internal": "cmn_replacement_part1_colour_tanker_green",
+     "note": "joaat(cmn_replacement_part1_colour_tanker_green)==11d0adbc. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "8273a367",
+     "label": "Replacement Part1 colour: Tanker Grey White",
+     "internal": "cmn_replacement_part1_colour_tanker_grey_white",
+     "note": "joaat(cmn_replacement_part1_colour_tanker_grey_white)==8273a367. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "00f29c66",
+     "label": "Replacement Part1 colour: Tanker Sky Blue",
+     "internal": "cmn_replacement_part1_colour_tanker_sky_blue",
+     "note": "joaat(cmn_replacement_part1_colour_tanker_sky_blue)==00f29c66. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "3c092d05",
+     "label": "Replacement Part1 colour: Taxi Yellow",
+     "internal": "cmn_replacement_part1_colour_taxi_yellow",
+     "note": "joaat(cmn_replacement_part1_colour_taxi_yellow)==3c092d05. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "adb38202",
+     "label": "Replacement Part1 colour: Thunder Beige",
+     "internal": "cmn_replacement_part1_colour_thunder_beige",
+     "note": "joaat(cmn_replacement_part1_colour_thunder_beige)==adb38202. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "c0acdfd3",
+     "label": "Replacement Part1 colour: Torero Red",
+     "internal": "cmn_replacement_part1_colour_torero_red",
+     "note": "joaat(cmn_replacement_part1_colour_torero_red)==c0acdfd3. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "68bedc5f",
+     "label": "Replacement Part1 colour: Ultra Blue",
+     "internal": "cmn_replacement_part1_colour_ultra_blue",
+     "note": "joaat(cmn_replacement_part1_colour_ultra_blue)==68bedc5f. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "be34dee9",
+     "label": "Replacement Part1 colour: Util Bright Blue",
+     "internal": "cmn_replacement_part1_colour_util_bright_blue",
+     "note": "joaat(cmn_replacement_part1_colour_util_bright_blue)==be34dee9. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "d8d3554a",
+     "label": "Replacement Part1 colour: Worn Blue",
+     "internal": "cmn_replacement_part1_colour_worn_blue",
+     "note": "joaat(cmn_replacement_part1_colour_worn_blue)==d8d3554a. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "4e22e2cd",
+     "label": "Replacement Part1 colour: Worn Brown",
+     "internal": "cmn_replacement_part1_colour_worn_brown",
+     "note": "joaat(cmn_replacement_part1_colour_worn_brown)==4e22e2cd. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "ae9bbc27",
+     "label": "Replacement Part1 colour: Worn Dark Brown",
+     "internal": "cmn_replacement_part1_colour_worn_dark_brown",
+     "note": "joaat(cmn_replacement_part1_colour_worn_dark_brown)==ae9bbc27. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "43e79fcc",
+     "label": "Replacement Part1 colour: Worn Green",
+     "internal": "cmn_replacement_part1_colour_worn_green",
+     "note": "joaat(cmn_replacement_part1_colour_worn_green)==43e79fcc. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "246c0b53",
+     "label": "Replacement Part1 colour: Worn Light Orange",
+     "internal": "cmn_replacement_part1_colour_worn_light_orange",
+     "note": "joaat(cmn_replacement_part1_colour_worn_light_orange)==246c0b53. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "a604e560",
+     "label": "Replacement Part1 colour: Worn Orange",
+     "internal": "cmn_replacement_part1_colour_worn_orange",
+     "note": "joaat(cmn_replacement_part1_colour_worn_orange)==a604e560. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "c758efac",
+     "label": "Replacement Part1 colour: Worn Red",
+     "internal": "cmn_replacement_part1_colour_worn_red",
+     "note": "joaat(cmn_replacement_part1_colour_worn_red)==c758efac. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "ded7a1be",
+     "label": "Replacement Part1 colour: Worn Straw Beige",
+     "internal": "cmn_replacement_part1_colour_worn_straw_beige",
+     "note": "joaat(cmn_replacement_part1_colour_worn_straw_beige)==ded7a1be. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "2f390c52",
+     "label": "Replacement Part1 colour: Yellow Bird",
+     "internal": "cmn_replacement_part1_colour_yellow_bird",
+     "note": "joaat(cmn_replacement_part1_colour_yellow_bird)==2f390c52. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "9851cdef",
+     "label": "Replacement Part1 colour: Yellow Bronze",
+     "internal": "cmn_replacement_part1_colour_yellow_bronze",
+     "note": "joaat(cmn_replacement_part1_colour_yellow_bronze)==9851cdef. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    }
+   ]
+  },
+  {
+   "kind": "replacement_part2_colour",
+   "label": "replacement part2 colour",
+   "options": [
+    {
+     "w": "9ab2814a",
+     "label": "Replacement Part2 colour: Anthracite Grey",
+     "models": [
+      "dorado"
+     ],
+     "internal": "cmn_replacement_part2_colour_anthracite_grey",
+     "note": "joaat(cmn_replacement_part2_colour_anthracite_grey)==9ab2814a; in 3 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: dorado ?, dorado HF2 62G, dorado HV6 71X.",
+     "tested": false
+    },
+    {
+     "w": "7221cf0b",
+     "label": "Replacement Part2 colour: Cabernet Red",
+     "models": [
+      "buffalo6"
+     ],
+     "internal": "cmn_replacement_part2_colour_cabernet_red",
+     "note": "joaat(cmn_replacement_part2_colour_cabernet_red)==7221cf0b; in 1 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: buffalo6 ?.",
+     "tested": false
+    },
+    {
+     "w": "60060b11",
+     "label": "Replacement Part2 colour: Dark Blue",
+     "models": [
+      "baller8",
+      "gauntlet5"
+     ],
+     "internal": "cmn_replacement_part2_colour_dark_blue",
+     "note": "joaat(cmn_replacement_part2_colour_dark_blue)==60060b11; in 2 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: baller8 FX2S341K, gauntlet5 ?.",
+     "tested": false
+    },
+    {
+     "w": "fb57dda1",
+     "label": "Replacement Part2 colour: Dark Red",
+     "models": [
+      "elegy"
+     ],
+     "internal": "cmn_replacement_part2_colour_dark_red",
+     "note": "joaat(cmn_replacement_part2_colour_dark_red)==fb57dda1; in 1 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: elegy BX9 50W.",
+     "tested": false
+    },
+    {
+     "w": "a368a6c6",
+     "label": "Replacement Part2 colour: Dark Silver",
+     "models": [
+      "dubsta"
+     ],
+     "internal": "cmn_replacement_part2_colour_dark_silver",
+     "note": "joaat(cmn_replacement_part2_colour_dark_silver)==a368a6c6; in 1 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: dubsta ?.",
+     "tested": false
+    },
+    {
+     "w": "26ed1e1a",
+     "label": "Replacement Part2 colour: Diamond Silver",
+     "models": [
+      "infernus2"
+     ],
+     "internal": "cmn_replacement_part2_colour_diamond_silver",
+     "note": "joaat(cmn_replacement_part2_colour_diamond_silver)==26ed1e1a; in 1 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: infernus2 GG2 35K.",
+     "tested": false
+    },
+    {
+     "w": "b357241e",
+     "label": "Replacement Part2 colour: Garnet Red",
+     "models": [
+      "carbonizzare"
+     ],
+     "internal": "cmn_replacement_part2_colour_garnet_red",
+     "note": "joaat(cmn_replacement_part2_colour_garnet_red)==b357241e; in 1 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: carbonizzare GK4 86R.",
+     "tested": false
+    },
+    {
+     "w": "36d891cd",
+     "label": "Replacement Part2 colour: Harbor Grey",
+     "models": [
+      "schafter3"
+     ],
+     "internal": "cmn_replacement_part2_colour_harbor_grey",
+     "note": "joaat(cmn_replacement_part2_colour_harbor_grey)==36d891cd; in 1 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: schafter3 EL7 12D.",
+     "tested": false
+    },
+    {
+     "w": "0fdb7968",
+     "label": "Replacement Part2 colour: Ivory Beige (likely name)",
+     "models": [
+      "bison900"
+     ],
+     "internal": "cmn_replacement_part2_colour_ivory_beige",
+     "note": "Run #2 integrity check: name downgraded to likely (run #1 single hit (k=1; r_col pattern, 2.7 chance hits expected); but it sits right after replacement_part1_colour_canary_yellow, the part2 position (prefix right by chance only 1 in 22). \"(likely name)\".). joaat(cmn_replacement_part2_colour_ivory_beige)==0fdb7968; in 1 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: likely. Seen on: bison900 ZPN 8236.",
+     "tested": false
+    },
+    {
+     "w": "4be85102",
+     "label": "Replacement Part2 colour: Maroon",
+     "models": [
+      "jubilee"
+     ],
+     "internal": "cmn_replacement_part2_colour_maroon",
+     "note": "joaat(cmn_replacement_part2_colour_maroon)==4be85102; in 1 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: jubilee ?.",
+     "tested": false
+    },
+    {
+     "w": "cd323341",
+     "label": "Replacement Part2 colour: Racing Green",
+     "models": [
+      "dubsta"
+     ],
+     "internal": "cmn_replacement_part2_colour_racing_green",
+     "note": "joaat(cmn_replacement_part2_colour_racing_green)==cd323341; in 2 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: dubsta BD5 12L, dubsta SVE FLW.",
+     "tested": false
+    },
+    {
+     "w": "57ab7227",
+     "label": "Replacement Part2 colour: Torino Red",
+     "models": [
+      "shifter"
+     ],
+     "internal": "cmn_replacement_part2_colour_torino_red",
+     "note": "joaat(cmn_replacement_part2_colour_torino_red)==57ab7227; in 1 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: shifter HO5 37R.",
+     "tested": false
+    },
+    {
+     "w": "22935640",
+     "label": "Replacement Part2 colour: White",
+     "models": [
+      "burrito"
+     ],
+     "internal": "cmn_replacement_part2_colour_white",
+     "note": "joaat(cmn_replacement_part2_colour_white)==22935640; in 1 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed. Seen on: burrito DG9 74E.",
+     "tested": false
+    },
+    {
+     "w": "9629f455",
+     "label": "Replacement Part2 colour: Worn Brown",
+     "models": [
+      "reblagts"
+     ],
+     "internal": "cmn_replacement_part2_colour_worn_brown",
+     "note": "joaat(cmn_replacement_part2_colour_worn_brown)==9629f455; in 2 corpus car(s); name from gpu_crack or sibling computation (overnight/other) Confidence: likely. Seen on: reblagts BZ7 40C, reblagts X5 BMW.",
+     "tested": false
+    },
+    {
+     "w": "7b0caf3a",
+     "label": "Replacement Part2 colour: Alpine White",
+     "internal": "cmn_replacement_part2_colour_alpine_white",
+     "note": "joaat(cmn_replacement_part2_colour_alpine_white)==7b0caf3a; colour stem cracked by gpu_crack (overnight/colours g2-g5) and confirmed by 3+ sibling words of the same stem in one record or game standout; in 0 corpus car(s), 2 game configuration(s)/standout(s). Confidence: confirmed. Seen on: standout Narcos Cavalcade, standout Pop Art Cypher.",
+     "tested": false
+    },
+    {
+     "w": "a7ee0648",
+     "label": "Replacement Part2 colour: Black",
+     "internal": "cmn_replacement_part2_colour_black",
+     "note": "joaat(cmn_replacement_part2_colour_black)==a7ee0648; colour stem cracked by gpu_crack (overnight/colours g2-g5) and confirmed by 3+ sibling words of the same stem in one record or game standout; in 0 corpus car(s), 1 game configuration(s)/standout(s). Confidence: confirmed. Seen on: standout Gravekeeper Walton.",
+     "tested": false
+    },
+    {
+     "w": "90a4d35d",
+     "label": "Replacement Part2 colour: Black Blue",
+     "models": [
+      "bison3800"
+     ],
+     "internal": "cmn_replacement_part2_colour_black_blue",
+     "note": "joaat(cmn_replacement_part2_colour_black_blue)==90a4d35d; colour stem cracked by gpu_crack (overnight/colours g2-g5) and confirmed by 3+ sibling words of the same stem in one record or game standout; in 1 corpus car(s), 1 game configuration(s)/standout(s). Confidence: confirmed. Seen on: bison3800 8f4020, standout Old Glory Caracara.",
+     "tested": false
+    },
+    {
+     "w": "abbf4b0a",
+     "label": "Replacement Part2 colour: Black Red",
+     "internal": "cmn_replacement_part2_colour_black_red",
+     "note": "joaat(cmn_replacement_part2_colour_black_red)==abbf4b0a; colour stem cracked by gpu_crack (overnight/colours g2-g5) and confirmed by 3+ sibling words of the same stem in one record or game standout; in 0 corpus car(s), 2 game configuration(s)/standout(s). Confidence: confirmed. Seen on: '70 Reclaimer Tow (config 4) (mission), standout Apocalypse Stallion.",
+     "tested": false
+    },
+    {
+     "w": "d17b7459",
+     "label": "Replacement Part2 colour: Candy Red",
+     "internal": "cmn_replacement_part2_colour_candy_red",
+     "note": "joaat(cmn_replacement_part2_colour_candy_red)==d17b7459; colour stem cracked by gpu_crack (overnight/colours g2-g5) and confirmed by 3+ sibling words of the same stem in one record or game standout; in 0 corpus car(s), 1 game configuration(s)/standout(s). Confidence: confirmed. Seen on: granger config 0.",
+     "tested": false
+    },
+    {
+     "w": "bff4aeef",
+     "label": "Replacement Part2 colour: Carrot Orange",
+     "models": [
+      "fr36"
+     ],
+     "internal": "cmn_replacement_part2_colour_carrot_orange",
+     "note": "joaat(cmn_replacement_part2_colour_carrot_orange)==bff4aeef; colour stem cracked by gpu_crack (overnight/colours g2-g5) and confirmed by 3+ sibling words of the same stem in one record or game standout; in 1 corpus car(s), 0 game configuration(s)/standout(s). Confidence: confirmed. Seen on: fr36 HS3 34Q.",
+     "tested": false
+    },
+    {
+     "w": "4951173e",
+     "label": "Replacement Part2 colour: Frost White",
+     "internal": "cmn_replacement_part2_colour_frost_white",
+     "note": "joaat(cmn_replacement_part2_colour_frost_white)==4951173e; colour stem cracked by gpu_crack (overnight/colours g2-g5) and confirmed by 3+ sibling words of the same stem in one record or game standout; in 0 corpus car(s), 1 game configuration(s)/standout(s). Confidence: confirmed. Seen on: standout Blue Silk Walton.",
+     "tested": false
+    },
+    {
+     "w": "f7421813",
+     "label": "Replacement Part2 colour: Light Turquoise",
+     "internal": "cmn_replacement_part2_colour_light_turquoise",
+     "note": "joaat(cmn_replacement_part2_colour_light_turquoise)==f7421813; colour stem cracked by gpu_crack (overnight/colours g2-g5) and confirmed by 3+ sibling words of the same stem in one record or game standout; in 0 corpus car(s), 1 game configuration(s)/standout(s). Confidence: confirmed. Seen on: reclaimerclassic config 0.",
+     "tested": false
+    },
+    {
+     "w": "ed07cf6e",
+     "label": "Replacement Part2 colour: Nightshade Blue",
+     "models": [
+      "sultan"
+     ],
+     "internal": "cmn_replacement_part2_colour_nightshade_blue",
+     "note": "joaat(cmn_replacement_part2_colour_nightshade_blue)==ed07cf6e; colour stem cracked by gpu_crack (overnight/colours g2-g5) and confirmed by 3+ sibling words of the same stem in one record or game standout; in 1 corpus car(s), 0 game configuration(s)/standout(s). Confidence: confirmed. Seen on: sultan c2bf7e.",
+     "tested": false
+    },
+    {
+     "w": "5d5698b0",
+     "label": "Replacement Part2 colour: Off White",
+     "models": [
+      "baller8",
+      "chavosxs"
+     ],
+     "internal": "cmn_replacement_part2_colour_off_white",
+     "note": "joaat(cmn_replacement_part2_colour_off_white)==5d5698b0; colour stem cracked by gpu_crack (overnight/colours g2-g5) and confirmed by 3+ sibling words of the same stem in one record or game standout; in 2 corpus car(s), 6 game configuration(s)/standout(s). Confidence: confirmed. Seen on: baller8 FT6 08M, chavosxs CD1 23E, standout Bloodless Jugular, standout Burning Cypher.",
+     "tested": false
+    },
+    {
+     "w": "f2611982",
+     "label": "Replacement Part2 colour: Raven Black",
+     "models": [
+      "cypher",
+      "elegy"
+     ],
+     "internal": "cmn_replacement_part2_colour_raven_black",
+     "note": "joaat(cmn_replacement_part2_colour_raven_black)==f2611982; colour stem cracked by gpu_crack (overnight/colours g2-g5) and confirmed by 3+ sibling words of the same stem in one record or game standout; in 2 corpus car(s), 0 game configuration(s)/standout(s). Confidence: confirmed. Seen on: cypher 9428da, elegy FH7 02X.",
+     "tested": false
+    },
+    {
+     "w": "b1a00c78",
+     "label": "Replacement Part2 colour: Worn Dark Green",
+     "models": [
+      "sugoi"
+     ],
+     "internal": "cmn_replacement_part2_colour_worn_dark_green",
+     "note": "joaat(cmn_replacement_part2_colour_worn_dark_green)==b1a00c78; colour stem cracked by gpu_crack (overnight/colours g2-g5) and confirmed by 3+ sibling words of the same stem in one record or game standout; in 1 corpus car(s), 0 game configuration(s)/standout(s). Confidence: confirmed. Seen on: sugoi HGR 0531.",
+     "tested": false
+    },
+    {
+     "w": "5a588eba",
+     "label": "Panel 2 colour: Black Steel",
+     "models": [
+      "shifter",
+      "stallion"
+     ],
+     "internal": "cmn_replacement_part2_colour_black_steel",
+     "note": "joaat(cmn_replacement_part2_colour_black_steel)==5a588eba; in no model's option list; in game records: STOCK. Colour stem from a dictionary crack (j2/j3: colour prefixes x tokens split from every public name list on disk) confirmed by a sibling word of the same stem in another layer, then the stem computed for every colour prefix (c2_expand). r2_carangles. Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "362d72c1",
+     "label": "Panel 2 colour: Brilliant Silver",
+     "models": [
+      "hellion",
+      "penumbraff",
+      "phantom3"
+     ],
+     "internal": "cmn_replacement_part2_colour_brilliant_silver",
+     "note": "joaat(cmn_replacement_part2_colour_brilliant_silver)==362d72c1; in no model's option list; in game records: STANDOUTS,STOCK. Colour stem from a dictionary crack (j2/j3: colour prefixes x tokens split from every public name list on disk) confirmed by a sibling word of the same stem in another layer, then the stem computed for every colour prefix (c2_expand). r2_carangles. Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "0a1f6b1d",
+     "label": "Panel 2 colour: Cream",
+     "models": [
+      "gauntlet4"
+     ],
+     "internal": "cmn_replacement_part2_colour_cream",
+     "note": "joaat(cmn_replacement_part2_colour_cream)==0a1f6b1d; in no model's option list; in game records: STOCK. Colour stem from a dictionary crack (j2/j3: colour prefixes x tokens split from every public name list on disk) confirmed by a sibling word of the same stem in another layer, then the stem computed for every colour prefix (c2_expand). r2_carangles. Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "a2ebeece",
+     "label": "Panel 2 colour: Dark Brilliant Blue",
+     "models": [
+      "buffalo6"
+     ],
+     "internal": "cmn_replacement_part2_colour_dark_brilliant_blue",
+     "note": "joaat(cmn_replacement_part2_colour_dark_brilliant_blue)==a2ebeece; in no model's option list; in game records: SAVE,STOCK. Colour stem from a dictionary crack (j2/j3: colour prefixes x tokens split from every public name list on disk) confirmed by a sibling word of the same stem in another layer, then the stem computed for every colour prefix (c2_expand). r2_carangles. Confidence: confirmed. Seen on: buffalo6 SAV GAR.",
+     "tested": false
+    },
+    {
+     "w": "09433783",
+     "label": "Panel 2 colour: Desert Red",
+     "models": [
+      "penumbra",
+      "schutzen"
+     ],
+     "internal": "cmn_replacement_part2_colour_desert_red",
+     "note": "joaat(cmn_replacement_part2_colour_desert_red)==09433783; in no model's option list; in game records: STOCK. Colour stem from a dictionary crack (j2/j3: colour prefixes x tokens split from every public name list on disk) confirmed by a sibling word of the same stem in another layer, then the stem computed for every colour prefix (c2_expand). r2_carangles. Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "7328db36",
+     "label": "Panel 2 colour: Desert Tan",
+     "models": [
+      "futo"
+     ],
+     "internal": "cmn_replacement_part2_colour_desert_tan",
+     "note": "joaat(cmn_replacement_part2_colour_desert_tan)==7328db36; in no model's option list; in game records: STOCK. Colour stem from a dictionary crack (j2/j3: colour prefixes x tokens split from every public name list on disk) confirmed by a sibling word of the same stem in another layer, then the stem computed for every colour prefix (c2_expand). r2_carangles. Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "dd4ac5aa",
+     "label": "Panel 2 colour: Fossil Grey",
+     "models": [
+      "akane"
+     ],
+     "internal": "cmn_replacement_part2_colour_fossil_grey",
+     "note": "joaat(cmn_replacement_part2_colour_fossil_grey)==dd4ac5aa; in no model's option list; in game records: STOCK. Colour stem from a dictionary crack (j2/j3: colour prefixes x tokens split from every public name list on disk) confirmed by a sibling word of the same stem in another layer, then the stem computed for every colour prefix (c2_expand). r2_carangles. Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "6bde71c4",
+     "label": "Panel 2 colour: Gasoline Blue Green",
+     "models": [
+      "comet7"
+     ],
+     "internal": "cmn_replacement_part2_colour_gasoline_blue_green",
+     "note": "joaat(cmn_replacement_part2_colour_gasoline_blue_green)==6bde71c4; in no model's option list; in game records: SAVE. Colour stem from a dictionary crack (j2/j3: colour prefixes x tokens split from every public name list on disk) confirmed by a sibling word of the same stem in another layer, then the stem computed for every colour prefix (c2_expand). r2_carangles. Confidence: confirmed. Seen on: comet7 None.",
+     "tested": false
+    },
+    {
+     "w": "e52c579e",
+     "label": "Panel 2 colour: Graceful Red",
+     "models": [
+      "dubsta",
+      "raiden",
+      "sultan"
+     ],
+     "internal": "cmn_replacement_part2_colour_graceful_red",
+     "note": "joaat(cmn_replacement_part2_colour_graceful_red)==e52c579e; in no model's option list; in game records: RECIPE,STOCK. Colour stem from a dictionary crack (j2/j3: colour prefixes x tokens split from every public name list on disk) confirmed by a sibling word of the same stem in another layer, then the stem computed for every colour prefix (c2_expand). r2_carangles. Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "0bbc3c6f",
+     "label": "Panel 2 colour: Granite Grey",
+     "models": [
+      "dominator7",
+      "furia"
+     ],
+     "internal": "cmn_replacement_part2_colour_granite_grey",
+     "note": "joaat(cmn_replacement_part2_colour_granite_grey)==0bbc3c6f; in no model's option list; in game records: RECIPE,SAVE. Colour stem from a dictionary crack (j2/j3: colour prefixes x tokens split from every public name list on disk) confirmed by a sibling word of the same stem in another layer, then the stem computed for every colour prefix (c2_expand). r2_carangles. Confidence: confirmed. Seen on: furia HY8 36Q.",
+     "tested": false
+    },
+    {
+     "w": "8adf9148",
+     "label": "Panel 2 colour: Hunter Green",
+     "models": [
+      "dominatorclassic"
+     ],
+     "internal": "cmn_replacement_part2_colour_hunter_green",
+     "note": "joaat(cmn_replacement_part2_colour_hunter_green)==8adf9148; in no model's option list; in game records: STOCK. Colour stem from a dictionary crack (j2/j3: colour prefixes x tokens split from every public name list on disk) confirmed by a sibling word of the same stem in another layer, then the stem computed for every colour prefix (c2_expand). r2_carangles. Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "0c789c9a",
+     "label": "Panel 2 colour: Midnight Silver",
+     "models": [
+      "baller2",
+      "yosemite1500"
+     ],
+     "internal": "cmn_replacement_part2_colour_midnight_silver",
+     "note": "joaat(cmn_replacement_part2_colour_midnight_silver)==0c789c9a; in no model's option list; in game records: STOCK. Colour stem from a dictionary crack (j2/j3: colour prefixes x tokens split from every public name list on disk) confirmed by a sibling word of the same stem in another layer, then the stem computed for every colour prefix (c2_expand). r2_carangles. Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "c2f454e7",
+     "label": "Panel 2 colour: Plum Red",
+     "models": [
+      "fr36"
+     ],
+     "internal": "cmn_replacement_part2_colour_plum_red",
+     "note": "joaat(cmn_replacement_part2_colour_plum_red)==c2f454e7; in no model's option list; in game records: STOCK. Colour stem from a dictionary crack (j2/j3: colour prefixes x tokens split from every public name list on disk) confirmed by a sibling word of the same stem in another layer, then the stem computed for every colour prefix (c2_expand). r2_carangles. Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "22350452",
+     "label": "Panel 2 colour: Red",
+     "models": [
+      "bobcatxl",
+      "walton"
+     ],
+     "internal": "cmn_replacement_part2_colour_red",
+     "note": "joaat(cmn_replacement_part2_colour_red)==22350452; in no model's option list; in game records: STOCK. Colour stem from a dictionary crack (j2/j3: colour prefixes x tokens split from every public name list on disk) confirmed by a sibling word of the same stem in another layer, then the stem computed for every colour prefix (c2_expand). r2_carangles. Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "4879d584",
+     "label": "Panel 2 colour: Rhino Grey",
+     "models": [
+      "akane",
+      "contender",
+      "iota",
+      "neon",
+      "tailgater2"
+     ],
+     "internal": "cmn_replacement_part2_colour_rhino_grey",
+     "note": "joaat(cmn_replacement_part2_colour_rhino_grey)==4879d584; in no model's option list; in game records: LOOKS,SAVE,STOCK. Colour stem from a dictionary crack (j2/j3: colour prefixes x tokens split from every public name list on disk) confirmed by a sibling word of the same stem in another layer, then the stem computed for every colour prefix (c2_expand). r2_carangles. Confidence: confirmed. Seen on: contender HY6 08P, contender None, iota GT3 65W, neon IM3 62I, neon None, tailgater2 GR6 22C.",
+     "tested": false
+    },
+    {
+     "w": "9da9221a",
+     "label": "Panel 2 colour: Rust Orange",
+     "models": [
+      "riata"
+     ],
+     "internal": "cmn_replacement_part2_colour_rust_orange",
+     "note": "joaat(cmn_replacement_part2_colour_rust_orange)==9da9221a; in no model's option list; in game records: STOCK. Colour stem from a dictionary crack (j2/j3: colour prefixes x tokens split from every public name list on disk) confirmed by a sibling word of the same stem in another layer, then the stem computed for every colour prefix (c2_expand). r2_carangles. Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "ae758707",
+     "label": "Panel 2 colour: Smoke Grey",
+     "models": [
+      "lasso",
+      "sandkingxt"
+     ],
+     "internal": "cmn_replacement_part2_colour_smoke_grey",
+     "note": "joaat(cmn_replacement_part2_colour_smoke_grey)==ae758707; in no model's option list; in game records: STOCK. Colour stem from a dictionary crack (j2/j3: colour prefixes x tokens split from every public name list on disk) confirmed by a sibling word of the same stem in another layer, then the stem computed for every colour prefix (c2_expand). r2_carangles. Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "a75304ca",
+     "label": "Panel 2 colour: Stone Silver",
+     "models": [
+      "impaler6"
+     ],
+     "internal": "cmn_replacement_part2_colour_stone_silver",
+     "note": "joaat(cmn_replacement_part2_colour_stone_silver)==a75304ca; in no model's option list; in game records: STOCK. Colour stem from a dictionary crack (j2/j3: colour prefixes x tokens split from every public name list on disk) confirmed by a sibling word of the same stem in another layer, then the stem computed for every colour prefix (c2_expand). r2_carangles. Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "f720bf0e",
+     "label": "Panel 2 colour: Tanker Charcoal",
+     "models": [
+      "caracara4x4",
+      "crawler",
+      "dubsta",
+      "feroci",
+      "furia",
+      "phoenix",
+      "sugoi",
+      "xls"
+     ],
+     "internal": "cmn_replacement_part2_colour_tanker_charcoal",
+     "note": "joaat(cmn_replacement_part2_colour_tanker_charcoal)==f720bf0e; in no model's option list; in game records: SAVE,STOCK. Colour stem from a dictionary crack (j2/j3: colour prefixes x tokens split from every public name list on disk) confirmed by a sibling word of the same stem in another layer, then the stem computed for every colour prefix (c2_expand). r2_carangles. Confidence: confirmed. Seen on: caracara4x4 None, feroci GA2 31Z, furia AE7 54E, xls None.",
+     "tested": false
+    },
+    {
+     "w": "22662862",
+     "label": "Panel 2 colour: Thunder Beige",
+     "models": [
+      "rebel"
+     ],
+     "internal": "cmn_replacement_part2_colour_thunder_beige",
+     "note": "joaat(cmn_replacement_part2_colour_thunder_beige)==22662862; in no model's option list; in game records: STOCK. Colour stem from a dictionary crack (j2/j3: colour prefixes x tokens split from every public name list on disk) confirmed by a sibling word of the same stem in another layer, then the stem computed for every colour prefix (c2_expand). r2_carangles. Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "1dd9a50b",
+     "label": "Replacement Part2 colour: Amber Orange",
+     "internal": "cmn_replacement_part2_colour_amber_orange",
+     "note": "joaat(cmn_replacement_part2_colour_amber_orange)==1dd9a50b. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "689b7d54",
+     "label": "Replacement Part2 colour: Ash Grey",
+     "internal": "cmn_replacement_part2_colour_ash_grey",
+     "note": "joaat(cmn_replacement_part2_colour_ash_grey)==689b7d54. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "7a17385f",
+     "label": "Replacement Part2 colour: Atomic Pink",
+     "internal": "cmn_replacement_part2_colour_atomic_pink",
+     "note": "joaat(cmn_replacement_part2_colour_atomic_pink)==7a17385f. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "7b948111",
+     "label": "Replacement Part2 colour: Azure Blue",
+     "internal": "cmn_replacement_part2_colour_azure_blue",
+     "note": "joaat(cmn_replacement_part2_colour_azure_blue)==7b948111. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "792cedd0",
+     "label": "Replacement Part2 colour: Baby Blue",
+     "internal": "cmn_replacement_part2_colour_baby_blue",
+     "note": "joaat(cmn_replacement_part2_colour_baby_blue)==792cedd0. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "ba656c58",
+     "label": "Replacement Part2 colour: Baby Pink",
+     "internal": "cmn_replacement_part2_colour_baby_pink",
+     "note": "joaat(cmn_replacement_part2_colour_baby_pink)==ba656c58. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "6e1ed143",
+     "label": "Replacement Part2 colour: Beach Sand",
+     "internal": "cmn_replacement_part2_colour_beach_sand",
+     "note": "joaat(cmn_replacement_part2_colour_beach_sand)==6e1ed143. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "cb8c08e1",
+     "label": "Replacement Part2 colour: Beechwood Brown",
+     "internal": "cmn_replacement_part2_colour_beechwood_brown",
+     "note": "joaat(cmn_replacement_part2_colour_beechwood_brown)==cb8c08e1. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "e718fafe",
+     "label": "Replacement Part2 colour: Black Purple",
+     "internal": "cmn_replacement_part2_colour_black_purple",
+     "note": "joaat(cmn_replacement_part2_colour_black_purple)==e718fafe. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "82419726",
+     "label": "Replacement Part2 colour: Blaze Red",
+     "internal": "cmn_replacement_part2_colour_blaze_red",
+     "note": "joaat(cmn_replacement_part2_colour_blaze_red)==82419726. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "4e4ba856",
+     "label": "Replacement Part2 colour: Blue",
+     "internal": "cmn_replacement_part2_colour_blue",
+     "note": "joaat(cmn_replacement_part2_colour_blue)==4e4ba856. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "d7e1f471",
+     "label": "Replacement Part2 colour: Blue Silver",
+     "internal": "cmn_replacement_part2_colour_blue_silver",
+     "note": "joaat(cmn_replacement_part2_colour_blue_silver)==d7e1f471. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "ecef5dbd",
+     "label": "Replacement Part2 colour: Bold Blue",
+     "internal": "cmn_replacement_part2_colour_bold_blue",
+     "note": "joaat(cmn_replacement_part2_colour_bold_blue)==ecef5dbd. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "463f8659",
+     "label": "Replacement Part2 colour: Breakfast Blue",
+     "internal": "cmn_replacement_part2_colour_breakfast_blue",
+     "note": "joaat(cmn_replacement_part2_colour_breakfast_blue)==463f8659. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "3edc2a99",
+     "label": "Replacement Part2 colour: Bright Blue",
+     "internal": "cmn_replacement_part2_colour_bright_blue",
+     "note": "joaat(cmn_replacement_part2_colour_bright_blue)==3edc2a99. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "b7d562ad",
+     "label": "Replacement Part2 colour: Bright Breakfast Blue",
+     "internal": "cmn_replacement_part2_colour_bright_breakfast_blue",
+     "note": "joaat(cmn_replacement_part2_colour_bright_breakfast_blue)==b7d562ad. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "4a4f82c3",
+     "label": "Replacement Part2 colour: Bright Green",
+     "internal": "cmn_replacement_part2_colour_bright_green",
+     "note": "joaat(cmn_replacement_part2_colour_bright_green)==4a4f82c3. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "800829d6",
+     "label": "Replacement Part2 colour: Bright Orange",
+     "internal": "cmn_replacement_part2_colour_bright_orange",
+     "note": "joaat(cmn_replacement_part2_colour_bright_orange)==800829d6. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "39dda65c",
+     "label": "Replacement Part2 colour: Bright Red",
+     "internal": "cmn_replacement_part2_colour_bright_red",
+     "note": "joaat(cmn_replacement_part2_colour_bright_red)==39dda65c. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "817b412b",
+     "label": "Replacement Part2 colour: Bright Sky Blue",
+     "internal": "cmn_replacement_part2_colour_bright_sky_blue",
+     "note": "joaat(cmn_replacement_part2_colour_bright_sky_blue)==817b412b. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "6e274730",
+     "label": "Replacement Part2 colour: Brown",
+     "internal": "cmn_replacement_part2_colour_brown",
+     "note": "joaat(cmn_replacement_part2_colour_brown)==6e274730. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "1363ec31",
+     "label": "Replacement Part2 colour: Canary Yellow",
+     "internal": "cmn_replacement_part2_colour_canary_yellow",
+     "note": "joaat(cmn_replacement_part2_colour_canary_yellow)==1363ec31. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "4e763371",
+     "label": "Replacement Part2 colour: Cedar Brown",
+     "internal": "cmn_replacement_part2_colour_cedar_brown",
+     "note": "joaat(cmn_replacement_part2_colour_cedar_brown)==4e763371. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "b5203113",
+     "label": "Replacement Part2 colour: Chalk Grey",
+     "internal": "cmn_replacement_part2_colour_chalk_grey",
+     "note": "joaat(cmn_replacement_part2_colour_chalk_grey)==b5203113. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "e0c5d408",
+     "label": "Replacement Part2 colour: Champagne",
+     "internal": "cmn_replacement_part2_colour_champagne",
+     "note": "joaat(cmn_replacement_part2_colour_champagne)==e0c5d408. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "908bb829",
+     "label": "Replacement Part2 colour: Charm Pink",
+     "internal": "cmn_replacement_part2_colour_charm_pink",
+     "note": "joaat(cmn_replacement_part2_colour_charm_pink)==908bb829. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "fb74e83c",
+     "label": "Replacement Part2 colour: Choco Brown",
+     "internal": "cmn_replacement_part2_colour_choco_brown",
+     "note": "joaat(cmn_replacement_part2_colour_choco_brown)==fb74e83c. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "25f42ec5",
+     "label": "Replacement Part2 colour: Choco Orange",
+     "internal": "cmn_replacement_part2_colour_choco_orange",
+     "note": "joaat(cmn_replacement_part2_colour_choco_orange)==25f42ec5. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "d3ba157f",
+     "label": "Replacement Part2 colour: Classic Gold",
+     "internal": "cmn_replacement_part2_colour_classic_gold",
+     "note": "joaat(cmn_replacement_part2_colour_classic_gold)==d3ba157f. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "d032e38a",
+     "label": "Replacement Part2 colour: Cloud Grey",
+     "internal": "cmn_replacement_part2_colour_cloud_grey",
+     "note": "joaat(cmn_replacement_part2_colour_cloud_grey)==d032e38a. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "32c135dc",
+     "label": "Replacement Part2 colour: Concrete Grey",
+     "internal": "cmn_replacement_part2_colour_concrete_grey",
+     "note": "joaat(cmn_replacement_part2_colour_concrete_grey)==32c135dc. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "b01afee6",
+     "label": "Replacement Part2 colour: Cotton Brown",
+     "internal": "cmn_replacement_part2_colour_cotton_brown",
+     "note": "joaat(cmn_replacement_part2_colour_cotton_brown)==b01afee6. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "9cc1f04f",
+     "label": "Replacement Part2 colour: Cream Gold",
+     "internal": "cmn_replacement_part2_colour_cream_gold",
+     "note": "joaat(cmn_replacement_part2_colour_cream_gold)==9cc1f04f. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "e50c0fd4",
+     "label": "Replacement Part2 colour: Crocodile Green",
+     "internal": "cmn_replacement_part2_colour_crocodile_green",
+     "note": "joaat(cmn_replacement_part2_colour_crocodile_green)==e50c0fd4. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "eda0ca8d",
+     "label": "Replacement Part2 colour: Dark Beechwood Brown",
+     "internal": "cmn_replacement_part2_colour_dark_beechwood_brown",
+     "note": "joaat(cmn_replacement_part2_colour_dark_beechwood_brown)==eda0ca8d. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "cd2d6df5",
+     "label": "Replacement Part2 colour: Dark Beige",
+     "internal": "cmn_replacement_part2_colour_dark_beige",
+     "note": "joaat(cmn_replacement_part2_colour_dark_beige)==cd2d6df5. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "a5ccbd70",
+     "label": "Replacement Part2 colour: Dark Champagne",
+     "internal": "cmn_replacement_part2_colour_dark_champagne",
+     "note": "joaat(cmn_replacement_part2_colour_dark_champagne)==a5ccbd70. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "80dde896",
+     "label": "Replacement Part2 colour: Dark Green",
+     "internal": "cmn_replacement_part2_colour_dark_green",
+     "note": "joaat(cmn_replacement_part2_colour_dark_green)==80dde896. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "050aac63",
+     "label": "Replacement Part2 colour: Dark Magenta",
+     "internal": "cmn_replacement_part2_colour_dark_magenta",
+     "note": "joaat(cmn_replacement_part2_colour_dark_magenta)==050aac63. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "feeac315",
+     "label": "Replacement Part2 colour: Dark Pink",
+     "internal": "cmn_replacement_part2_colour_dark_pink",
+     "note": "joaat(cmn_replacement_part2_colour_dark_pink)==feeac315. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "9b0fb9e4",
+     "label": "Replacement Part2 colour: Denim Blue",
+     "internal": "cmn_replacement_part2_colour_denim_blue",
+     "note": "joaat(cmn_replacement_part2_colour_denim_blue)==9b0fb9e4. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "6d192ec6",
+     "label": "Replacement Part2 colour: Desert Brown",
+     "internal": "cmn_replacement_part2_colour_desert_brown",
+     "note": "joaat(cmn_replacement_part2_colour_desert_brown)==6d192ec6. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "194054d3",
+     "label": "Replacement Part2 colour: Diamond Blue",
+     "internal": "cmn_replacement_part2_colour_diamond_blue",
+     "note": "joaat(cmn_replacement_part2_colour_diamond_blue)==194054d3. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "a4c82d4f",
+     "label": "Replacement Part2 colour: Eggplant Purple",
+     "internal": "cmn_replacement_part2_colour_eggplant_purple",
+     "note": "joaat(cmn_replacement_part2_colour_eggplant_purple)==a4c82d4f. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "78916730",
+     "label": "Replacement Part2 colour: Electric Blue",
+     "internal": "cmn_replacement_part2_colour_electric_blue",
+     "note": "joaat(cmn_replacement_part2_colour_electric_blue)==78916730. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "4738c9bc",
+     "label": "Replacement Part2 colour: Faded Brown",
+     "internal": "cmn_replacement_part2_colour_faded_brown",
+     "note": "joaat(cmn_replacement_part2_colour_faded_brown)==4738c9bc. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "7f84e764",
+     "label": "Replacement Part2 colour: Fire Orange",
+     "internal": "cmn_replacement_part2_colour_fire_orange",
+     "note": "joaat(cmn_replacement_part2_colour_fire_orange)==7f84e764. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "1be25bc8",
+     "label": "Replacement Part2 colour: Forest Green",
+     "internal": "cmn_replacement_part2_colour_forest_green",
+     "note": "joaat(cmn_replacement_part2_colour_forest_green)==1be25bc8. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "d004ea7b",
+     "label": "Replacement Part2 colour: Formula Red",
+     "internal": "cmn_replacement_part2_colour_formula_red",
+     "note": "joaat(cmn_replacement_part2_colour_formula_red)==d004ea7b. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "ca7c4c61",
+     "label": "Replacement Part2 colour: Galaxy Blue",
+     "internal": "cmn_replacement_part2_colour_galaxy_blue",
+     "note": "joaat(cmn_replacement_part2_colour_galaxy_blue)==ca7c4c61. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "ef137b4a",
+     "label": "Replacement Part2 colour: Gold Orange",
+     "internal": "cmn_replacement_part2_colour_gold_orange",
+     "note": "joaat(cmn_replacement_part2_colour_gold_orange)==ef137b4a. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "fc86bea9",
+     "label": "Replacement Part2 colour: Golden Brown",
+     "internal": "cmn_replacement_part2_colour_golden_brown",
+     "note": "joaat(cmn_replacement_part2_colour_golden_brown)==fc86bea9. Found 2026-12-14 by joaat family gap search (number/colour/finish swapped); rating neighbour; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "82978196",
+     "label": "Replacement Part2 colour: Golden Red",
+     "internal": "cmn_replacement_part2_colour_golden_red",
+     "note": "joaat(cmn_replacement_part2_colour_golden_red)==82978196. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "ecfe7900",
+     "label": "Replacement Part2 colour: Graphite Black",
+     "internal": "cmn_replacement_part2_colour_graphite_black",
+     "note": "joaat(cmn_replacement_part2_colour_graphite_black)==ecfe7900. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "a42f2258",
+     "label": "Replacement Part2 colour: Gray Brown",
+     "internal": "cmn_replacement_part2_colour_gray_brown",
+     "note": "joaat(cmn_replacement_part2_colour_gray_brown)==a42f2258. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "5304b2a7",
+     "label": "Replacement Part2 colour: Green",
+     "internal": "cmn_replacement_part2_colour_green",
+     "note": "joaat(cmn_replacement_part2_colour_green)==5304b2a7. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "5741b440",
+     "label": "Replacement Part2 colour: Gunmetal",
+     "internal": "cmn_replacement_part2_colour_gunmetal",
+     "note": "joaat(cmn_replacement_part2_colour_gunmetal)==5741b440. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "2be1138d",
+     "label": "Replacement Part2 colour: Harbor Blue",
+     "internal": "cmn_replacement_part2_colour_harbor_blue",
+     "note": "joaat(cmn_replacement_part2_colour_harbor_blue)==2be1138d. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "83cf8df7",
+     "label": "Replacement Part2 colour: Hickory Brown",
+     "internal": "cmn_replacement_part2_colour_hickory_brown",
+     "note": "joaat(cmn_replacement_part2_colour_hickory_brown)==83cf8df7. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "c6f0e6c4",
+     "label": "Replacement Part2 colour: Highland Green",
+     "internal": "cmn_replacement_part2_colour_highland_green",
+     "note": "joaat(cmn_replacement_part2_colour_highland_green)==c6f0e6c4. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "42896612",
+     "label": "Replacement Part2 colour: Honey Beige",
+     "internal": "cmn_replacement_part2_colour_honey_beige",
+     "note": "joaat(cmn_replacement_part2_colour_honey_beige)==42896612. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "f1c9370c",
+     "label": "Replacement Part2 colour: Honey Yellow",
+     "internal": "cmn_replacement_part2_colour_honey_yellow",
+     "note": "joaat(cmn_replacement_part2_colour_honey_yellow)==f1c9370c. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "c567cbc1",
+     "label": "Replacement Part2 colour: Hot Pink",
+     "internal": "cmn_replacement_part2_colour_hot_pink",
+     "note": "joaat(cmn_replacement_part2_colour_hot_pink)==c567cbc1. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "e0d5dffe",
+     "label": "Replacement Part2 colour: Inca Silver",
+     "internal": "cmn_replacement_part2_colour_inca_silver",
+     "note": "joaat(cmn_replacement_part2_colour_inca_silver)==e0d5dffe. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "ae8ac790",
+     "label": "Replacement Part2 colour: Indigo",
+     "internal": "cmn_replacement_part2_colour_indigo",
+     "note": "joaat(cmn_replacement_part2_colour_indigo)==ae8ac790. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "fd2bdc0f",
+     "label": "Replacement Part2 colour: Ink Black",
+     "internal": "cmn_replacement_part2_colour_ink_black",
+     "note": "joaat(cmn_replacement_part2_colour_ink_black)==fd2bdc0f. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "2510e729",
+     "label": "Replacement Part2 colour: Iron Grey",
+     "internal": "cmn_replacement_part2_colour_iron_grey",
+     "note": "joaat(cmn_replacement_part2_colour_iron_grey)==2510e729. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "3e0a6752",
+     "label": "Replacement Part2 colour: Jungle Green",
+     "internal": "cmn_replacement_part2_colour_jungle_green",
+     "note": "joaat(cmn_replacement_part2_colour_jungle_green)==3e0a6752. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "0c1c2828",
+     "label": "Replacement Part2 colour: Lava Grey",
+     "internal": "cmn_replacement_part2_colour_lava_grey",
+     "note": "joaat(cmn_replacement_part2_colour_lava_grey)==0c1c2828. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "6c6fd2fe",
+     "label": "Replacement Part2 colour: Lava Red",
+     "internal": "cmn_replacement_part2_colour_lava_red",
+     "note": "joaat(cmn_replacement_part2_colour_lava_red)==6c6fd2fe. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "00683ec3",
+     "label": "Replacement Part2 colour: Lemon Yellow",
+     "internal": "cmn_replacement_part2_colour_lemon_yellow",
+     "note": "joaat(cmn_replacement_part2_colour_lemon_yellow)==00683ec3. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "4b2ae445",
+     "label": "Replacement Part2 colour: Light Brown",
+     "internal": "cmn_replacement_part2_colour_light_brown",
+     "note": "joaat(cmn_replacement_part2_colour_light_brown)==4b2ae445. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "662f9fbe",
+     "label": "Replacement Part2 colour: Light Garnet Red",
+     "internal": "cmn_replacement_part2_colour_light_garnet_red",
+     "note": "joaat(cmn_replacement_part2_colour_light_garnet_red)==662f9fbe. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "7a391419",
+     "label": "Replacement Part2 colour: Light Olive Green",
+     "internal": "cmn_replacement_part2_colour_light_olive_green",
+     "note": "joaat(cmn_replacement_part2_colour_light_olive_green)==7a391419. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "e69fdf01",
+     "label": "Replacement Part2 colour: Lightning Blue",
+     "internal": "cmn_replacement_part2_colour_lightning_blue",
+     "note": "joaat(cmn_replacement_part2_colour_lightning_blue)==e69fdf01. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "d8a182c5",
+     "label": "Replacement Part2 colour: Lime",
+     "internal": "cmn_replacement_part2_colour_lime",
+     "note": "joaat(cmn_replacement_part2_colour_lime)==d8a182c5. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "459483ca",
+     "label": "Replacement Part2 colour: Lime Green",
+     "internal": "cmn_replacement_part2_colour_lime_green",
+     "note": "joaat(cmn_replacement_part2_colour_lime_green)==459483ca. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "96208d2b",
+     "label": "Replacement Part2 colour: Mahogany",
+     "internal": "cmn_replacement_part2_colour_mahogany",
+     "note": "joaat(cmn_replacement_part2_colour_mahogany)==96208d2b. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "85749988",
+     "label": "Replacement Part2 colour: Mariner Blue",
+     "internal": "cmn_replacement_part2_colour_mariner_blue",
+     "note": "joaat(cmn_replacement_part2_colour_mariner_blue)==85749988. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars; on 1 car(s) in the saves. Untested.",
+     "tested": false
+    },
+    {
+     "w": "eb2f0364",
+     "label": "Replacement Part2 colour: Medium Brown",
+     "internal": "cmn_replacement_part2_colour_medium_brown",
+     "note": "joaat(cmn_replacement_part2_colour_medium_brown)==eb2f0364. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "25467ac7",
+     "label": "Replacement Part2 colour: Medium Pink",
+     "internal": "cmn_replacement_part2_colour_medium_pink",
+     "note": "joaat(cmn_replacement_part2_colour_medium_pink)==25467ac7. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "48b63221",
+     "label": "Replacement Part2 colour: Met Blue",
+     "internal": "cmn_replacement_part2_colour_met_blue",
+     "note": "joaat(cmn_replacement_part2_colour_met_blue)==48b63221. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "c30f20f7",
+     "label": "Replacement Part2 colour: Midnight Blue",
+     "internal": "cmn_replacement_part2_colour_midnight_blue",
+     "note": "joaat(cmn_replacement_part2_colour_midnight_blue)==c30f20f7. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "22d7ab51",
+     "label": "Replacement Part2 colour: Mocha Brown",
+     "internal": "cmn_replacement_part2_colour_mocha_brown",
+     "note": "joaat(cmn_replacement_part2_colour_mocha_brown)==22d7ab51. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "d8b6676e",
+     "label": "Replacement Part2 colour: Moss Brown",
+     "internal": "cmn_replacement_part2_colour_moss_brown",
+     "note": "joaat(cmn_replacement_part2_colour_moss_brown)==d8b6676e. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "71546def",
+     "label": "Replacement Part2 colour: Nautical Blue",
+     "internal": "cmn_replacement_part2_colour_nautical_blue",
+     "note": "joaat(cmn_replacement_part2_colour_nautical_blue)==71546def. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "9bf64330",
+     "label": "Replacement Part2 colour: Night Brown",
+     "internal": "cmn_replacement_part2_colour_night_brown",
+     "note": "joaat(cmn_replacement_part2_colour_night_brown)==9bf64330. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "9079505a",
+     "label": "Replacement Part2 colour: Oat Beige",
+     "internal": "cmn_replacement_part2_colour_oat_beige",
+     "note": "joaat(cmn_replacement_part2_colour_oat_beige)==9079505a. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "2f1ebb35",
+     "label": "Replacement Part2 colour: Olive Drab",
+     "internal": "cmn_replacement_part2_colour_olive_drab",
+     "note": "joaat(cmn_replacement_part2_colour_olive_drab)==2f1ebb35. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "5d22c73f",
+     "label": "Replacement Part2 colour: Olive Green",
+     "internal": "cmn_replacement_part2_colour_olive_green",
+     "note": "joaat(cmn_replacement_part2_colour_olive_green)==5d22c73f. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "f6775da9",
+     "label": "Replacement Part2 colour: Onyx Black",
+     "internal": "cmn_replacement_part2_colour_onyx_black",
+     "note": "joaat(cmn_replacement_part2_colour_onyx_black)==f6775da9. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "66c53976",
+     "label": "Replacement Part2 colour: Orange",
+     "internal": "cmn_replacement_part2_colour_orange",
+     "note": "joaat(cmn_replacement_part2_colour_orange)==66c53976. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-confirmed; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "941b7749",
+     "label": "Replacement Part2 colour: Orange Burst",
+     "internal": "cmn_replacement_part2_colour_orange_burst",
+     "note": "joaat(cmn_replacement_part2_colour_orange_burst)==941b7749. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "362f71d4",
+     "label": "Replacement Part2 colour: Oyster Beige",
+     "internal": "cmn_replacement_part2_colour_oyster_beige",
+     "note": "joaat(cmn_replacement_part2_colour_oyster_beige)==362f71d4. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "f44337a3",
+     "label": "Replacement Part2 colour: Paradise Pink",
+     "internal": "cmn_replacement_part2_colour_paradise_pink",
+     "note": "joaat(cmn_replacement_part2_colour_paradise_pink)==f44337a3. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "8c21409f",
+     "label": "Replacement Part2 colour: Parakeet Green",
+     "internal": "cmn_replacement_part2_colour_parakeet_green",
+     "note": "joaat(cmn_replacement_part2_colour_parakeet_green)==8c21409f. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "28cd9e78",
+     "label": "Replacement Part2 colour: Pastel Beige",
+     "internal": "cmn_replacement_part2_colour_pastel_beige",
+     "note": "joaat(cmn_replacement_part2_colour_pastel_beige)==28cd9e78. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "68392d72",
+     "label": "Replacement Part2 colour: Pearl Pink",
+     "internal": "cmn_replacement_part2_colour_pearl_pink",
+     "note": "joaat(cmn_replacement_part2_colour_pearl_pink)==68392d72. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "79db72eb",
+     "label": "Replacement Part2 colour: Persian Pink",
+     "internal": "cmn_replacement_part2_colour_persian_pink",
+     "note": "joaat(cmn_replacement_part2_colour_persian_pink)==79db72eb. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "0caff396",
+     "label": "Replacement Part2 colour: Planet Blue",
+     "internal": "cmn_replacement_part2_colour_planet_blue",
+     "note": "joaat(cmn_replacement_part2_colour_planet_blue)==0caff396. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "52178b92",
+     "label": "Replacement Part2 colour: Pure Black",
+     "internal": "cmn_replacement_part2_colour_pure_black",
+     "note": "joaat(cmn_replacement_part2_colour_pure_black)==52178b92. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "aec8ce2d",
+     "label": "Replacement Part2 colour: Pure Violet",
+     "internal": "cmn_replacement_part2_colour_pure_violet",
+     "note": "joaat(cmn_replacement_part2_colour_pure_violet)==aec8ce2d. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "5c96d270",
+     "label": "Replacement Part2 colour: Purple Blue",
+     "internal": "cmn_replacement_part2_colour_purple_blue",
+     "note": "joaat(cmn_replacement_part2_colour_purple_blue)==5c96d270. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "c80632ab",
+     "label": "Replacement Part2 colour: Purple Met",
+     "internal": "cmn_replacement_part2_colour_purple_met",
+     "note": "joaat(cmn_replacement_part2_colour_purple_met)==c80632ab. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "1263cdb0",
+     "label": "Replacement Part2 colour: Quartz Grey",
+     "internal": "cmn_replacement_part2_colour_quartz_grey",
+     "note": "joaat(cmn_replacement_part2_colour_quartz_grey)==1263cdb0. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "ab2d3b4c",
+     "label": "Replacement Part2 colour: Race Yellow",
+     "internal": "cmn_replacement_part2_colour_race_yellow",
+     "note": "joaat(cmn_replacement_part2_colour_race_yellow)==ab2d3b4c. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "0fade0f5",
+     "label": "Replacement Part2 colour: Rose Pink",
+     "internal": "cmn_replacement_part2_colour_rose_pink",
+     "note": "joaat(cmn_replacement_part2_colour_rose_pink)==0fade0f5. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "04b4d039",
+     "label": "Replacement Part2 colour: Russian Violet",
+     "internal": "cmn_replacement_part2_colour_russian_violet",
+     "note": "joaat(cmn_replacement_part2_colour_russian_violet)==04b4d039. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "54a7f62f",
+     "label": "Replacement Part2 colour: Sage Green",
+     "internal": "cmn_replacement_part2_colour_sage_green",
+     "note": "joaat(cmn_replacement_part2_colour_sage_green)==54a7f62f. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "1e53c059",
+     "label": "Replacement Part2 colour: Sea Green",
+     "internal": "cmn_replacement_part2_colour_sea_green",
+     "note": "joaat(cmn_replacement_part2_colour_sea_green)==1e53c059. Found 2026-12-14 by joaat family gap search (number/colour/finish swapped); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "9c053a92",
+     "label": "Replacement Part2 colour: Sea Wash",
+     "internal": "cmn_replacement_part2_colour_sea_wash",
+     "note": "joaat(cmn_replacement_part2_colour_sea_wash)==9c053a92. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "b25bb22e",
+     "label": "Replacement Part2 colour: Shadow Silver",
+     "internal": "cmn_replacement_part2_colour_shadow_silver",
+     "note": "joaat(cmn_replacement_part2_colour_shadow_silver)==b25bb22e. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "a924e10d",
+     "label": "Replacement Part2 colour: Silver",
+     "internal": "cmn_replacement_part2_colour_silver",
+     "note": "joaat(cmn_replacement_part2_colour_silver)==a924e10d. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "f66bd9b6",
+     "label": "Replacement Part2 colour: Slime Green",
+     "internal": "cmn_replacement_part2_colour_slime_green",
+     "note": "joaat(cmn_replacement_part2_colour_slime_green)==f66bd9b6. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "afc5b850",
+     "label": "Replacement Part2 colour: Space Blue",
+     "internal": "cmn_replacement_part2_colour_space_blue",
+     "note": "joaat(cmn_replacement_part2_colour_space_blue)==afc5b850. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "a2327bcb",
+     "label": "Replacement Part2 colour: Spinnaker Blue",
+     "internal": "cmn_replacement_part2_colour_spinnaker_blue",
+     "note": "joaat(cmn_replacement_part2_colour_spinnaker_blue)==a2327bcb. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "023970ec",
+     "label": "Replacement Part2 colour: Steel Blue",
+     "internal": "cmn_replacement_part2_colour_steel_blue",
+     "note": "joaat(cmn_replacement_part2_colour_steel_blue)==023970ec. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "dc35e8cc",
+     "label": "Replacement Part2 colour: Steel Grey",
+     "internal": "cmn_replacement_part2_colour_steel_grey",
+     "note": "joaat(cmn_replacement_part2_colour_steel_grey)==dc35e8cc. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "54ae6cb4",
+     "label": "Replacement Part2 colour: Storm Grey",
+     "internal": "cmn_replacement_part2_colour_storm_grey",
+     "note": "joaat(cmn_replacement_part2_colour_storm_grey)==54ae6cb4. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "ffb01246",
+     "label": "Replacement Part2 colour: Straw Beige",
+     "internal": "cmn_replacement_part2_colour_straw_beige",
+     "note": "joaat(cmn_replacement_part2_colour_straw_beige)==ffb01246. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "923616d7",
+     "label": "Replacement Part2 colour: Sunrise Orange",
+     "internal": "cmn_replacement_part2_colour_sunrise_orange",
+     "note": "joaat(cmn_replacement_part2_colour_sunrise_orange)==923616d7. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "8bbb0e41",
+     "label": "Replacement Part2 colour: Tanker Blue",
+     "internal": "cmn_replacement_part2_colour_tanker_blue",
+     "note": "joaat(cmn_replacement_part2_colour_tanker_blue)==8bbb0e41. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "940b1ff7",
+     "label": "Replacement Part2 colour: Tanker Brown",
+     "internal": "cmn_replacement_part2_colour_tanker_brown",
+     "note": "joaat(cmn_replacement_part2_colour_tanker_brown)==940b1ff7. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "4f3f6175",
+     "label": "Replacement Part2 colour: Tanker Green",
+     "internal": "cmn_replacement_part2_colour_tanker_green",
+     "note": "joaat(cmn_replacement_part2_colour_tanker_green)==4f3f6175. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "abbeabb8",
+     "label": "Replacement Part2 colour: Tanker Grey White",
+     "internal": "cmn_replacement_part2_colour_tanker_grey_white",
+     "note": "joaat(cmn_replacement_part2_colour_tanker_grey_white)==abbeabb8. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars; on 1 car(s) in the saves. Untested.",
+     "tested": false
+    },
+    {
+     "w": "20d0e705",
+     "label": "Replacement Part2 colour: Tanker Sky Blue",
+     "internal": "cmn_replacement_part2_colour_tanker_sky_blue",
+     "note": "joaat(cmn_replacement_part2_colour_tanker_sky_blue)==20d0e705. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "48340c26",
+     "label": "Replacement Part2 colour: Taxi Yellow",
+     "internal": "cmn_replacement_part2_colour_taxi_yellow",
+     "note": "joaat(cmn_replacement_part2_colour_taxi_yellow)==48340c26. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "9082d434",
+     "label": "Replacement Part2 colour: Torero Red",
+     "internal": "cmn_replacement_part2_colour_torero_red",
+     "note": "joaat(cmn_replacement_part2_colour_torero_red)==9082d434. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "7423e926",
+     "label": "Replacement Part2 colour: Turquoise",
+     "internal": "cmn_replacement_part2_colour_turquoise",
+     "note": "joaat(cmn_replacement_part2_colour_turquoise)==7423e926. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "3607e5a2",
+     "label": "Replacement Part2 colour: Ultra Blue",
+     "internal": "cmn_replacement_part2_colour_ultra_blue",
+     "note": "joaat(cmn_replacement_part2_colour_ultra_blue)==3607e5a2. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "64cb1124",
+     "label": "Replacement Part2 colour: Util Bright Blue",
+     "internal": "cmn_replacement_part2_colour_util_bright_blue",
+     "note": "joaat(cmn_replacement_part2_colour_util_bright_blue)==64cb1124. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "e77a509b",
+     "label": "Replacement Part2 colour: Util Green",
+     "internal": "cmn_replacement_part2_colour_util_green",
+     "note": "joaat(cmn_replacement_part2_colour_util_green)==e77a509b. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "f8e935ae",
+     "label": "Replacement Part2 colour: Worn Blue",
+     "internal": "cmn_replacement_part2_colour_worn_blue",
+     "note": "joaat(cmn_replacement_part2_colour_worn_blue)==f8e935ae. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "2464ad66",
+     "label": "Replacement Part2 colour: Worn Dark Brown",
+     "internal": "cmn_replacement_part2_colour_worn_dark_brown",
+     "note": "joaat(cmn_replacement_part2_colour_worn_dark_brown)==2464ad66. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "dc02f144",
+     "label": "Replacement Part2 colour: Worn Green",
+     "internal": "cmn_replacement_part2_colour_worn_green",
+     "note": "joaat(cmn_replacement_part2_colour_worn_green)==dc02f144. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "9685663e",
+     "label": "Replacement Part2 colour: Worn Light Orange",
+     "internal": "cmn_replacement_part2_colour_worn_light_orange",
+     "note": "joaat(cmn_replacement_part2_colour_worn_light_orange)==9685663e. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "0317e556",
+     "label": "Replacement Part2 colour: Worn Orange",
+     "internal": "cmn_replacement_part2_colour_worn_orange",
+     "note": "joaat(cmn_replacement_part2_colour_worn_orange)==0317e556. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating likely; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "04afb2d5",
+     "label": "Replacement Part2 colour: Worn Red",
+     "internal": "cmn_replacement_part2_colour_worn_red",
+     "note": "joaat(cmn_replacement_part2_colour_worn_red)==04afb2d5. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "fb3eb318",
+     "label": "Replacement Part2 colour: Worn Straw Beige",
+     "internal": "cmn_replacement_part2_colour_worn_straw_beige",
+     "note": "joaat(cmn_replacement_part2_colour_worn_straw_beige)==fb3eb318. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "decb94d4",
+     "label": "Replacement Part2 colour: Yellow Bird",
+     "internal": "cmn_replacement_part2_colour_yellow_bird",
+     "note": "joaat(cmn_replacement_part2_colour_yellow_bird)==decb94d4. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    },
+    {
+     "w": "fd7cb317",
+     "label": "Replacement Part2 colour: Yellow Bronze",
+     "internal": "cmn_replacement_part2_colour_yellow_bronze",
+     "note": "joaat(cmn_replacement_part2_colour_yellow_bronze)==fd7cb317. Found 2026-12-14 by joaat pattern search (known stems x colours/suffixes/numbers); rating label-partial; see build_out/research/HASHES.md. In the game option lists of 140 of 183 model-pack cars. Untested.",
+     "tested": false
+    }
+   ]
+  }
+ ],
+ "presets": [],
+ "show": "has"
+}

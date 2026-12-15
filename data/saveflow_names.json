@@ -1,0 +1,388 @@
+{
+  "_about": "SaveFlow's own part names: \"<8 hex digits>\": {\"name\": ..., \"note\": ...}, checked before the engine's catalogue in Garage, Extra parts and PROBE. Add one with: python scripts/add_part_name.py <hash> \"<name>\" \"<note>\" (or by hand; a plain \"name\" string works too). Keys starting with _ are comments. See engine/partnames.py.",
+  "094b7189": {
+    "name": "Headlight tint: Black 90%",
+    "note": "Internal name light_tint_front_black_90 (gpu_crack 2026-12-11): the game's headlight tint option; all 14 front tints share the pattern light_tint_front_<colour>."
+  },
+  "15ca84bd": {
+    "name": "Short Side Steps",
+    "note": "gpu_crack 2026-12-11: joaat(bison900_sidestep_offr_01) = this code; on the '95 Bison 900; a known part-name phrase. Not tested in game. Run #2: the game shop name replaces the generic label \"Off-road side steps 01\"."
+  },
+  "1696f267": {
+    "name": "Headlight tint: Cyan",
+    "note": "Internal name light_tint_front_cyan_01 (gpu_crack 2026-12-11): the game's headlight tint option; all 14 front tints share the pattern light_tint_front_<colour>."
+  },
+  "174ff8a9": {
+    "name": "Taillight tint: Black 50% (smoked)",
+    "note": "Internal name light_tint_rear_black_50 (gpu_crack 2026-12-11, same pattern as the 14 headlight tints). Tested on the Xbox (10 Dec 2026): adding it alone to a Dubsta gave it smoked taillights. No shop slot.",
+    "tested": true
+  },
+  "2205e453": {
+    "name": "Double Canards",
+    "note": "gpu_crack 2026-12-11: joaat(comet7_bumf_canards_histr_18) = this code; on the Comet S2; the same known part name hit 6 cars. Not tested in game. Run #2: the game shop name replaces the generic label \"Front bumper canards 18\"."
+  },
+  "23ec9125": {
+    "name": "Headlight tint: None",
+    "note": "Internal name light_tint_front_none (gpu_crack 2026-12-11): the game's headlight tint option; all 14 front tints share the pattern light_tint_front_<colour>."
+  },
+  "24de9186": {
+    "name": "Taillight tint: Black 30%",
+    "note": "Internal name light_tint_rear_black_30: the rear counterpart of the headlight tints (light_tint_front_<colour>), worked out from that pattern (gpu_crack 2026-12-11). No shop slot. Not tested in game."
+  },
+  "26b4ac9b": {
+    "name": "Angular Canards",
+    "note": "gpu_crack 2026-12-11: joaat(toros_bumf_canards_histr_04) = this code; on the Toros; the same known part name hit 6 cars. Not tested in game. Run #2: the game shop name replaces the generic label \"Front bumper canards 04\"."
+  },
+  "2de5c4d0": {
+    "name": "Tyres: Drift 3",
+    "note": "Internal name tyre_drift_003; a tyres-slot option of the Itali RSX, FR36 and '85 Sentinel (upstream studio-cars.json). Part of the Drift kit set, tested on the Xbox (12 Dec 2026) on the Iota GT3 65W with all 7 words forced at once.",
+    "tested": true
+  },
+  "30c21f57": {
+    "name": "Double Canards",
+    "note": "gpu_crack 2026-12-11: joaat(sugoi_bumf_canards_histr_18) = this code; on the Sugoi; the same known part name hit 6 cars. Not tested in game. Run #2: the game shop name replaces the generic label \"Front bumper canards 18\"."
+  },
+  "31c205c7": {
+    "name": "Suspension: Lower 0.03",
+    "note": "Handling, suspension list e6de018f (fSuspensionRaise -0.03; upstream studio-handling.json), donor the Alvino V1; a suspension option of the '90 Elegy and others. Part of the Drift kit set, tested on the Xbox (12 Dec 2026) on the Iota GT3 65W with all 7 words forced at once.",
+    "tested": true
+  },
+  "33003d0a": {
+    "name": "Taillight tint: Blue",
+    "note": "Internal name light_tint_rear_blue_01: the rear counterpart of the headlight tints (light_tint_front_<colour>), worked out from that pattern (gpu_crack 2026-12-11). No shop slot. Not tested in game."
+  },
+  "3356e64f": {
+    "name": "Wheel spacing +1",
+    "note": "joaat(cmn_statmod_wheel_spacing_increase_01) = this code (gpu_crack, 12 Dec 2026). A wheel_spacing option of the Tailgater S (upstream studio-cars.json). Part of the Drift kit set, tested on the Xbox (12 Dec 2026) on the Iota GT3 65W with all 7 words forced at once.",
+    "tested": true
+  },
+  "3da95474": {
+    "name": "Taillight tint: Orange",
+    "note": "Internal name light_tint_rear_orange_01: the rear counterpart of the headlight tints (light_tint_front_<colour>), worked out from that pattern (gpu_crack 2026-12-11). No shop slot. Not tested in game."
+  },
+  "41bc0fed": {
+    "name": "Boxers, style 2, colour 2",
+    "note": "gpu_crack 2026-12-11: joaat(garment_s01_undiesboxers_mr1_002_002) = this code; Jason's look kit; next to a known name. Not tested in game."
+  },
+  "46439b70": {
+    "name": "Taillight tint: Black 10%",
+    "note": "Internal name light_tint_rear_black_10: the rear counterpart of the headlight tints (light_tint_front_<colour>), worked out from that pattern (gpu_crack 2026-12-11). No shop slot. Not tested in game."
+  },
+  "4c177b88": {
+    "name": "Headlight tint: Black 50%",
+    "note": "Internal name light_tint_front_black_50 (gpu_crack 2026-12-11): the game's headlight tint option; all 14 front tints share the pattern light_tint_front_<colour>."
+  },
+  "50bee929": {
+    "name": "Taillight tint: Purple",
+    "note": "Internal name light_tint_rear_purple_01 (gpu_crack 2026-12-11, same pattern as the 14 headlight tints). Purple taillights: on the '85 Emperor BT4 38U, confirmed by the user in game. No shop slot.",
+    "tested": true
+  },
+  "60c13f50": {
+    "name": "Headlight tint: Black 10%",
+    "note": "Internal name light_tint_front_black_10 (gpu_crack 2026-12-11): the game's headlight tint option; all 14 front tints share the pattern light_tint_front_<colour>."
+  },
+  "63c9f78d": {
+    "name": "Angular Double Canards",
+    "note": "gpu_crack 2026-12-11: joaat(carbonizzare_bumf_canards_histr_24) = this code; on the Carbonizzare; the same known part name hit 6 cars. Not tested in game. Run #2: the game shop name replaces the generic label \"Front bumper canards 24\"."
+  },
+  "6d956233": {
+    "name": "Taillight tint: Red",
+    "note": "Internal name light_tint_rear_red_01: the rear counterpart of the headlight tints (light_tint_front_<colour>), worked out from that pattern (gpu_crack 2026-12-11). No shop slot. Not tested in game."
+  },
+  "701cdf46": {
+    "name": "Headlight tint: Red",
+    "note": "Internal name light_tint_front_red_01 (gpu_crack 2026-12-11): the game's headlight tint option; all 14 front tints share the pattern light_tint_front_<colour>."
+  },
+  "758f0146": {
+    "name": "Taillight tint: Black 70%",
+    "note": "Internal name light_tint_rear_black_70: the rear counterpart of the headlight tints (light_tint_front_<colour>), worked out from that pattern (gpu_crack 2026-12-11). No shop slot. Not tested in game."
+  },
+  "7591a50c": {
+    "name": "Traction: Track 3A (2)",
+    "note": "Handling, traction list 40665bb5 (the tyres' grip type; upstream studio-handling.json), donor the Trailer (traileruld1). Part of the Drift kit set, tested on the Xbox (12 Dec 2026) on the Iota GT3 65W with all 7 words forced at once.",
+    "tested": true
+  },
+  "77524e5a": {
+    "name": "Bolt-on Canards",
+    "note": "gpu_crack 2026-12-11: joaat(tempesta_bumf_canards_histr_11) = this code; on the Tempesta; the same known part name hit 6 cars. Not tested in game. Run #2: the game shop name replaces the generic label \"Front bumper canards 11\"."
+  },
+  "7cbe8f76": {
+    "name": "Headlight tint: Blue",
+    "note": "Internal name light_tint_front_blue_01 (gpu_crack 2026-12-11): the game's headlight tint option; all 14 front tints share the pattern light_tint_front_<colour>."
+  },
+  "8019a39f": {
+    "name": "Headlight tint: Pink",
+    "note": "Internal name light_tint_front_pink_01 (gpu_crack 2026-12-11): the game's headlight tint option; all 14 front tints share the pattern light_tint_front_<colour>."
+  },
+  "808b0177": {
+    "name": "Headlight tint: Black 30%",
+    "note": "Internal name light_tint_front_black_30 (gpu_crack 2026-12-11): the game's headlight tint option; all 14 front tints share the pattern light_tint_front_<colour>."
+  },
+  "85d43c26": {
+    "name": "Taillight tint: Pink",
+    "note": "Internal name light_tint_rear_pink_01: the rear counterpart of the headlight tints (light_tint_front_<colour>), worked out from that pattern (gpu_crack 2026-12-11). No shop slot. Not tested in game."
+  },
+  "87781935": {
+    "name": "Headlight tint: Yellow",
+    "note": "Internal name light_tint_front_yellow_01 (gpu_crack 2026-12-11): the game's headlight tint option; all 14 front tints share the pattern light_tint_front_<colour>."
+  },
+  "9b50ce8f": {
+    "name": "Camber +1",
+    "note": "joaat(cmn_statmod_wheel_camber_increase_01) = this code (gpu_crack, 12 Dec 2026). On the ’90 Elegy WDE BDY while its drift kit is on. Part of the Drift kit set, tested on the Xbox (12 Dec 2026) on the Iota GT3 65W with all 7 words forced at once.",
+    "tested": true
+  },
+  "9ee476b4": {
+    "name": "Taillight tint: Green",
+    "note": "Internal name light_tint_rear_green_01: the rear counterpart of the headlight tints (light_tint_front_<colour>), worked out from that pattern (gpu_crack 2026-12-11). No shop slot. Not tested in game."
+  },
+  "aced1616": {
+    "name": "Taillight tint: Cyan",
+    "note": "Internal name light_tint_rear_cyan_01: the rear counterpart of the headlight tints (light_tint_front_<colour>), worked out from that pattern (gpu_crack 2026-12-11). No shop slot. Not tested in game."
+  },
+  "ae9699a7": {
+    "name": "Steering angle 75°",
+    "note": "Handling, steering list 4c41a65e (upstream Save Garage studio-handling.json): fSteeringLock 1.31 rad, the steering of the game's special '90 Elegy; offered by the '78 Tulip M-100. Part of the Drift kit set, tested on the Xbox (12 Dec 2026) on the Iota GT3 65W with all 7 words forced at once.",
+    "tested": true
+  },
+  "b576d0dd": {
+    "name": "Headlight tint: Black 70%",
+    "note": "Internal name light_tint_front_black_70 (gpu_crack 2026-12-11): the game's headlight tint option; all 14 front tints share the pattern light_tint_front_<colour>."
+  },
+  "b577082f": {
+    "name": "Robe, style 1, colour 3",
+    "note": "gpu_crack 2026-12-11: joaat(garment_s01_jacketrobe_fr1_001_003) = this code; Lucia's look kit; next to a known name. Not tested in game."
+  },
+  "b86d267c": {
+    "name": "Tanga briefs, style 2, colour 1",
+    "note": "gpu_crack 2026-12-11: joaat(garment_s01_undiestanga_fr1_002_001) = this code; Lucia's look kit; garment model undiestanga_fr1_002 exists, same outfits as Jason's boxers. Not tested in game."
+  },
+  "b8de9df3": {
+    "name": "Handling profile: Drag +0.25, grip to the front 0.525",
+    "note": "Handling, profile list fb1f80ff (swaps the handling ID; upstream studio-handling.json), from the '90 Elegy. Part of the Drift kit set, tested on the Xbox (12 Dec 2026) on the Iota GT3 65W with all 7 words forced at once.",
+    "tested": true
+  },
+  "bc1d3923": {
+    "name": "Robe, style 1, colour 2",
+    "note": "gpu_crack 2026-12-11: joaat(garment_s01_jacketrobe_mr1_001_002) = this code; Jason's look kit; next to a known name. Not tested in game."
+  },
+  "bc710f8a": {
+    "name": "Headlight tint: Orange",
+    "note": "Internal name light_tint_front_orange_01 (gpu_crack 2026-12-11): the game's headlight tint option; all 14 front tints share the pattern light_tint_front_<colour>."
+  },
+  "c0d28e14": {
+    "name": "Boxers, style 2, colour 3",
+    "note": "gpu_crack 2026-12-11: joaat(garment_s01_undiesboxers_mr1_002_003) = this code; Jason's look kit; next to a known name. Not tested in game."
+  },
+  "c92ebbd3": {
+    "name": "Taillight tint: Yellow",
+    "note": "Internal name light_tint_rear_yellow_01: the rear counterpart of the headlight tints (light_tint_front_<colour>), worked out from that pattern (gpu_crack 2026-12-11). No shop slot. Not tested in game."
+  },
+  "cdd1ee8d": {
+    "name": "Headlight tint: Green",
+    "note": "Internal name light_tint_front_green_01 (gpu_crack 2026-12-11): the game's headlight tint option; all 14 front tints share the pattern light_tint_front_<colour>."
+  },
+  "dd647d5a": {
+    "name": "Tall Triple Butterfly Blower",
+    "note": "gpu_crack 2026-12-11: joaat(gauntlet5_induction_hrmu_blower_08a) = this code; on the '69 Gauntlet Custom; the hash database names its model gauntlet5_induction_hrmu_blower_08. Not tested in game. Run #2: the game shop name replaces the generic label \"Hot rod blower intake 08a\"."
+  },
+  "eb8fd92e": {
+    "name": "Angular Canards",
+    "note": "gpu_crack 2026-12-11: joaat(coquette_bumf_canards_histr_04) = this code; on the Coquette; the same known part name hit 6 cars. Not tested in game. Run #2: the game shop name replaces the generic label \"Front bumper canards 04\"."
+  },
+  "ee04746f": {
+    "name": "Taillight tint: Black 90%",
+    "note": "Internal name light_tint_rear_black_90: the rear counterpart of the headlight tints (light_tint_front_<colour>), worked out from that pattern (gpu_crack 2026-12-11). No shop slot. Not tested in game."
+  },
+  "ef849027": {
+    "name": "Taillight tint: None",
+    "note": "Internal name light_tint_rear_none: the rear counterpart of the headlight tints (light_tint_front_<colour>), worked out from that pattern (gpu_crack 2026-12-11). No shop slot. Not tested in game."
+  },
+  "f1a7326b": {
+    "name": "Headlight tint: Purple",
+    "note": "Internal name light_tint_front_purple_01 (gpu_crack 2026-12-11): the game's headlight tint option; all 14 front tints share the pattern light_tint_front_<colour>."
+  },
+  "1424bdc3": {
+    "name": "Fuel tank (damaged) 03",
+    "note": "Internal name rubble_dmg_fuel_tank_03. joaat(rubble_dmg_fuel_tank_03)==1424bdc3; model prefix rubble (Rubble) holds the word in its own game list (slot fuel_tank). Phrase stem also names 15 other words in the same slot (hash DB/run #1, outside j1); 2 number siblings on this model in j1. r2_carangles j1 (model swap x phrase/stem x number, 6.1 chance hits expected) re-checked by r2_labels/t1.py."
+  },
+  "1c8a76e3": {
+    "name": "Off-road exhaust 14",
+    "note": "Internal name bison4_exhaust_offr_14. joaat(bison4_exhaust_offr_14)==1c8a76e3; model prefix bison4 ('95 Bison) holds the word in its own game list (slot exhaust). Phrase stem also names 98 other words in the same slot (hash DB/run #1, outside j1); 1 number siblings on this model in j1. r2_carangles j1 (model swap x phrase/stem x number, 6.1 chance hits expected) re-checked by r2_labels/t1.py."
+  },
+  "35873526": {
+    "name": "Roof 01",
+    "note": "Internal name patriot3_roof_01. joaat(patriot3_roof_01)==35873526; model prefix patriot3 ('92 Patriot) holds the word in its own game list (slot roof). Phrase stem also names 18 other words in the same slot (hash DB/run #1, outside j1). r2_carangles j1 (model swap x phrase/stem x number, 6.1 chance hits expected) re-checked by r2_labels/t1.py."
+  },
+  "390e3180": {
+    "name": "Bonnet (damaged) 01",
+    "note": "Internal name walton_dmg_bonnet_01. joaat(walton_dmg_bonnet_01)==390e3180; model prefix walton ('81 Walton) holds the word in its own game list (slot bonnet). Phrase stem also names 49 other words in the same slot (hash DB/run #1, outside j1). r2_carangles j1 (model swap x phrase/stem x number, 6.1 chance hits expected) re-checked by r2_labels/t1.py."
+  },
+  "40af3f2c": {
+    "name": "Off-road exhaust 12",
+    "note": "Internal name bison4_exhaust_offr_12. joaat(bison4_exhaust_offr_12)==40af3f2c; model prefix bison4 ('95 Bison) holds the word in its own game list (slot exhaust). Phrase stem also names 98 other words in the same slot (hash DB/run #1, outside j1); 1 number siblings on this model in j1. r2_carangles j1 (model swap x phrase/stem x number, 6.1 chance hits expected) re-checked by r2_labels/t1.py."
+  },
+  "4afc4570": {
+    "name": "Diffuser 01",
+    "note": "Internal name elegy_diffuser_histr_01. joaat(elegy_diffuser_histr_01)==4afc4570; model prefix elegy ('90 Elegy) holds the word in its own game list (slot diffuser). Phrase stem also names 162 other words in the same slot (hash DB/run #1, outside j1). r2_carangles j1 (model swap x phrase/stem x number, 6.1 chance hits expected) re-checked by r2_labels/t1.py."
+  },
+  "67ee009e": {
+    "name": "Off-road exhaust 02",
+    "note": "Internal name walton_exhaust_offr_02. joaat(walton_exhaust_offr_02)==67ee009e; model prefix walton ('81 Walton) holds the word in its own game list (slot exhaust). Phrase stem also names 98 other words in the same slot (hash DB/run #1, outside j1). r2_carangles j1 (model swap x phrase/stem x number, 6.1 chance hits expected) re-checked by r2_labels/t1.py."
+  },
+  "69f2dff5": {
+    "name": "Off-road roof attachment small mount 09",
+    "note": "Internal name marshall_roof_att_offr_sml_mnt_09. joaat(marshall_roof_att_offr_sml_mnt_09)==69f2dff5; model prefix marshall (Marshall) holds the word in its own game list (slot roof_attachments). Phrase stem also names 8 other words in the same slot (hash DB/run #1, outside j1). r2_carangles j1 (model swap x phrase/stem x number, 6.1 chance hits expected) re-checked by r2_labels/t1.py."
+  },
+  "70890ebd": {
+    "name": "Derby front bumper 01",
+    "note": "Internal name tulip2_bumf_derby_01. joaat(tulip2_bumf_derby_01)==70890ebd; model prefix tulip2 ('78 Tulip M-100) holds the word in its own game list (slot bumper_f). Phrase stem also names 13 other words in the same slot (hash DB/run #1, outside j1). r2_carangles j1 (model swap x phrase/stem x number, 6.1 chance hits expected) re-checked by r2_labels/t1.py."
+  },
+  "7f5c1434": {
+    "name": "Fuel tank (damaged) 01",
+    "note": "Internal name rubble_dmg_fuel_tank_01. joaat(rubble_dmg_fuel_tank_01)==7f5c1434; model prefix rubble (Rubble) holds the word in its own game list (slot fuel_tank). Phrase stem also names 15 other words in the same slot (hash DB/run #1, outside j1); 2 number siblings on this model in j1. r2_carangles j1 (model swap x phrase/stem x number, 6.1 chance hits expected) re-checked by r2_labels/t1.py."
+  },
+  "8a4b9a9a": {
+    "name": "Derby front bumper 01",
+    "note": "Internal name vamos_bumf_derby_01. joaat(vamos_bumf_derby_01)==8a4b9a9a; model prefix vamos ('74 Vamos) holds the word in its own game list (slot bumper_f). Phrase stem also names 13 other words in the same slot (hash DB/run #1, outside j1). r2_carangles j1 (model swap x phrase/stem x number, 6.1 chance hits expected) re-checked by r2_labels/t1.py."
+  },
+  "ce8b1565": {
+    "name": "Off-road exhaust 06",
+    "note": "Internal name marshall_exhaust_offr_06. joaat(marshall_exhaust_offr_06)==ce8b1565; model prefix marshall (Marshall) holds the word in its own game list (slot exhaust). Phrase stem also names 98 other words in the same slot (hash DB/run #1, outside j1). r2_carangles j1 (model swap x phrase/stem x number, 6.1 chance hits expected) re-checked by r2_labels/t1.py."
+  },
+  "fda190bd": {
+    "name": "Fuel tank (damaged) 02",
+    "note": "Internal name rubble_dmg_fuel_tank_02. joaat(rubble_dmg_fuel_tank_02)==fda190bd; model prefix rubble (Rubble) holds the word in its own game list (slot fuel_tank). Phrase stem also names 15 other words in the same slot (hash DB/run #1, outside j1); 2 number siblings on this model in j1. r2_carangles j1 (model swap x phrase/stem x number, 6.1 chance hits expected) re-checked by r2_labels/t1.py."
+  },
+  "17831e87": {
+    "name": "Graffiti 1, no. 2",
+    "note": "Internal name speedo_livery_graffiti1_002. joaat(speedo_livery_graffiti1_002)==17831e87; in SaveFlow's shop livery list of speedo (Speedo); the same template <model>_livery_graffiti1_<N> labels shop words on 7 models. Source: run #1 liveries (run1 sib_same.json); r2_labels/t2.py model swap + numbers. Confidence: confirmed."
+  },
+  "1e1be66d": {
+    "name": "Derby 1",
+    "note": "Internal name emperor_livery_derby_01. joaat(emperor_livery_derby_01)==1e1be66d; in SaveFlow's shop livery list of emperor ('85 Emperor); the same template <model>_livery_derby_<N> labels shop words on 9 models; run #1 crack (pattern chance 0.0001). Source: run #1 liveries (run1 hits1.tsv); r2_labels/t2.py model swap + numbers. Confidence: confirmed."
+  },
+  "2c4b0522": {
+    "name": "Graffiti 1, no. 1",
+    "note": "Internal name rumpo_livery_graffiti1_001. joaat(rumpo_livery_graffiti1_001)==2c4b0522; in SaveFlow's shop livery list of rumpo (Rumpo); the same template <model>_livery_graffiti1_<N> labels shop words on 7 models. Source: run #1 liveries (run1 sib_same.json); r2_labels/t2.py model swap + numbers. Confidence: confirmed."
+  },
+  "38262dab": {
+    "name": "Graffiti 1, no. 1",
+    "note": "Internal name boxville_livery_graffiti1_001. joaat(boxville_livery_graffiti1_001)==38262dab; in SaveFlow's shop livery list of boxville (Boxville); the same template <model>_livery_graffiti1_<N> labels shop words on 7 models. Source: run #1 liveries (run1 hits3.tsv); r2_labels/t2.py model swap + numbers. Confidence: confirmed."
+  },
+  "3d16a477": {
+    "name": "Camo 3",
+    "note": "Internal name seashark_livery_camo_003. joaat(seashark_livery_camo_003)==3d16a477; in SaveFlow's shop livery list of seashark (Seashark); run #1 crack (pattern chance 0.0145). Source: run #1 liveries (run1 hits3.tsv); r2_labels/t2.py model swap + numbers. Confidence: likely."
+  },
+  "46c6bb0e": {
+    "name": "Derby 1",
+    "note": "Internal name buccaneer_livery_derby_01. joaat(buccaneer_livery_derby_01)==46c6bb0e; in SaveFlow's shop livery list of buccaneer ('65 Buccaneer); the same template <model>_livery_derby_<N> labels shop words on 9 models; run #1 crack (pattern chance 0.0001). Source: run #1 liveries (run1 hits1.tsv); r2_labels/t2.py model swap + numbers. Confidence: confirmed."
+  },
+  "4a6d845f": {
+    "name": "Graffiti 1, no. 1",
+    "note": "Internal name speedo_livery_graffiti1_001. joaat(speedo_livery_graffiti1_001)==4a6d845f; in SaveFlow's shop livery list of speedo (Speedo); the same template <model>_livery_graffiti1_<N> labels shop words on 7 models. Source: run #1 liveries (run1 sib_same.json); r2_labels/t2.py model swap + numbers. Confidence: confirmed."
+  },
+  "4d77d84e": {
+    "name": "Graffiti 1, no. 2",
+    "note": "Internal name boxville_livery_graffiti1_002. joaat(boxville_livery_graffiti1_002)==4d77d84e; in SaveFlow's shop livery list of boxville (Boxville); the same template <model>_livery_graffiti1_<N> labels shop words on 7 models. Source: run #1 liveries (run1 hits3.tsv); r2_labels/t2.py model swap + numbers. Confidence: confirmed."
+  },
+  "570fd895": {
+    "name": "Camo 8",
+    "note": "Internal name seashark_livery_camo_008. joaat(seashark_livery_camo_008)==570fd895; in SaveFlow's shop livery list of seashark (Seashark); run #1 crack (pattern chance 0.0145). Source: run #1 liveries (run1 hits3.tsv); r2_labels/t2.py model swap + numbers. Confidence: likely."
+  },
+  "5875e56a": {
+    "name": "Derby 1",
+    "note": "Internal name primo_livery_derby_01. joaat(primo_livery_derby_01)==5875e56a; in SaveFlow's shop livery list of primo (Primo); the same template <model>_livery_derby_<N> labels shop words on 9 models; run #1 crack (pattern chance 0.0001). Source: run #1 liveries (run1 hits1.tsv); r2_labels/t2.py model swap + numbers. Confidence: confirmed."
+  },
+  "77b01dc8": {
+    "name": "Stripe 1, no. 5",
+    "note": "Internal name moocher_livery_stripe1_005. joaat(moocher_livery_stripe1_005)==77b01dc8; in SaveFlow's shop livery list of moocher ('83 Moocher); listed as a cracked shop family in run #1 liveries/notes.md. Source: run #1 liveries (run1 sib_same.json); r2_labels/t2.py model swap + numbers. Confidence: likely."
+  },
+  "78dd5f6a": {
+    "name": "Graffiti 1, no. 2",
+    "note": "Internal name youga2_livery_graffiti1_002. joaat(youga2_livery_graffiti1_002)==78dd5f6a; in SaveFlow's shop livery list of youga2 ('74 Youga); the same template <model>_livery_graffiti1_<N> labels shop words on 7 models. Source: run #1 liveries (run1 sib_same.json); r2_labels/t2.py model swap + numbers. Confidence: confirmed."
+  },
+  "7d22fdcd": {
+    "name": "Graffiti 1, no. 2",
+    "note": "Internal name shifter_livery_graffiti1_002. joaat(shifter_livery_graffiti1_002)==7d22fdcd; in SaveFlow's shop livery list of shifter (Shifter); the same template <model>_livery_graffiti1_<N> labels shop words on 7 models. Source: run #1 liveries (run1 sib_same.json); r2_labels/t2.py model swap + numbers. Confidence: confirmed."
+  },
+  "851c588f": {
+    "name": "Ocean Beach",
+    "note": "Internal name caddy_ocean_beach_livery. joaat(caddy_ocean_beach_livery)==851c588f; in SaveFlow's shop livery list of caddy (Caddy); run #1 crack (pattern chance 0.0006). Source: run #1 liveries (run1 hits1.tsv); r2_labels/t2.py model swap + numbers. Confidence: likely."
+  },
+  "8a1a97bc": {
+    "name": "Graffiti 1, no. 1",
+    "note": "Internal name shifter_livery_graffiti1_001. joaat(shifter_livery_graffiti1_001)==8a1a97bc; in SaveFlow's shop livery list of shifter (Shifter); the same template <model>_livery_graffiti1_<N> labels shop words on 7 models. Source: run #1 liveries (run1 sib_same.json); r2_labels/t2.py model swap + numbers. Confidence: confirmed."
+  },
+  "97f978e1": {
+    "name": "Derby 1",
+    "note": "Internal name phoenix_livery_derby_01. joaat(phoenix_livery_derby_01)==97f978e1; in SaveFlow's shop livery list of phoenix ('77 Phoenix); the same template <model>_livery_derby_<N> labels shop words on 9 models; run #1 crack (pattern chance 0.0001). Source: run #1 liveries (run1 hits1.tsv); r2_labels/t2.py model swap + numbers. Confidence: confirmed."
+  },
+  "99442377": {
+    "name": "Graffiti 1, no. 2",
+    "note": "Internal name burrito_livery_graffiti1_002. joaat(burrito_livery_graffiti1_002)==99442377; in SaveFlow's shop livery list of burrito ('98 Burrito); the same template <model>_livery_graffiti1_<N> labels shop words on 7 models. Source: run #1 liveries (run1 sib_same.json); r2_labels/t2.py model swap + numbers. Confidence: confirmed."
+  },
+  "997adf80": {
+    "name": "Graffiti 1, no. 2",
+    "note": "Internal name rumpo_livery_graffiti1_002. joaat(rumpo_livery_graffiti1_002)==997adf80; in SaveFlow's shop livery list of rumpo (Rumpo); the same template <model>_livery_graffiti1_<N> labels shop words on 7 models. Source: run #1 liveries (run1 sib_same.json); r2_labels/t2.py model swap + numbers. Confidence: confirmed."
+  },
+  "a6783a9f": {
+    "name": "Graffiti 1, no. 1",
+    "note": "Internal name youga2_livery_graffiti1_001. joaat(youga2_livery_graffiti1_001)==a6783a9f; in SaveFlow's shop livery list of youga2 ('74 Youga); the same template <model>_livery_graffiti1_<N> labels shop words on 7 models. Source: run #1 liveries (run1 sib_same.json); r2_labels/t2.py model swap + numbers. Confidence: confirmed."
+  },
+  "a90c007f": {
+    "name": "Stripe 1, no. 1",
+    "note": "Internal name moocher_livery_stripe1_001. joaat(moocher_livery_stripe1_001)==a90c007f; in SaveFlow's shop livery list of moocher ('83 Moocher); listed as a cracked shop family in run #1 liveries/notes.md. Source: run #1 liveries (run1 sib_same.json); r2_labels/t2.py model swap + numbers. Confidence: likely."
+  },
+  "b7ad8316": {
+    "name": "Graffiti 1, no. 1",
+    "note": "Internal name yougaxl_livery_graffiti1_001. joaat(yougaxl_livery_graffiti1_001)==b7ad8316; in SaveFlow's shop livery list of yougaxl ('79 Youga XL); the same template <model>_livery_graffiti1_<N> labels shop words on 7 models. Source: run #1 liveries (run1 sib_same.json); r2_labels/t2.py model swap + numbers. Confidence: confirmed."
+  },
+  "bb2ca4c0": {
+    "name": "Stripe 1, no. 2",
+    "note": "Internal name moocher_livery_stripe1_002. joaat(moocher_livery_stripe1_002)==bb2ca4c0; in SaveFlow's shop livery list of moocher ('83 Moocher); listed as a cracked shop family in run #1 liveries/notes.md. Source: run #1 liveries (run1 sib_same.json); r2_labels/t2.py model swap + numbers. Confidence: likely."
+  },
+  "bc3b7165": {
+    "name": "Derby 1",
+    "note": "Internal name chino_livery_derby_01. joaat(chino_livery_derby_01)==bc3b7165; in SaveFlow's shop livery list of chino ('65 Chino); the same template <model>_livery_derby_<N> labels shop words on 9 models; run #1 crack (pattern chance 0.0001). Source: run #1 liveries (run1 hits1.tsv); r2_labels/t2.py model swap + numbers. Confidence: confirmed."
+  },
+  "c3f1a3aa": {
+    "name": "Derby 1",
+    "note": "Internal name impaler6_livery_derby_01. joaat(impaler6_livery_derby_01)==c3f1a3aa; in SaveFlow's shop livery list of impaler6 ('80 Impaler); the same template <model>_livery_derby_<N> labels shop words on 9 models; run #1 crack (pattern chance 0.0001). Source: run #1 liveries (run1 hits1.tsv); r2_labels/t2.py model swap + numbers. Confidence: confirmed."
+  },
+  "cb6c87eb": {
+    "name": "Graffiti 1, no. 1",
+    "note": "Internal name burrito_livery_graffiti1_001. joaat(burrito_livery_graffiti1_001)==cb6c87eb; in SaveFlow's shop livery list of burrito ('98 Burrito); the same template <model>_livery_graffiti1_<N> labels shop words on 7 models. Source: run #1 liveries (run1 sib_same.json); r2_labels/t2.py model swap + numbers. Confidence: confirmed."
+  },
+  "cc4f4705": {
+    "name": "Stripe 1, no. 3",
+    "note": "Internal name moocher_livery_stripe1_003. joaat(moocher_livery_stripe1_003)==cc4f4705; in SaveFlow's shop livery list of moocher ('83 Moocher); listed as a cracked shop family in run #1 liveries/notes.md. Source: run #1 liveries (run1 sib_same.json); r2_labels/t2.py model swap + numbers. Confidence: likely."
+  },
+  "ceabcb45": {
+    "name": "Derby 1",
+    "note": "Internal name stanier_livery_derby_01. joaat(stanier_livery_derby_01)==ceabcb45; in SaveFlow's shop livery list of stanier ('98 Stanier); the same template <model>_livery_derby_<N> labels shop words on 9 models; run #1 crack (pattern chance 0.0001). Source: run #1 liveries (run1 hits1.tsv); r2_labels/t2.py model swap + numbers. Confidence: confirmed."
+  },
+  "d0b7d390": {
+    "name": "Derby 1",
+    "note": "Internal name tulip_livery_derby_01. joaat(tulip_livery_derby_01)==d0b7d390; in SaveFlow's shop livery list of tulip ('72 Tulip); the same template <model>_livery_derby_<N> labels shop words on 9 models; run #1 crack (pattern chance 0.0007). Source: run #1 liveries (run1 hits1.tsv); r2_labels/t2.py model swap + numbers. Confidence: confirmed."
+  },
+  "dccdde2f": {
+    "name": "Derby 2",
+    "note": "Internal name woodland_livery_derby_02. joaat(woodland_livery_derby_02)==dccdde2f; in SaveFlow's shop livery list of woodland ('85 Woodland); the same template <model>_livery_derby_<N> labels shop words on 9 models; run #1 crack (pattern chance 0.0001). Source: run #1 liveries (run1 hits1.tsv); r2_labels/t2.py model swap + numbers. Confidence: confirmed."
+  },
+  "de207791": {
+    "name": "Brian",
+    "note": "Internal name caracara4x4_livery_brian. joaat(caracara4x4_livery_brian)==de207791; in SaveFlow's shop livery list of caracara4x4 (Caracara 4x4); run #1 crack (pattern chance 0.0002). Source: run #1 liveries (run1 hits1.tsv); r2_labels/t2.py model swap + numbers. Confidence: likely."
+  },
+  "e97c66b3": {
+    "name": "Graffiti 1, no. 2",
+    "note": "Internal name yougaxl_livery_graffiti1_002. joaat(yougaxl_livery_graffiti1_002)==e97c66b3; in SaveFlow's shop livery list of yougaxl ('79 Youga XL); the same template <model>_livery_graffiti1_<N> labels shop words on 7 models. Source: run #1 liveries (run1 sib_same.json); r2_labels/t2.py model swap + numbers. Confidence: confirmed."
+  },
+  "f6bf9be1": {
+    "name": "Stripe 1, no. 4",
+    "note": "Internal name moocher_livery_stripe1_004. joaat(moocher_livery_stripe1_004)==f6bf9be1; in SaveFlow's shop livery list of moocher ('83 Moocher); listed as a cracked shop family in run #1 liveries/notes.md. Source: run #1 liveries (run1 sib_same.json); r2_labels/t2.py model swap + numbers. Confidence: likely."
+  },
+  "fa8d71e3": {
+    "name": "Watson Bay",
+    "note": "Internal name caddy_watson_bay_livery. joaat(caddy_watson_bay_livery)==fa8d71e3; in SaveFlow's shop livery list of caddy (Caddy); run #1 crack (pattern chance 0.0006). Source: run #1 liveries (run1 hits1.tsv); r2_labels/t2.py model swap + numbers. Confidence: likely."
+  }
+}

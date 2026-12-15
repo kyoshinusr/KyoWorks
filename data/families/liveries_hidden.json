@@ -1,0 +1,1669 @@
+{
+ "format": "saveflow-family/1",
+ "id": "liveries_hidden",
+ "label": "Hidden liveries (in the game list, never sold)",
+ "order": 61,
+ "note": "Per model, the game's full livery list (studio-cars o, slot livery 805d8f10) minus every shop list (upstream + SaveFlow), LOOSE and families: 138 words on 32 models. None has a 3D piece (sticker-only); none was seen in the 133 corpus saves. Naming: <model>_livery_<style><n>_<NNN> (e.g. clarion_livery_racing2_001..010), <model>_livery_<name> (artists, derby_01), drawn ones <model>_<place>_livery (caddy_ocean_beach_livery). 36 unsold cracked (clarion 15, trailersmall 8, blade500 6, marshall 6, sandking_4dr 1) + 2 more used by game standouts. Ambulance 6678f25e/6e884a48 left out (already written by the police kit). A pick replaces the shop livery (also). Untested: found by research, not tried on a console yet.",
+ "about": "Overnight research run 2026-12-13 (build_out/overnight, topic liveries): see build_out/overnight/liveries/notes.md",
+ "kinds": [
+  {
+   "kind": "livery",
+   "label": "Livery (unsold, from the game list)",
+   "options": [
+    {
+     "w": "37f12b63",
+     "label": "Airgator livery 1 (unsold)",
+     "models": [
+      "airgator"
+     ],
+     "note": "in the game's own livery list of airgator (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "45bba213",
+     "label": "Airgator livery 2 (unsold)",
+     "models": [
+      "airgator"
+     ],
+     "note": "in the game's own livery list of airgator (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "59fcd4ca",
+     "label": "Airgator livery 3 (unsold)",
+     "models": [
+      "airgator"
+     ],
+     "note": "in the game's own livery list of airgator (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "71dfbad9",
+     "label": "Airgator livery 4 (unsold)",
+     "models": [
+      "airgator"
+     ],
+     "note": "in the game's own livery list of airgator (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "979c94b5",
+     "label": "Airgator livery 5 (unsold)",
+     "models": [
+      "airgator"
+     ],
+     "note": "in the game's own livery list of airgator (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "9bccec03",
+     "label": "Airgator livery 6 (unsold)",
+     "models": [
+      "airgator"
+     ],
+     "note": "in the game's own livery list of airgator (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "bc5a0c62",
+     "label": "Airgator livery 7 (unsold)",
+     "models": [
+      "airgator"
+     ],
+     "note": "in the game's own livery list of airgator (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "28bca11c",
+     "label": "Ambulance (ambulance) livery 1 (unsold)",
+     "models": [
+      "ambulance"
+     ],
+     "note": "in the game's own livery list of ambulance (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "303629a9",
+     "label": "Ambulance (ambulance) livery 2 (unsold)",
+     "models": [
+      "ambulance"
+     ],
+     "note": "in the game's own livery list of ambulance (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "d5c5bb77",
+     "label": "Ambulance (ambulance2) livery 1 (unsold)",
+     "models": [
+      "ambulance2"
+     ],
+     "note": "in the game's own livery list of ambulance2 (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "3718d3db",
+     "label": "'97 Benson livery 1 (unsold)",
+     "models": [
+      "benson"
+     ],
+     "note": "in the game's own livery list of benson (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "023d7f3a",
+     "label": "Blade500 500 livery racing 2 #1 (unsold)",
+     "models": [
+      "blade500"
+     ],
+     "internal": "blade500_livery_racing2_001",
+     "note": "in the game's own livery list of blade500 (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery; cracked: joaat(blade500_livery_racing2_001)=023d7f3a (numbered family blade500_livery_racing2) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "3d310f70",
+     "label": "Blade500 500 livery racing 1 #2 (unsold)",
+     "models": [
+      "blade500"
+     ],
+     "internal": "blade500_livery_racing1_002",
+     "note": "in the game's own livery list of blade500 (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery; cracked: joaat(blade500_livery_racing1_002)=3d310f70 (numbered family blade500_livery_racing1) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "697be805",
+     "label": "Blade500 500 livery racing 1 #3 (unsold)",
+     "models": [
+      "blade500"
+     ],
+     "internal": "blade500_livery_racing1_003",
+     "note": "in the game's own livery list of blade500 (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery; cracked: joaat(blade500_livery_racing1_003)=697be805 (numbered family blade500_livery_racing1) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "9dbe361d",
+     "label": "Blade500 500 livery racing 2 #3 (unsold)",
+     "models": [
+      "blade500"
+     ],
+     "internal": "blade500_livery_racing2_003",
+     "note": "in the game's own livery list of blade500 (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery; cracked: joaat(blade500_livery_racing2_003)=9dbe361d (numbered family blade500_livery_racing2) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "9f0fd32c",
+     "label": "Blade500 500 livery racing 1 #1 (unsold)",
+     "models": [
+      "blade500"
+     ],
+     "internal": "blade500_livery_racing1_001",
+     "note": "in the game's own livery list of blade500 (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery; cracked: joaat(blade500_livery_racing1_001)=9f0fd32c (numbered family blade500_livery_racing1) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "ec445348",
+     "label": "Blade500 500 livery racing 2 #2 (unsold)",
+     "models": [
+      "blade500"
+     ],
+     "internal": "blade500_livery_racing2_002",
+     "note": "in the game's own livery list of blade500 (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery; cracked: joaat(blade500_livery_racing2_002)=ec445348 (numbered family blade500_livery_racing2) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "2113ef2e",
+     "label": "Bombora livery 1 (unsold)",
+     "models": [
+      "bombora"
+     ],
+     "note": "in the game's own livery list of bombora (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "00a05a75",
+     "label": "Boxville livery 1 (unsold)",
+     "models": [
+      "boxville"
+     ],
+     "note": "in the game's own livery list of boxville (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "0c9be6cf",
+     "label": "Boxville livery 2 (unsold)",
+     "models": [
+      "boxville"
+     ],
+     "note": "in the game's own livery list of boxville (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "14d525d5",
+     "label": "Boxville livery 3 (unsold)",
+     "models": [
+      "boxville"
+     ],
+     "note": "in the game's own livery list of boxville (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "5104df40",
+     "label": "Boxville livery 4 (unsold)",
+     "models": [
+      "boxville"
+     ],
+     "note": "in the game's own livery list of boxville (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "72906a22",
+     "label": "Boxville livery 5 (unsold)",
+     "models": [
+      "boxville"
+     ],
+     "note": "in the game's own livery list of boxville (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "8a0e1369",
+     "label": "Boxville livery 6 (unsold)",
+     "models": [
+      "boxville"
+     ],
+     "note": "in the game's own livery list of boxville (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "8abad22c",
+     "label": "Boxville livery 7 (unsold)",
+     "models": [
+      "boxville"
+     ],
+     "note": "in the game's own livery list of boxville (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "8f41963f",
+     "label": "Boxville livery 8 (unsold)",
+     "models": [
+      "boxville"
+     ],
+     "note": "in the game's own livery list of boxville (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "92f538c8",
+     "label": "Boxville livery 9 (unsold)",
+     "models": [
+      "boxville"
+     ],
+     "note": "in the game's own livery list of boxville (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "9e2c15b5",
+     "label": "Boxville livery 10 (unsold)",
+     "models": [
+      "boxville"
+     ],
+     "note": "in the game's own livery list of boxville (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "acbf012f",
+     "label": "Boxville livery 11 (unsold)",
+     "models": [
+      "boxville"
+     ],
+     "note": "in the game's own livery list of boxville (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "d24cb4b0",
+     "label": "Boxville livery 12 (unsold)",
+     "models": [
+      "boxville"
+     ],
+     "note": "in the game's own livery list of boxville (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "dad3f947",
+     "label": "Boxville livery 13 (unsold)",
+     "models": [
+      "boxville"
+     ],
+     "note": "in the game's own livery list of boxville (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "dc1cc291",
+     "label": "Boxville livery 14 (unsold)",
+     "models": [
+      "boxville"
+     ],
+     "note": "in the game's own livery list of boxville (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "e4fbaa85",
+     "label": "Boxville livery 15 (unsold)",
+     "models": [
+      "boxville"
+     ],
+     "note": "in the game's own livery list of boxville (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "a32b3c3e",
+     "label": "'07 Buffalo livery 1 (unsold)",
+     "models": [
+      "buffalo"
+     ],
+     "note": "in the game's own livery list of buffalo (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "2527c2ff",
+     "label": "'19 Buffalo livery 1 (unsold)",
+     "models": [
+      "buffalo6"
+     ],
+     "note": "in the game's own livery list of buffalo6 (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "30c52288",
+     "label": "'19 Buffalo livery 2 (unsold)",
+     "models": [
+      "buffalo6"
+     ],
+     "note": "in the game's own livery list of buffalo6 (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "4fdc73de",
+     "label": "'19 Buffalo livery 3 (unsold)",
+     "models": [
+      "buffalo6"
+     ],
+     "note": "in the game's own livery list of buffalo6 (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "557c2706",
+     "label": "'19 Buffalo livery 4 (unsold)",
+     "models": [
+      "buffalo6"
+     ],
+     "note": "in the game's own livery list of buffalo6 (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "6e285d0c",
+     "label": "'19 Buffalo livery 5 (unsold)",
+     "models": [
+      "buffalo6"
+     ],
+     "note": "in the game's own livery list of buffalo6 (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "85f48b7a",
+     "label": "'19 Buffalo livery 6 (unsold)",
+     "models": [
+      "buffalo6"
+     ],
+     "note": "in the game's own livery list of buffalo6 (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "86524c1b",
+     "label": "'19 Buffalo livery 7 (unsold)",
+     "models": [
+      "buffalo6"
+     ],
+     "note": "in the game's own livery list of buffalo6 (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "ae650f2e",
+     "label": "'19 Buffalo livery 8 (unsold)",
+     "models": [
+      "buffalo6"
+     ],
+     "note": "in the game's own livery list of buffalo6 (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "bec3811b",
+     "label": "'19 Buffalo livery 9 (unsold)",
+     "models": [
+      "buffalo6"
+     ],
+     "note": "in the game's own livery list of buffalo6 (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "d66e41b3",
+     "label": "'19 Buffalo livery 10 (unsold)",
+     "models": [
+      "buffalo6"
+     ],
+     "note": "in the game's own livery list of buffalo6 (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "e1e23e69",
+     "label": "'19 Buffalo livery 11 (unsold)",
+     "models": [
+      "buffalo6"
+     ],
+     "note": "in the game's own livery list of buffalo6 (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "eaa90c21",
+     "label": "'19 Buffalo livery 12 (unsold)",
+     "models": [
+      "buffalo6"
+     ],
+     "note": "in the game's own livery list of buffalo6 (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "f022e753",
+     "label": "'19 Buffalo livery 13 (unsold)",
+     "models": [
+      "buffalo6"
+     ],
+     "note": "in the game's own livery list of buffalo6 (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "f6ccfc18",
+     "label": "'19 Buffalo livery 14 (unsold)",
+     "models": [
+      "buffalo6"
+     ],
+     "note": "in the game's own livery list of buffalo6 (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "0e6f49ec",
+     "label": "Caddy livery 1 (unsold)",
+     "models": [
+      "caddy"
+     ],
+     "note": "in the game's own livery list of caddy (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "12bc1edf",
+     "label": "Caddy livery 2 (unsold)",
+     "models": [
+      "caddy"
+     ],
+     "note": "in the game's own livery list of caddy (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "7018f507",
+     "label": "Caddy livery 3 (unsold)",
+     "models": [
+      "caddy"
+     ],
+     "note": "in the game's own livery list of caddy (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "72020f1d",
+     "label": "Caddy livery 4 (unsold)",
+     "models": [
+      "caddy"
+     ],
+     "note": "in the game's own livery list of caddy (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "9b4c7cd8",
+     "label": "Caddy livery 5 (unsold)",
+     "models": [
+      "caddy"
+     ],
+     "note": "in the game's own livery list of caddy (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "d0dc74e0",
+     "label": "Caddy livery from Swampy Sal's Caddy (unsold)",
+     "models": [
+      "caddy"
+     ],
+     "note": "in the game's own livery list of caddy (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery; the game's standout Swampy Sal's Caddy uses it (garagevariants STANDOUTS): written today only as part of that whole car Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "d240e77c",
+     "label": "Caddy livery from Cellerica Caddy (unsold)",
+     "models": [
+      "caddy"
+     ],
+     "note": "in the game's own livery list of caddy (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery; the game's standout Cellerica Caddy uses it (garagevariants STANDOUTS): written today only as part of that whole car Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "fe357cd0",
+     "label": "Caddy livery 8 (unsold)",
+     "models": [
+      "caddy"
+     ],
+     "note": "in the game's own livery list of caddy (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "093f7523",
+     "label": "Clarion livery racing 2 #9 (unsold)",
+     "models": [
+      "clarion"
+     ],
+     "internal": "clarion_livery_racing2_009",
+     "note": "in the game's own livery list of clarion (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery; cracked: joaat(clarion_livery_racing2_009)=093f7523 (numbered family clarion_livery_racing2) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "21b6665b",
+     "label": "Clarion livery racing 1 #5 (unsold)",
+     "models": [
+      "clarion"
+     ],
+     "internal": "clarion_livery_racing1_005",
+     "note": "in the game's own livery list of clarion (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery; cracked: joaat(clarion_livery_racing1_005)=21b6665b (numbered family clarion_livery_racing1) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "515f81fe",
+     "label": "Clarion livery racing 2 #10 (unsold)",
+     "models": [
+      "clarion"
+     ],
+     "internal": "clarion_livery_racing2_010",
+     "note": "in the game's own livery list of clarion (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery; cracked: joaat(clarion_livery_racing2_010)=515f81fe (numbered family clarion_livery_racing2) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "7aa157f1",
+     "label": "Clarion livery racing 2 #3 (unsold)",
+     "models": [
+      "clarion"
+     ],
+     "internal": "clarion_livery_racing2_003",
+     "note": "in the game's own livery list of clarion (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery; cracked: joaat(clarion_livery_racing2_003)=7aa157f1 (numbered family clarion_livery_racing2) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "908003a6",
+     "label": "Clarion livery racing 2 #8 (unsold)",
+     "models": [
+      "clarion"
+     ],
+     "internal": "clarion_livery_racing2_008",
+     "note": "in the game's own livery list of clarion (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery; cracked: joaat(clarion_livery_racing2_008)=908003a6 (numbered family clarion_livery_racing2) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "93ca8a43",
+     "label": "Clarion livery racing 2 #4 (unsold)",
+     "models": [
+      "clarion"
+     ],
+     "internal": "clarion_livery_racing2_004",
+     "note": "in the game's own livery list of clarion (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery; cracked: joaat(clarion_livery_racing2_004)=93ca8a43 (numbered family clarion_livery_racing2) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "a4c22c2a",
+     "label": "Clarion livery racing 2 #7 (unsold)",
+     "models": [
+      "clarion"
+     ],
+     "internal": "clarion_livery_racing2_007",
+     "note": "in the game's own livery list of clarion (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery; cracked: joaat(clarion_livery_racing2_007)=a4c22c2a (numbered family clarion_livery_racing2) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "b07b43a4",
+     "label": "Clarion livery racing 2 #2 (unsold)",
+     "models": [
+      "clarion"
+     ],
+     "internal": "clarion_livery_racing2_002",
+     "note": "in the game's own livery list of clarion (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery; cracked: joaat(clarion_livery_racing2_002)=b07b43a4 (numbered family clarion_livery_racing2) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "bad09891",
+     "label": "Clarion livery racing 1 #1 (unsold)",
+     "models": [
+      "clarion"
+     ],
+     "internal": "clarion_livery_racing1_001",
+     "note": "in the game's own livery list of clarion (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery; cracked: joaat(clarion_livery_racing1_001)=bad09891 (numbered family clarion_livery_racing1) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "bc1adadb",
+     "label": "Clarion livery racing 2 #6 (unsold)",
+     "models": [
+      "clarion"
+     ],
+     "internal": "clarion_livery_racing2_006",
+     "note": "in the game's own livery list of clarion (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery; cracked: joaat(clarion_livery_racing2_006)=bc1adadb (numbered family clarion_livery_racing2) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "c257e755",
+     "label": "Clarion livery racing 2 #5 (unsold)",
+     "models": [
+      "clarion"
+     ],
+     "internal": "clarion_livery_racing2_005",
+     "note": "in the game's own livery list of clarion (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery; cracked: joaat(clarion_livery_racing2_005)=c257e755 (numbered family clarion_livery_racing2) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "c5d56e58",
+     "label": "Clarion livery racing 2 #1 (unsold)",
+     "models": [
+      "clarion"
+     ],
+     "internal": "clarion_livery_racing2_001",
+     "note": "in the game's own livery list of clarion (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery; cracked: joaat(clarion_livery_racing2_001)=c5d56e58 (numbered family clarion_livery_racing2) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "d7f7d2df",
+     "label": "Clarion livery racing 1 #3 (unsold)",
+     "models": [
+      "clarion"
+     ],
+     "internal": "clarion_livery_racing1_003",
+     "note": "in the game's own livery list of clarion (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery; cracked: joaat(clarion_livery_racing1_003)=d7f7d2df (numbered family clarion_livery_racing1) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "e912f515",
+     "label": "Clarion livery racing 1 #2 (unsold)",
+     "models": [
+      "clarion"
+     ],
+     "internal": "clarion_livery_racing1_002",
+     "note": "in the game's own livery list of clarion (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery; cracked: joaat(clarion_livery_racing1_002)=e912f515 (numbered family clarion_livery_racing1) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "f3f70add",
+     "label": "Clarion livery racing 1 #4 (unsold)",
+     "models": [
+      "clarion"
+     ],
+     "internal": "clarion_livery_racing1_004",
+     "note": "in the game's own livery list of clarion (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery; cracked: joaat(clarion_livery_racing1_004)=f3f70add (numbered family clarion_livery_racing1) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "2e9a472c",
+     "label": "Guardian TX2 livery 1 (unsold)",
+     "models": [
+      "guardiantx2"
+     ],
+     "note": "in the game's own livery list of guardiantx2 (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "71fc2a6e",
+     "label": "Guardian TX2 livery 2 (unsold)",
+     "models": [
+      "guardiantx2"
+     ],
+     "note": "in the game's own livery list of guardiantx2 (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "7bc80511",
+     "label": "Guardian TX2 livery 3 (unsold)",
+     "models": [
+      "guardiantx2"
+     ],
+     "note": "in the game's own livery list of guardiantx2 (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "e72fdd7d",
+     "label": "Guardian TX2 livery 4 (unsold)",
+     "models": [
+      "guardiantx2"
+     ],
+     "note": "in the game's own livery list of guardiantx2 (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "0ee865bf",
+     "label": "Hauler livery 1 (unsold)",
+     "models": [
+      "hauler"
+     ],
+     "note": "in the game's own livery list of hauler (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "9d6b16dd",
+     "label": "Hauler livery 2 (unsold)",
+     "models": [
+      "hauler"
+     ],
+     "note": "in the game's own livery list of hauler (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "32985942",
+     "label": "Jubilee livery 1 (unsold)",
+     "models": [
+      "jubilee"
+     ],
+     "note": "in the game's own livery list of jubilee (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "b79b812d",
+     "label": "Jubilee livery 2 (unsold)",
+     "models": [
+      "jubilee",
+      "windsor2"
+     ],
+     "note": "in the game's own livery list of jubilee, windsor2 (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery; listed by 2 models: jubilee, windsor2 Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "1d5f6940",
+     "label": "Marshall livery flag 1 #1 (unsold)",
+     "models": [
+      "marshall"
+     ],
+     "internal": "marshall_livery_flag1_001",
+     "note": "in the game's own livery list of marshall (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery; cracked: joaat(marshall_livery_flag1_001)=1d5f6940 (numbered family marshall_livery_flag1) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "58fe9a31",
+     "label": "Marshall livery race 1 #2 (unsold)",
+     "models": [
+      "marshall"
+     ],
+     "internal": "marshall_livery_race1_002",
+     "note": "in the game's own livery list of marshall (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery; cracked: joaat(marshall_livery_race1_002)=58fe9a31 (numbered family marshall_livery_race1) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "6b453ebe",
+     "label": "Marshall livery race 1 #1 (unsold)",
+     "models": [
+      "marshall"
+     ],
+     "internal": "marshall_livery_race1_001",
+     "note": "in the game's own livery list of marshall (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery; cracked: joaat(marshall_livery_race1_001)=6b453ebe (numbered family marshall_livery_race1) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "b595d35e",
+     "label": "Marshall livery race 1 #4 (unsold)",
+     "models": [
+      "marshall"
+     ],
+     "internal": "marshall_livery_race1_004",
+     "note": "in the game's own livery list of marshall (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery; cracked: joaat(marshall_livery_race1_004)=b595d35e (numbered family marshall_livery_race1) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "c7d177d5",
+     "label": "Marshall livery race 1 #3 (unsold)",
+     "models": [
+      "marshall"
+     ],
+     "internal": "marshall_livery_race1_003",
+     "note": "in the game's own livery list of marshall (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery; cracked: joaat(marshall_livery_race1_003)=c7d177d5 (numbered family marshall_livery_race1) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "c9b338df",
+     "label": "Marshall livery battlescared #1 (unsold)",
+     "models": [
+      "marshall"
+     ],
+     "internal": "marshall_livery_battlescared_001",
+     "note": "in the game's own livery list of marshall (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery; cracked: joaat(marshall_livery_battlescared_001)=c9b338df (numbered family marshall_livery_battlescared) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "8709b0ee",
+     "label": "MB2-10 livery 1 (unsold)",
+     "models": [
+      "mb210"
+     ],
+     "note": "in the game's own livery list of mb210 (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "2977b8eb",
+     "label": "Sojourn livery 1 (unsold)",
+     "models": [
+      "minivan"
+     ],
+     "note": "in the game's own livery list of minivan (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "732cf964",
+     "label": "Sojourn livery 2 (unsold)",
+     "models": [
+      "minivan"
+     ],
+     "note": "in the game's own livery list of minivan (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "a2aecc01",
+     "label": "Sojourn livery 3 (unsold)",
+     "models": [
+      "minivan"
+     ],
+     "note": "in the game's own livery list of minivan (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "728a34a3",
+     "label": "Mule livery 1 (unsold)",
+     "models": [
+      "mule"
+     ],
+     "note": "in the game's own livery list of mule (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "18c1ea31",
+     "label": "'81 Phantom Custom livery 1 (unsold)",
+     "models": [
+      "phantom3"
+     ],
+     "note": "in the game's own livery list of phantom3 (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "0878ca7e",
+     "label": "rentalbus livery 1 (unsold)",
+     "models": [
+      "rentalbus"
+     ],
+     "note": "in the game's own livery list of rentalbus (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "127bdf11",
+     "label": "rentalbus livery 2 (unsold)",
+     "models": [
+      "rentalbus"
+     ],
+     "note": "in the game's own livery list of rentalbus (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "1615413d",
+     "label": "rentalbus livery 3 (unsold)",
+     "models": [
+      "rentalbus"
+     ],
+     "note": "in the game's own livery list of rentalbus (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "3c5d4a44",
+     "label": "rentalbus livery 4 (unsold)",
+     "models": [
+      "rentalbus"
+     ],
+     "note": "in the game's own livery list of rentalbus (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "6dfc2fa4",
+     "label": "rentalbus livery 5 (unsold)",
+     "models": [
+      "rentalbus"
+     ],
+     "note": "in the game's own livery list of rentalbus (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "985082be",
+     "label": "rentalbus livery 6 (unsold)",
+     "models": [
+      "rentalbus"
+     ],
+     "note": "in the game's own livery list of rentalbus (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "b3f04cbf",
+     "label": "rentalbus livery 7 (unsold)",
+     "models": [
+      "rentalbus"
+     ],
+     "note": "in the game's own livery list of rentalbus (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "fc9d462a",
+     "label": "rentalbus livery 8 (unsold)",
+     "models": [
+      "rentalbus"
+     ],
+     "note": "in the game's own livery list of rentalbus (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "d3afbddb",
+     "label": "Sandking XL livery audacity (unsold)",
+     "models": [
+      "sandking_4dr"
+     ],
+     "internal": "sandking_4dr_livery_audacity",
+     "note": "in the game's own livery list of sandking_4dr (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery; cracked: joaat(sandking_4dr_livery_audacity)=d3afbddb; the game's standout AudaCity Sandking uses it (garagevariants STANDOUTS): written today only as part of that whole car Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "030054bf",
+     "label": "Sea Enchantress livery 1 (unsold)",
+     "models": [
+      "seaenchantress"
+     ],
+     "note": "in the game's own livery list of seaenchantress (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "08c0831c",
+     "label": "Seashark livery 1 (unsold)",
+     "models": [
+      "seashark"
+     ],
+     "note": "in the game's own livery list of seashark (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "2dfb9043",
+     "label": "Seashark livery 2 (unsold)",
+     "models": [
+      "seashark"
+     ],
+     "note": "in the game's own livery list of seashark (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "54cc2bb2",
+     "label": "Seashark livery 3 (unsold)",
+     "models": [
+      "seashark"
+     ],
+     "note": "in the game's own livery list of seashark (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "59d3b366",
+     "label": "Seashark livery 4 (unsold)",
+     "models": [
+      "seashark"
+     ],
+     "note": "in the game's own livery list of seashark (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "79c8db29",
+     "label": "Seashark livery 5 (unsold)",
+     "models": [
+      "seashark"
+     ],
+     "note": "in the game's own livery list of seashark (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "827d55f0",
+     "label": "Seashark livery 6 (unsold)",
+     "models": [
+      "seashark"
+     ],
+     "note": "in the game's own livery list of seashark (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "96b5181d",
+     "label": "Seashark livery 7 (unsold)",
+     "models": [
+      "seashark"
+     ],
+     "note": "in the game's own livery list of seashark (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "9b68376d",
+     "label": "Seashark livery 8 (unsold)",
+     "models": [
+      "seashark"
+     ],
+     "note": "in the game's own livery list of seashark (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "b3fac66b",
+     "label": "Seashark livery 9 (unsold)",
+     "models": [
+      "seashark"
+     ],
+     "note": "in the game's own livery list of seashark (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "bfe65638",
+     "label": "Seashark livery 10 (unsold)",
+     "models": [
+      "seashark"
+     ],
+     "note": "in the game's own livery list of seashark (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "f81435c8",
+     "label": "Seashark livery 11 (unsold)",
+     "models": [
+      "seashark"
+     ],
+     "note": "in the game's own livery list of seashark (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "01079ca8",
+     "label": "Shuttle livery 1 (unsold)",
+     "models": [
+      "shuttle"
+     ],
+     "note": "in the game's own livery list of shuttle (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "0cc910bc",
+     "label": "Shuttle livery 2 (unsold)",
+     "models": [
+      "shuttle"
+     ],
+     "note": "in the game's own livery list of shuttle (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "20d3a7d2",
+     "label": "Shuttle livery 3 (unsold)",
+     "models": [
+      "shuttle"
+     ],
+     "note": "in the game's own livery list of shuttle (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "24109669",
+     "label": "Shuttle livery 4 (unsold)",
+     "models": [
+      "shuttle"
+     ],
+     "note": "in the game's own livery list of shuttle (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "571974d5",
+     "label": "Shuttle livery 5 (unsold)",
+     "models": [
+      "shuttle"
+     ],
+     "note": "in the game's own livery list of shuttle (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "58c939ba",
+     "label": "Shuttle livery 6 (unsold)",
+     "models": [
+      "shuttle"
+     ],
+     "note": "in the game's own livery list of shuttle (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "781ce773",
+     "label": "Shuttle livery 7 (unsold)",
+     "models": [
+      "shuttle"
+     ],
+     "note": "in the game's own livery list of shuttle (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "b2d676bf",
+     "label": "Shuttle livery 8 (unsold)",
+     "models": [
+      "shuttle"
+     ],
+     "note": "in the game's own livery list of shuttle (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "d52e0ecf",
+     "label": "Shuttle livery 9 (unsold)",
+     "models": [
+      "shuttle"
+     ],
+     "note": "in the game's own livery list of shuttle (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "d53fc504",
+     "label": "Shuttle livery 10 (unsold)",
+     "models": [
+      "shuttle"
+     ],
+     "note": "in the game's own livery list of shuttle (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "07a9cb44",
+     "label": "L20S livery 1 (unsold)",
+     "models": [
+      "skivvy"
+     ],
+     "note": "in the game's own livery list of skivvy (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "9b6c08a2",
+     "label": "L20S livery 2 (unsold)",
+     "models": [
+      "skivvy"
+     ],
+     "note": "in the game's own livery list of skivvy (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "fc829ed3",
+     "label": "700 GT livery 1 (unsold)",
+     "models": [
+      "speeder700gt"
+     ],
+     "note": "in the game's own livery list of speeder700gt (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "90ca8338",
+     "label": "Spritz livery 1 (unsold)",
+     "models": [
+      "spritz"
+     ],
+     "note": "in the game's own livery list of spritz (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "cbaf56ea",
+     "label": "D7700 livery 1 (unsold)",
+     "models": [
+      "tiptruck"
+     ],
+     "note": "in the game's own livery list of tiptruck (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "ecfd0e65",
+     "label": "'80 Yankee livery 1 (unsold)",
+     "models": [
+      "towtruck"
+     ],
+     "note": "in the game's own livery list of towtruck (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "f4d5bf07",
+     "label": "'80 Yankee livery 2 (unsold)",
+     "models": [
+      "towtruck"
+     ],
+     "note": "in the game's own livery list of towtruck (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "5f2e6e9a",
+     "label": "Trailer (trailerbox) livery 1 (unsold)",
+     "models": [
+      "trailerbox"
+     ],
+     "note": "in the game's own livery list of trailerbox (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "5065d392",
+     "label": "trailersmall livery population 1 #3 (unsold) (likely name)",
+     "models": [
+      "trailersmall"
+     ],
+     "internal": "trailersmall_livery_population1_003",
+     "note": "Run #2 integrity check: name downgraded to likely (ONE sibling run: stem \"trailersmall_livery_population1_00\" (joaat prefix state c0aba820, 4 members) is the only evidence for the text \"population1_00\"; no slot/item/hash-DB witness in another joaat context. Stem cracked ). in the game's own livery list of trailersmall (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery; cracked: joaat(trailersmall_livery_population1_003)=5065d392 (numbered family trailersmall_livery_population1) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "6348f958",
+     "label": "trailersmall livery population 1 #4 (unsold) (likely name)",
+     "models": [
+      "trailersmall"
+     ],
+     "internal": "trailersmall_livery_population1_004",
+     "note": "Run #2 integrity check: name downgraded to likely (ONE sibling run: stem \"trailersmall_livery_population1_00\" (joaat prefix state c0aba820, 4 members) is the only evidence for the text \"population1_00\"; no slot/item/hash-DB witness in another joaat context. Stem cracked ). in the game's own livery list of trailersmall (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery; cracked: joaat(trailersmall_livery_population1_004)=6348f958 (numbered family trailersmall_livery_population1) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "7adb9128",
+     "label": "trailersmall livery population 2 #2 (unsold) (likely name)",
+     "models": [
+      "trailersmall"
+     ],
+     "internal": "trailersmall_livery_population2_002",
+     "note": "Run #2 integrity check: name downgraded to likely (ONE sibling run: stem \"trailersmall_livery_population2_00\" (joaat prefix state b035d4b6, 4 members) is the only evidence for the text \"population2_00\"; no slot/item/hash-DB witness in another joaat context. Stem cracked ). in the game's own livery list of trailersmall (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery; cracked: joaat(trailersmall_livery_population2_002)=7adb9128 (numbered family trailersmall_livery_population2) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "7e4eafd7",
+     "label": "trailersmall livery population 1 #2 (unsold) (likely name)",
+     "models": [
+      "trailersmall"
+     ],
+     "internal": "trailersmall_livery_population1_002",
+     "note": "Run #2 integrity check: name downgraded to likely (ONE sibling run: stem \"trailersmall_livery_population1_00\" (joaat prefix state c0aba820, 4 members) is the only evidence for the text \"population1_00\"; no slot/item/hash-DB witness in another joaat context. Stem cracked ). in the game's own livery list of trailersmall (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery; cracked: joaat(trailersmall_livery_population1_002)=7e4eafd7 (numbered family trailersmall_livery_population1) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "8c85347b",
+     "label": "trailersmall livery population 2 #1 (unsold) (likely name)",
+     "models": [
+      "trailersmall"
+     ],
+     "internal": "trailersmall_livery_population2_001",
+     "note": "Run #2 integrity check: name downgraded to likely (ONE sibling run: stem \"trailersmall_livery_population2_00\" (joaat prefix state b035d4b6, 4 members) is the only evidence for the text \"population2_00\"; no slot/item/hash-DB witness in another joaat context. Stem cracked ). in the game's own livery list of trailersmall (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery; cracked: joaat(trailersmall_livery_population2_001)=8c85347b (numbered family trailersmall_livery_population2) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "b9cd0f12",
+     "label": "trailersmall livery population 2 #3 (unsold) (likely name)",
+     "models": [
+      "trailersmall"
+     ],
+     "internal": "trailersmall_livery_population2_003",
+     "note": "Run #2 integrity check: name downgraded to likely (ONE sibling run: stem \"trailersmall_livery_population2_00\" (joaat prefix state b035d4b6, 4 members) is the only evidence for the text \"population2_00\"; no slot/item/hash-DB witness in another joaat context. Stem cracked ). in the game's own livery list of trailersmall (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery; cracked: joaat(trailersmall_livery_population2_003)=b9cd0f12 (numbered family trailersmall_livery_population2) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "e816eba5",
+     "label": "trailersmall livery population 2 #4 (unsold) (likely name)",
+     "models": [
+      "trailersmall"
+     ],
+     "internal": "trailersmall_livery_population2_004",
+     "note": "Run #2 integrity check: name downgraded to likely (ONE sibling run: stem \"trailersmall_livery_population2_00\" (joaat prefix state b035d4b6, 4 members) is the only evidence for the text \"population2_00\"; no slot/item/hash-DB witness in another joaat context. Stem cracked ). in the game's own livery list of trailersmall (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery; cracked: joaat(trailersmall_livery_population2_004)=e816eba5 (numbered family trailersmall_livery_population2) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "ee198efb",
+     "label": "trailersmall livery population 1 #1 (unsold) (likely name)",
+     "models": [
+      "trailersmall"
+     ],
+     "internal": "trailersmall_livery_population1_001",
+     "note": "Run #2 integrity check: name downgraded to likely (ONE sibling run: stem \"trailersmall_livery_population1_00\" (joaat prefix state c0aba820, 4 members) is the only evidence for the text \"population1_00\"; no slot/item/hash-DB witness in another joaat context. Stem cracked ). in the game's own livery list of trailersmall (studio-cars o), not in any shop list/LOOSE/families; no 3D piece (studio n): a sticker-only livery; cracked: joaat(trailersmall_livery_population1_001)=ee198efb (numbered family trailersmall_livery_population1) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "2f0b32aa",
+     "label": "Rebel livery Derby 02",
+     "models": [
+      "rebel"
+     ],
+     "internal": "rebel_livery_derby_02",
+     "note": "joaat(rebel_livery_derby_02)==2f0b32aa; in no model's option list; in game records: STANDOUTS. In NO option list (cut from the model's list) but written by the game in a standout/configuration; named by a model-swap phrase crack (j1: <model>_ + every phrase of every known vehicle name). r2_carangles. Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "3644d399",
+     "label": "Impaler5 livery Derby 001",
+     "models": [
+      "impaler5"
+     ],
+     "internal": "impaler5_livery_derby_001",
+     "note": "joaat(impaler5_livery_derby_001)==3644d399; in no model's option list; in game records: LOOKS,STOCK. In NO option list (cut from the model's list) but written by the game in a standout/configuration; named by a model-swap phrase crack (j1: <model>_ + every phrase of every known vehicle name). r2_carangles. Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "80e6565f",
+     "label": "Rebel livery Derby 01",
+     "models": [
+      "rebel"
+     ],
+     "internal": "rebel_livery_derby_01",
+     "note": "joaat(rebel_livery_derby_01)==80e6565f; in no model's option list; in game records: STANDOUTS. In NO option list (cut from the model's list) but written by the game in a standout/configuration; named by a model-swap phrase crack (j1: <model>_ + every phrase of every known vehicle name). r2_carangles. Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "8899db0a",
+     "label": "Grouse livery Derby 01",
+     "models": [
+      "grouse"
+     ],
+     "internal": "grouse_livery_derby_01",
+     "note": "joaat(grouse_livery_derby_01)==8899db0a; in no model's option list; in game records: STANDOUTS. In NO option list (cut from the model's list) but written by the game in a standout/configuration; named by a model-swap phrase crack (j1: <model>_ + every phrase of every known vehicle name). r2_carangles. Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "91e354b0",
+     "label": "Vamos livery Derby 02",
+     "models": [
+      "vamos"
+     ],
+     "internal": "vamos_livery_derby_02",
+     "note": "joaat(vamos_livery_derby_02)==91e354b0; in no model's option list; in game records: STOCK. In NO option list (cut from the model's list) but written by the game in a standout/configuration; named by a model-swap phrase crack (j1: <model>_ + every phrase of every known vehicle name). r2_carangles. Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "96dff796",
+     "label": "Grouse livery Derby 02",
+     "models": [
+      "grouse"
+     ],
+     "internal": "grouse_livery_derby_02",
+     "note": "joaat(grouse_livery_derby_02)==96dff796; in no model's option list; in game records: STANDOUTS. In NO option list (cut from the model's list) but written by the game in a standout/configuration; named by a model-swap phrase crack (j1: <model>_ + every phrase of every known vehicle name). r2_carangles. Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "ea341842",
+     "label": "Yougaxl livery Retro2 001",
+     "models": [
+      "yougaxl"
+     ],
+     "internal": "yougaxl_livery_retro2_001",
+     "note": "joaat(yougaxl_livery_retro2_001)==ea341842; in no model's option list; in game records: STANDOUTS. In NO option list (cut from the model's list) but written by the game in a standout/configuration; named by a model-swap phrase crack (j1: <model>_ + every phrase of every known vehicle name). r2_carangles. Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "fcfa5a35",
+     "label": "Walton livery Derby 03",
+     "models": [
+      "walton"
+     ],
+     "internal": "walton_livery_derby_03",
+     "note": "joaat(walton_livery_derby_03)==fcfa5a35; in no model's option list; in game records: STANDOUTS. In NO option list (cut from the model's list) but written by the game in a standout/configuration; named by a model-swap phrase crack (j1: <model>_ + every phrase of every known vehicle name). r2_carangles. Confidence: confirmed.",
+     "tested": false
+    }
+   ],
+   "only": "models",
+   "also": [
+    "0116ba2f",
+    "0293da47",
+    "034a08e1",
+    "034d282c",
+    "05382e76",
+    "05945925",
+    "0642d656",
+    "068ed3b8",
+    "07c322e8",
+    "08fd33b2",
+    "09c07dc0",
+    "0aac05d7",
+    "0f7dd2b7",
+    "0fee89e0",
+    "0ffd1989",
+    "10303a12",
+    "111e5553",
+    "11da3ce8",
+    "1266302b",
+    "12a17cd5",
+    "144c553b",
+    "1603a838",
+    "1784d882",
+    "191bdeb3",
+    "19a03d30",
+    "1ab4fda5",
+    "1ac5a47a",
+    "1c8dd41e",
+    "1ca1705c",
+    "1cc20c88",
+    "1de9085b",
+    "1e2941d6",
+    "1f79692b",
+    "1f87bff0",
+    "200f293c",
+    "208c191e",
+    "20e9a672",
+    "2113ef08",
+    "22421b51",
+    "225dc134",
+    "2345c806",
+    "241e0147",
+    "24bf5b3f",
+    "252eb1fb",
+    "26d9d2f0",
+    "2733539c",
+    "28974e68",
+    "28c72879",
+    "29813464",
+    "298df6d7",
+    "2a4c5ae7",
+    "2c6a0f08",
+    "2d07bdda",
+    "2d2828aa",
+    "2dc45f67",
+    "3027809a",
+    "30ee443f",
+    "30f23043",
+    "3170b49e",
+    "33497565",
+    "33f0ae6f",
+    "344fece6",
+    "354aef00",
+    "36e6097a",
+    "38262dab",
+    "38a6ab21",
+    "398713e9",
+    "39ce708f",
+    "3c27d140",
+    "3d16a477",
+    "3d1f917e",
+    "3db3b6ea",
+    "3dbeff50",
+    "3e54365d",
+    "42241dda",
+    "42884d56",
+    "4293afe3",
+    "43ca30c8",
+    "45b1fea7",
+    "46400105",
+    "466b7a0a",
+    "47bdd61c",
+    "487c18a8",
+    "48dd95f1",
+    "4a40f537",
+    "4b1cd416",
+    "4b9941d8",
+    "4bd18afb",
+    "4bd67e25",
+    "4d77d84e",
+    "4ed49747",
+    "4efe415b",
+    "4f42805e",
+    "4f80cb9c",
+    "5276a67b",
+    "53443b69",
+    "535b8d00",
+    "537cf1bc",
+    "53b517c2",
+    "53bc8121",
+    "570fd895",
+    "58e3fe62",
+    "5a10a3b1",
+    "5ae3088f",
+    "5b753bf1",
+    "5c1cee7c",
+    "5c30ba9b",
+    "5c6b6b1f",
+    "5ca5f94b",
+    "5cfebc5c",
+    "5d34513f",
+    "5e3e4866",
+    "5f65b83a",
+    "604c49ae",
+    "61367b21",
+    "616f2db8",
+    "628dae3e",
+    "62a15691",
+    "6306fe7e",
+    "63a857bf",
+    "6721304b",
+    "67255491",
+    "684286d8",
+    "6b39d650",
+    "6c24ee6f",
+    "6ea93cd4",
+    "6f4791b0",
+    "70df79ef",
+    "71036ecb",
+    "72f65c0d",
+    "7465b8cb",
+    "74dcb5f0",
+    "74fe420d",
+    "75376630",
+    "75ebaa46",
+    "7640cbc7",
+    "7783ed69",
+    "7d7eed90",
+    "7e054eab",
+    "7ebe88d0",
+    "7ef247e6",
+    "7f294bb1",
+    "7f9e152c",
+    "80c5193f",
+    "817562c3",
+    "82164a95",
+    "822c3d1b",
+    "84ac7605",
+    "84d54854",
+    "851c588f",
+    "877e589a",
+    "888559ca",
+    "88ae7ddc",
+    "89f86c7b",
+    "8a2d0207",
+    "8cde38cc",
+    "8e815394",
+    "92dc0218",
+    "95f783da",
+    "9608915f",
+    "96a28287",
+    "98189dd0",
+    "98bd158c",
+    "99977af9",
+    "99b774ca",
+    "9adc349e",
+    "9b024e59",
+    "9b9d0b26",
+    "9c286e5f",
+    "9c6f2253",
+    "9c84288b",
+    "9c95cc18",
+    "9cbcef31",
+    "9cfdfa1e",
+    "9db3ba1e",
+    "9f104377",
+    "9f72f32c",
+    "9fc74191",
+    "a10deca0",
+    "a1b5cfa3",
+    "a211915d",
+    "a253dd17",
+    "a433d7e1",
+    "a519be77",
+    "a51c13d5",
+    "a5ac72c4",
+    "a8a073dc",
+    "a9bbbb9e",
+    "a9d67550",
+    "aa9dee8c",
+    "aba1cd36",
+    "ace0a9b1",
+    "aec9f4f3",
+    "aee7d1e9",
+    "af74c9be",
+    "b01091b7",
+    "b0d831ba",
+    "b29919cc",
+    "b3a07557",
+    "b3fd8fe1",
+    "b4df72bd",
+    "b507a2bc",
+    "b57503d2",
+    "b71e3cbe",
+    "b810667b",
+    "ba1e8c48",
+    "ba7bd806",
+    "bbad452b",
+    "bd03c219",
+    "be03f2c5",
+    "c078dbd7",
+    "c14591b8",
+    "c2f5c6f5",
+    "c36d960b",
+    "c3de332a",
+    "c425b6b4",
+    "c42ccaa2",
+    "c618ea10",
+    "c6e2eff7",
+    "c6e9eb97",
+    "c7dcff83",
+    "c8a4fe07",
+    "c8af0c43",
+    "ca448846",
+    "cc0a0cdf",
+    "cc29ba66",
+    "ccc8d1b6",
+    "cd0e52cb",
+    "cdcff778",
+    "cf6313fd",
+    "cf9815d3",
+    "cfc3df0a",
+    "d0bb6921",
+    "d137fd21",
+    "d2085e1b",
+    "d295100f",
+    "d6088dfb",
+    "d6b2f00a",
+    "d6d8594e",
+    "d858e544",
+    "d8832f30",
+    "d917e4c1",
+    "dafc6df9",
+    "db9d181e",
+    "dd60d83c",
+    "dd652e40",
+    "dd8e6d61",
+    "dde2876e",
+    "de6db583",
+    "df8f4eb5",
+    "e018d4f2",
+    "e27b2113",
+    "e3969fa4",
+    "e3dcb5ae",
+    "e5ff1fed",
+    "e6be8354",
+    "e73c75fe",
+    "e803b711",
+    "e8631087",
+    "e87d4ee5",
+    "e8b3eed0",
+    "e94e2194",
+    "e9e5f185",
+    "ebb3bf4f",
+    "ec5d43fb",
+    "edfec488",
+    "eed1d3c7",
+    "f033f4dd",
+    "f1baf8ec",
+    "f1ce4cdb",
+    "f20131b2",
+    "f2ab3402",
+    "f2b8a654",
+    "f2d66e63",
+    "f3995a3f",
+    "f4239658",
+    "f5ddbc36",
+    "f6a77b73",
+    "fa3db2d1",
+    "fa43a27f",
+    "fa8d71e3",
+    "fb25f3a8",
+    "fbc29903",
+    "fbd182e8",
+    "fc6a7e38",
+    "fcd6dc6d",
+    "fde3e5ac",
+    "fdf4b348",
+    "fef2565e",
+    "ff12bff8"
+   ]
+  }
+ ],
+ "presets": []
+}

@@ -1,0 +1,2122 @@
+{
+ "format": "saveflow-family/1",
+ "id": "materials",
+ "label": "Materials (per part)",
+ "order": 50,
+ "show": "has",
+ "note": "Per-part finishes that are not shop slots (cmn_respray_*): materials and fixed colours, not free paint colours. \"On no model\" finishes exist only in the game’s car data. A pick swaps the finish word, forced. Bumpers, bonnet, mirrors, trim 1, roof, spoiler, bedliner, exhaust tips, stitching and calipers are shop slots: use the mod editor. Experimental: not tested on a console.",
+ "about": "Names cracked with tools/gpu_crack on 2026-12-12 and joaat-checked (shop items also checked against their vehiclemod_ item); models from upstream Save Garage 1.59 studio data and engine/garagemods.py.",
+ "kinds": [
+  {
+   "kind": "ext_arch_covers",
+   "label": "Arch covers",
+   "options": [
+    {
+     "w": "2e06ffd7",
+     "label": "Black plastic",
+     "models": [
+      "bison1800",
+      "yosemite1500"
+     ],
+     "internal": "cmn_respray_ext_arch_covers_plastic_black"
+    },
+    {
+     "w": "b9c2c0a1",
+     "label": "Carbon, gloss (on no model)",
+     "internal": "cmn_respray_ext_arch_covers_carbon_glossy"
+    },
+    {
+     "w": "649cde87",
+     "label": "Shiny black plastic (on no model)",
+     "internal": "cmn_respray_ext_arch_covers_plastic_shiny_black"
+    },
+    {
+     "w": "78013cf5",
+     "label": "Finish 78013cf5",
+     "models": [
+      "bison1800",
+      "reclaimer",
+      "slamvan",
+      "toros"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "ext_boot",
+   "label": "Boot",
+   "options": [
+    {
+     "w": "acbb6693",
+     "label": "Carbon, gloss (on no model)",
+     "internal": "cmn_respray_ext_boot_carbon_glossy"
+    },
+    {
+     "w": "b103a98b",
+     "label": "Shiny black plastic (on no model)",
+     "internal": "cmn_respray_ext_boot_plastic_shiny_black"
+    },
+    {
+     "w": "16b673b5",
+     "label": "Finish 16b673b5",
+     "models": [
+      "digger"
+     ]
+    },
+    {
+     "w": "a86b1720",
+     "label": "Finish a86b1720",
+     "models": [
+      "biff"
+     ]
+    },
+    {
+     "w": "c0f7c839",
+     "label": "Finish c0f7c839",
+     "models": [
+      "biff",
+      "digger"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "ext_bullbars",
+   "label": "Bull bars",
+   "options": [
+    {
+     "w": "51c425a8",
+     "label": "Carbon, gloss (on no model)",
+     "internal": "cmn_respray_ext_bullbars_carbon_glossy"
+    },
+    {
+     "w": "596aefa6",
+     "label": "Chrome",
+     "models": [
+      "bandito"
+     ],
+     "internal": "cmn_respray_ext_bullbars_metal_chrome"
+    }
+   ]
+  },
+  {
+   "kind": "ext_bumper_f_detail",
+   "label": "Front bumper detail",
+   "options": [
+    {
+     "w": "cf38e03f",
+     "label": "Black plastic",
+     "models": [
+      "baller8"
+     ],
+     "internal": "cmn_respray_ext_bumper_f_detail_plastic_black"
+    },
+    {
+     "w": "d4f3da06",
+     "label": "Carbon, gloss",
+     "models": [
+      "carbonizzare"
+     ],
+     "internal": "cmn_respray_ext_bumper_f_detail_carbon_glossy"
+    },
+    {
+     "w": "474b8d44",
+     "label": "Carbon, matte",
+     "models": [
+      "thrax"
+     ],
+     "internal": "cmn_respray_ext_bumper_f_detail_carbon_matte"
+    },
+    {
+     "w": "be2d6a52",
+     "label": "Satin chrome",
+     "models": [
+      "baller8",
+      "kamacho"
+     ],
+     "internal": "cmn_respray_ext_bumper_f_detail_metal_chrome_satin"
+    },
+    {
+     "w": "335984e0",
+     "label": "Shiny black plastic (on no model)",
+     "internal": "cmn_respray_ext_bumper_f_detail_plastic_shiny_black"
+    }
+   ]
+  },
+  {
+   "kind": "ext_bumper_r_detail",
+   "label": "Rear bumper detail",
+   "options": [
+    {
+     "w": "f2bb1c3a",
+     "label": "Black plastic",
+     "models": [
+      "baller8"
+     ],
+     "internal": "cmn_respray_ext_bumper_r_detail_plastic_black"
+    },
+    {
+     "w": "b600eb09",
+     "label": "Carbon, gloss",
+     "models": [
+      "carbonizzare"
+     ],
+     "internal": "cmn_respray_ext_bumper_r_detail_carbon_glossy"
+    },
+    {
+     "w": "d71531bf",
+     "label": "Carbon, matte",
+     "models": [
+      "thrax"
+     ],
+     "internal": "cmn_respray_ext_bumper_r_detail_carbon_matte"
+    },
+    {
+     "w": "62889d0e",
+     "label": "Satin chrome",
+     "models": [
+      "baller8",
+      "kamacho"
+     ],
+     "internal": "cmn_respray_ext_bumper_r_detail_metal_chrome_satin"
+    },
+    {
+     "w": "3649db33",
+     "label": "Shiny black plastic (on no model)",
+     "internal": "cmn_respray_ext_bumper_r_detail_plastic_shiny_black"
+    }
+   ]
+  },
+  {
+   "kind": "ext_diffuser",
+   "label": "Diffuser",
+   "options": [
+    {
+     "w": "f1cf0d89",
+     "label": "Black plastic (on no model)",
+     "internal": "cmn_respray_ext_diffuser_plastic_black"
+    },
+    {
+     "w": "7469e84c",
+     "label": "Carbon, gloss (on no model)",
+     "internal": "cmn_respray_ext_diffuser_carbon_glossy"
+    },
+    {
+     "w": "d033e3eb",
+     "label": "Carbon, matte",
+     "models": [
+      "thrax"
+     ],
+     "internal": "cmn_respray_ext_diffuser_carbon_matte"
+    },
+    {
+     "w": "630d6d22",
+     "label": "Shiny black plastic (on no model)",
+     "internal": "cmn_respray_ext_diffuser_plastic_shiny_black"
+    }
+   ]
+  },
+  {
+   "kind": "ext_doors",
+   "label": "Doors",
+   "options": [
+    {
+     "w": "4b6145bc",
+     "label": "Carbon, gloss (on no model)",
+     "internal": "cmn_respray_ext_doors_carbon_glossy"
+    },
+    {
+     "w": "9de210c4",
+     "label": "Finish 9de210c4",
+     "models": [
+      "digger"
+     ]
+    },
+    {
+     "w": "af1cb339",
+     "label": "Finish af1cb339",
+     "models": [
+      "bulldozer"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "ext_grill",
+   "label": "Grille",
+   "options": [
+    {
+     "w": "2b537037",
+     "label": "12K gold (on no model)",
+     "internal": "cmn_respray_ext_grill_metal_gold_12k"
+    },
+    {
+     "w": "b7c286c7",
+     "label": "18K gold",
+     "models": [
+      "jubilee",
+      "windsor2"
+     ],
+     "internal": "cmn_respray_ext_grill_metal_gold_18k"
+    },
+    {
+     "w": "5df5c4b6",
+     "label": "24K gold (on no model)",
+     "internal": "cmn_respray_ext_grill_metal_gold_24k"
+    },
+    {
+     "w": "5403292e",
+     "label": "Anodized black (on no model)",
+     "internal": "cmn_respray_ext_grill_metal_anodized_black"
+    },
+    {
+     "w": "9709630e",
+     "label": "Anodized orange (on no model)",
+     "internal": "cmn_respray_ext_grill_metal_anodized_orange"
+    },
+    {
+     "w": "37afdbc9",
+     "label": "Anodized red (on no model)",
+     "internal": "cmn_respray_ext_grill_metal_anodized_red"
+    },
+    {
+     "w": "f24834d3",
+     "label": "Black metal",
+     "models": [
+      "hermes",
+      "patriot3",
+      "riot"
+     ],
+     "internal": "cmn_respray_ext_grill_metal_black"
+    },
+    {
+     "w": "3bb5c845",
+     "label": "Black plastic",
+     "models": [
+      "akane",
+      "asterope2",
+      "astron",
+      "banshee",
+      "biff",
+      "blista2",
+      "boxville",
+      "buffalo",
+      "caracara4x4",
+      "carbonizzare",
+      "cheetah2",
+      "comet7",
+      "cometretro",
+      "coquette4",
+      "crawler",
+      "cypher",
+      "dominator7",
+      "dominator9",
+      "dubsta",
+      "furia",
+      "futo",
+      "gauntlet4",
+      "granger",
+      "granger3600lx",
+      "gresleyxt",
+      "greta",
+      "growler",
+      "hellion",
+      "infernus2",
+      "italirsx",
+      "jugular",
+      "kamacho",
+      "lasso",
+      "lowline",
+      "mambagt",
+      "marshall",
+      "mesa",
+      "minivan",
+      "montagne",
+      "montagnepu",
+      "montagnexl",
+      "outlaw",
+      "penumbra",
+      "penumbraff",
+      "rancher",
+      "rebel",
+      "reclaimer",
+      "riata",
+      "ruiner",
+      "rumpo",
+      "sandking_4dr",
+      "sandkingxt",
+      "sentinelclassic2",
+      "shifter",
+      "speedo",
+      "spritz",
+      "stanierg2",
+      "tempesta",
+      "thrax",
+      "tiptruck",
+      "vigero3",
+      "vitello",
+      "walton",
+      "yosemite1500",
+      "zorrusso"
+     ],
+     "internal": "cmn_respray_ext_grill_plastic_black"
+    },
+    {
+     "w": "13b4362f",
+     "label": "Carbon, gloss (on no model)",
+     "internal": "cmn_respray_ext_grill_carbon_glossy"
+    },
+    {
+     "w": "f5c74843",
+     "label": "Carbon, matte (on no model)",
+     "internal": "cmn_respray_ext_grill_carbon_matte"
+    },
+    {
+     "w": "14d5ca7f",
+     "label": "Chrome",
+     "models": [
+      "aleutian",
+      "ambulance",
+      "ambulance2",
+      "animus",
+      "arcturus",
+      "asterope2",
+      "benson",
+      "biff",
+      "bison",
+      "bison1800",
+      "bison3800",
+      "bison4",
+      "bison900",
+      "bobcatxl",
+      "bogan",
+      "buccaneer",
+      "buffalo",
+      "burrito",
+      "caracara4x4",
+      "cavalcade3",
+      "chavosxs",
+      "chino",
+      "contender",
+      "coquette",
+      "coquette2",
+      "cypher",
+      "declasse500",
+      "devanity",
+      "deviant",
+      "dominator",
+      "dominator7",
+      "dominator9",
+      "dominatorbuggy",
+      "dominatorclassic",
+      "dorado",
+      "drafter",
+      "dubsta",
+      "emperor",
+      "feroci",
+      "fr36",
+      "ganado",
+      "gauntlet5",
+      "granger",
+      "granger3600lx",
+      "gresleyxt",
+      "grouse",
+      "guardiantx2",
+      "hauler",
+      "hellion",
+      "hermes",
+      "hustler",
+      "impaler5",
+      "impaler6",
+      "intruder",
+      "jubilee",
+      "jugular",
+      "landstalker2",
+      "lowline",
+      "manana",
+      "marshall",
+      "mb210",
+      "meritlx",
+      "minivan",
+      "montagne",
+      "montagnepu",
+      "montagnexl",
+      "neon",
+      "packer",
+      "paragon",
+      "parkland",
+      "phoenix",
+      "picador",
+      "pmp700",
+      "primo",
+      "raiden",
+      "rancher",
+      "rebel",
+      "reblagts",
+      "reclaimer",
+      "reclaimerclassic",
+      "riataclassic",
+      "rubble",
+      "rumpo",
+      "sandking_4dr",
+      "sandkingxt",
+      "schafter3",
+      "schafters",
+      "sentinelclassic2",
+      "shifter",
+      "shuttle",
+      "slamvan",
+      "speedo",
+      "spritz",
+      "stallion",
+      "stanier55",
+      "stanierg2",
+      "stockade",
+      "sugoi",
+      "sultan",
+      "sungrazer",
+      "tailgater2",
+      "towtruck",
+      "transgressor",
+      "tulip",
+      "vamos",
+      "vectre",
+      "vivanite",
+      "vstr",
+      "walton",
+      "willard",
+      "windsor2",
+      "woodland",
+      "wymankitcar",
+      "xls",
+      "yosemite",
+      "yosemite1500",
+      "youga2",
+      "yougaxl",
+      "zion2"
+     ],
+     "internal": "cmn_respray_ext_grill_metal_chrome"
+    },
+    {
+     "w": "2eaff4e3",
+     "label": "Copper (on no model)",
+     "internal": "cmn_respray_ext_grill_metal_copper"
+    },
+    {
+     "w": "93a45642",
+     "label": "Satin chrome",
+     "models": [
+      "aleutian",
+      "allander",
+      "animus",
+      "baller2",
+      "baller8",
+      "buffalo6",
+      "cypher",
+      "drafter",
+      "hermes",
+      "jubilee",
+      "reblagts",
+      "schutzen",
+      "windsor2"
+     ],
+     "internal": "cmn_respray_ext_grill_metal_chrome_satin"
+    },
+    {
+     "w": "94d0c52d",
+     "label": "Shiny black plastic",
+     "models": [
+      "aleutian",
+      "animus",
+      "baller2",
+      "baller8",
+      "bison1800",
+      "buffalo6",
+      "cavalcade3",
+      "dominator",
+      "drafter",
+      "emerus",
+      "jubilee",
+      "landstalker2",
+      "meritlx",
+      "montagne",
+      "paragon",
+      "pmp700",
+      "raiden",
+      "reblagts",
+      "sandkingxt",
+      "schafter3",
+      "schafters",
+      "sugoi",
+      "sultan",
+      "tailgater2",
+      "toros",
+      "vectre",
+      "vigero3",
+      "vstr",
+      "windsor2",
+      "xls"
+     ],
+     "internal": "cmn_respray_ext_grill_plastic_shiny_black"
+    },
+    {
+     "w": "b03d60a7",
+     "label": "Silver plastic",
+     "models": [
+      "mb210"
+     ],
+     "internal": "cmn_respray_ext_grill_plastic_silver"
+    },
+    {
+     "w": "d32333d1",
+     "label": "Steel grey plastic",
+     "models": [
+      "mb210"
+     ],
+     "internal": "cmn_respray_ext_grill_plastic_steel_grey"
+    },
+    {
+     "w": "4be023de",
+     "label": "Finish 4be023de",
+     "models": [
+      "benson",
+      "biff",
+      "bison",
+      "bison900",
+      "brigade",
+      "dorado",
+      "dubsta",
+      "elegy",
+      "fr36",
+      "impaler5",
+      "iota",
+      "montagnepu",
+      "montagnexl",
+      "mule",
+      "pmp700",
+      "primo",
+      "riata",
+      "sandking_4dr",
+      "speedo",
+      "stanierg2",
+      "stockade",
+      "walton"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "ext_grill_detail",
+   "label": "Grille detail",
+   "options": [
+    {
+     "w": "642ad6b8",
+     "label": "18K gold",
+     "models": [
+      "jubilee",
+      "windsor2"
+     ],
+     "internal": "cmn_respray_ext_grill_detail_metal_gold_18k"
+    },
+    {
+     "w": "3f0148fd",
+     "label": "24K gold (on no model)",
+     "internal": "cmn_respray_ext_grill_detail_metal_gold_24k"
+    },
+    {
+     "w": "d738cb55",
+     "label": "Anodized black (on no model)",
+     "internal": "cmn_respray_ext_grill_detail_metal_anodized_black"
+    },
+    {
+     "w": "e570c4d8",
+     "label": "Anodized orange (on no model)",
+     "internal": "cmn_respray_ext_grill_detail_metal_anodized_orange"
+    },
+    {
+     "w": "0a7b8b49",
+     "label": "Black metal",
+     "models": [
+      "bison900",
+      "hermes",
+      "patriot3",
+      "riot",
+      "stockade"
+     ],
+     "internal": "cmn_respray_ext_grill_detail_metal_black"
+    },
+    {
+     "w": "66579eb2",
+     "label": "Black plastic",
+     "models": [
+      "akane",
+      "aleutian",
+      "allander",
+      "ambulance",
+      "animus",
+      "arcturus",
+      "astron",
+      "baller2",
+      "baller8",
+      "banshee",
+      "bison",
+      "bison1800",
+      "bison3800",
+      "bison900",
+      "blista2",
+      "boxville",
+      "buffalo",
+      "buffalo6",
+      "burrito",
+      "caracara4x4",
+      "carbonizzare",
+      "cavalcade3",
+      "chavosxs",
+      "cheetah2",
+      "comet7",
+      "cometretro",
+      "coquette",
+      "coquette4",
+      "crawler",
+      "cypher",
+      "dominator",
+      "dominator7",
+      "dominator9",
+      "dorado",
+      "drafter",
+      "dubsta",
+      "elegy",
+      "feroci",
+      "fr36",
+      "furia",
+      "futo",
+      "gauntlet4",
+      "gauntlet5",
+      "granger",
+      "granger3600lx",
+      "gresleyxt",
+      "greta",
+      "grouse",
+      "growler",
+      "hellion",
+      "impaler5",
+      "infernus2",
+      "iota",
+      "italirsx",
+      "jubilee",
+      "jugular",
+      "kamacho",
+      "landstalker2",
+      "lasso",
+      "lowline",
+      "mambagt",
+      "marshall",
+      "meritlx",
+      "mesa",
+      "minivan",
+      "montagne",
+      "montagnepu",
+      "montagnexl",
+      "mule",
+      "neon",
+      "outlaw",
+      "packer",
+      "paragon",
+      "penumbra",
+      "penumbraff",
+      "phoenix",
+      "pmp700",
+      "primo",
+      "rebel",
+      "reblagts",
+      "reclaimer",
+      "reclaimerclassic",
+      "ruiner",
+      "rumpo",
+      "sandking_4dr",
+      "sandkingxt",
+      "schafter3",
+      "schafters",
+      "sentinelclassic2",
+      "shifter",
+      "shuttle",
+      "speedo",
+      "spritz",
+      "stanierg2",
+      "stockade",
+      "sugoi",
+      "sultan",
+      "tailgater2",
+      "tempesta",
+      "thrax",
+      "tiptruck",
+      "toros",
+      "vectre",
+      "vigero3",
+      "vitello",
+      "vivanite",
+      "walton",
+      "willard",
+      "windsor2",
+      "woodland",
+      "xls",
+      "yosemite1500",
+      "yougaxl",
+      "zion2",
+      "zorrusso"
+     ],
+     "internal": "cmn_respray_ext_grill_detail_plastic_black"
+    },
+    {
+     "w": "f2cd8e3e",
+     "label": "Chrome",
+     "models": [
+      "ambulance",
+      "ambulance2",
+      "arcturus",
+      "asterope2",
+      "baller8",
+      "benson",
+      "biff",
+      "bison",
+      "bison1800",
+      "bison3800",
+      "bison4",
+      "bobcatxl",
+      "bogan",
+      "buccaneer",
+      "buffalo",
+      "caracara4x4",
+      "chino",
+      "contender",
+      "coquette2",
+      "declasse500",
+      "devanity",
+      "deviant",
+      "dominatorbuggy",
+      "dominatorclassic",
+      "drafter",
+      "dubsta",
+      "emperor",
+      "feroci",
+      "ganado",
+      "greta",
+      "grouse",
+      "guardiantx2",
+      "hauler",
+      "hermes",
+      "hustler",
+      "impaler5",
+      "impaler6",
+      "intruder",
+      "jubilee",
+      "landstalker2",
+      "lowline",
+      "manana",
+      "marshall",
+      "mb210",
+      "meritlx",
+      "minivan",
+      "montagnexl",
+      "packer",
+      "parkland",
+      "picador",
+      "pmp700",
+      "primo",
+      "rancher",
+      "riata",
+      "riataclassic",
+      "rubble",
+      "sandking_4dr",
+      "sandkingxt",
+      "schafter3",
+      "schafters",
+      "shuttle",
+      "slamvan",
+      "spritz",
+      "stallion",
+      "stanier55",
+      "stanierg2",
+      "sugoi",
+      "sungrazer",
+      "tailgater2",
+      "towtruck",
+      "transgressor",
+      "tulip",
+      "vamos",
+      "vivanite",
+      "windsor2",
+      "woodland",
+      "wymankitcar",
+      "yosemite",
+      "yosemite1500",
+      "youga2",
+      "yougaxl"
+     ],
+     "internal": "cmn_respray_ext_grill_detail_metal_chrome"
+    },
+    {
+     "w": "d9532cc0",
+     "label": "Satin chrome",
+     "models": [
+      "baller2",
+      "jubilee",
+      "jugular",
+      "vstr",
+      "windsor2",
+      "xls",
+      "zion2"
+     ],
+     "internal": "cmn_respray_ext_grill_detail_metal_chrome_satin"
+    },
+    {
+     "w": "29282632",
+     "label": "Shiny black plastic",
+     "models": [
+      "animus",
+      "baller2",
+      "emerus",
+      "hellion",
+      "raiden",
+      "sugoi"
+     ],
+     "internal": "cmn_respray_ext_grill_detail_plastic_shiny_black"
+    },
+    {
+     "w": "7408fe25",
+     "label": "Silver plastic",
+     "models": [
+      "mb210"
+     ],
+     "internal": "cmn_respray_ext_grill_detail_plastic_silver"
+    },
+    {
+     "w": "4cda6d92",
+     "label": "Finish 4cda6d92",
+     "models": [
+      "benson",
+      "brigade",
+      "buffalo",
+      "impaler5",
+      "iota",
+      "mule",
+      "raiden",
+      "stanierg2",
+      "tiptruck"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "ext_mirror_detail",
+   "label": "Mirror detail",
+   "options": [
+    {
+     "w": "fc1a5cd2",
+     "label": "Black plastic",
+     "models": [
+      "aleutian",
+      "allander",
+      "animus",
+      "arcturus",
+      "asterope2",
+      "astron",
+      "baller2",
+      "baller8",
+      "bandito",
+      "banshee",
+      "bison",
+      "bison1800",
+      "bison3800",
+      "bison4",
+      "bison900",
+      "blista2",
+      "bogan",
+      "buffalo",
+      "buffalo6",
+      "burrito",
+      "caracara4x4",
+      "carbonizzare",
+      "cavalcade3",
+      "chavosxs",
+      "cometretro",
+      "contender",
+      "coquette",
+      "coquette4",
+      "crawler",
+      "cypher",
+      "dominator",
+      "dominator7",
+      "dominator9",
+      "dorado",
+      "drafter",
+      "dubsta",
+      "emerus",
+      "feroci",
+      "fr36",
+      "furia",
+      "futo",
+      "granger",
+      "granger3600lx",
+      "gresleyxt",
+      "greta",
+      "grouse",
+      "guardiantx2",
+      "hellion",
+      "hermes",
+      "impaler5",
+      "infernus2",
+      "intruder",
+      "iota",
+      "italirsx",
+      "jubilee",
+      "jugular",
+      "kamacho",
+      "landstalker2",
+      "lasso",
+      "lowline",
+      "marshall",
+      "meritlx",
+      "mesa",
+      "montagne",
+      "montagnepu",
+      "montagnexl",
+      "mule",
+      "paragon",
+      "patriot3",
+      "penumbra",
+      "penumbraff",
+      "pmp700",
+      "primo",
+      "raiden",
+      "rebel",
+      "reblagts",
+      "reclaimer",
+      "riata",
+      "riot",
+      "ruiner",
+      "rumpo",
+      "sandking_4dr",
+      "sandkingxt",
+      "schafter3",
+      "schafters",
+      "schutzen",
+      "sentinelclassic2",
+      "shifter",
+      "shuttle",
+      "speedo",
+      "spritz",
+      "stanierg2",
+      "stockade",
+      "sugoi",
+      "sultan",
+      "tailgater2",
+      "tempesta",
+      "thrax",
+      "tiptruck",
+      "toros",
+      "vectre",
+      "vitello",
+      "vivanite",
+      "vstr",
+      "walton",
+      "willard",
+      "woodland",
+      "xls",
+      "yosemite1500",
+      "zorrusso"
+     ],
+     "internal": "cmn_respray_ext_mirror_detail_plastic_black"
+    },
+    {
+     "w": "6d551860",
+     "label": "Carbon, gloss",
+     "models": [
+      "comet7",
+      "jugular"
+     ],
+     "internal": "cmn_respray_ext_mirror_detail_carbon_glossy"
+    },
+    {
+     "w": "a82dd19d",
+     "label": "Carbon, matte",
+     "models": [
+      "thrax"
+     ],
+     "internal": "cmn_respray_ext_mirror_detail_carbon_matte"
+    },
+    {
+     "w": "ddaa1804",
+     "label": "Chrome",
+     "models": [
+      "ambulance",
+      "ambulance2",
+      "benson",
+      "bfinjection4",
+      "biff",
+      "bobcatxl",
+      "boxville",
+      "buccaneer",
+      "chino",
+      "coquette2",
+      "declasse500",
+      "devanity",
+      "deviant",
+      "dominatorbuggy",
+      "dominatorclassic",
+      "emperor",
+      "gauntlet5",
+      "hauler",
+      "hermes",
+      "hustler",
+      "impaler6",
+      "mambagt",
+      "manana",
+      "mb210",
+      "packer",
+      "parkland",
+      "phoenix",
+      "picador",
+      "rancher",
+      "rebel",
+      "reclaimerclassic",
+      "riataclassic",
+      "rubble",
+      "slamvan",
+      "stallion",
+      "stanier55",
+      "stockade",
+      "sungrazer",
+      "towtruck",
+      "transgressor",
+      "tulip",
+      "vamos",
+      "wymankitcar",
+      "yosemite",
+      "youga2"
+     ],
+     "internal": "cmn_respray_ext_mirror_detail_metal_chrome"
+    },
+    {
+     "w": "54d072e2",
+     "label": "Satin chrome",
+     "models": [
+      "hermes"
+     ],
+     "internal": "cmn_respray_ext_mirror_detail_metal_chrome_satin"
+    },
+    {
+     "w": "08659f9d",
+     "label": "Shiny black plastic (on no model)",
+     "internal": "cmn_respray_ext_mirror_detail_plastic_shiny_black"
+    },
+    {
+     "w": "7f7ea21d",
+     "label": "Finish 7f7ea21d",
+     "models": [
+      "akane",
+      "banshee",
+      "bison",
+      "brigade",
+      "cheetah2",
+      "comet7",
+      "cometretro",
+      "dominator",
+      "dubsta",
+      "elegy",
+      "feroci",
+      "gauntlet4",
+      "growler",
+      "intruder",
+      "minivan",
+      "neon",
+      "penumbraff",
+      "sentinelclassic2",
+      "vigero3",
+      "windsor2",
+      "yougaxl",
+      "zion2"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "ext_roof_colour",
+   "label": "Roof colour",
+   "options": [
+    {
+     "w": "11663d38",
+     "label": "Finish 11663d38",
+     "models": [
+      "skivvy"
+     ]
+    },
+    {
+     "w": "20a0673e",
+     "label": "Finish 20a0673e",
+     "models": [
+      "lurepredator",
+      "skivvy"
+     ]
+    },
+    {
+     "w": "30bb8770",
+     "label": "Finish 30bb8770",
+     "models": [
+      "lurepredator",
+      "skivvy"
+     ]
+    },
+    {
+     "w": "3f0323ff",
+     "label": "Finish 3f0323ff",
+     "models": [
+      "lurepredator",
+      "skivvy"
+     ]
+    },
+    {
+     "w": "50713b49",
+     "label": "Finish 50713b49",
+     "models": [
+      "skivvy"
+     ]
+    },
+    {
+     "w": "5085a07a",
+     "label": "Finish 5085a07a",
+     "models": [
+      "lurepredator",
+      "skivvy"
+     ]
+    },
+    {
+     "w": "5b0d5c17",
+     "label": "Finish 5b0d5c17",
+     "models": [
+      "lurepredator",
+      "skivvy"
+     ]
+    },
+    {
+     "w": "6245ea84",
+     "label": "Finish 6245ea84",
+     "models": [
+      "lurepredator",
+      "skivvy"
+     ]
+    },
+    {
+     "w": "7e287bbf",
+     "label": "Finish 7e287bbf",
+     "models": [
+      "lurepredator",
+      "skivvy"
+     ]
+    },
+    {
+     "w": "81700a34",
+     "label": "Finish 81700a34",
+     "models": [
+      "lurepredator"
+     ]
+    },
+    {
+     "w": "877ca95f",
+     "label": "Finish 877ca95f",
+     "models": [
+      "skivvy"
+     ]
+    },
+    {
+     "w": "8fde1f2a",
+     "label": "Finish 8fde1f2a",
+     "models": [
+      "lurepredator",
+      "skivvy"
+     ]
+    },
+    {
+     "w": "93aaaea9",
+     "label": "Finish 93aaaea9",
+     "models": [
+      "lurepredator"
+     ]
+    },
+    {
+     "w": "a2bd4cce",
+     "label": "Finish a2bd4cce",
+     "models": [
+      "lurepredator"
+     ]
+    },
+    {
+     "w": "a2c25fea",
+     "label": "Finish a2c25fea",
+     "models": [
+      "skivvy"
+     ]
+    },
+    {
+     "w": "ab51d611",
+     "label": "Finish ab51d611",
+     "models": [
+      "lurepredator",
+      "skivvy"
+     ]
+    },
+    {
+     "w": "b02f67b2",
+     "label": "Finish b02f67b2",
+     "models": [
+      "lurepredator"
+     ]
+    },
+    {
+     "w": "b03b6f6d",
+     "label": "Finish b03b6f6d",
+     "models": [
+      "skivvy"
+     ]
+    },
+    {
+     "w": "b53f04e3",
+     "label": "Finish b53f04e3",
+     "models": [
+      "skivvy"
+     ]
+    },
+    {
+     "w": "c5e6a632",
+     "label": "Finish c5e6a632",
+     "models": [
+      "skivvy"
+     ]
+    },
+    {
+     "w": "d9b7cdd4",
+     "label": "Finish d9b7cdd4",
+     "models": [
+      "skivvy"
+     ]
+    },
+    {
+     "w": "daacbcac",
+     "label": "Finish daacbcac",
+     "models": [
+      "lurepredator"
+     ]
+    },
+    {
+     "w": "e2f7e054",
+     "label": "Finish e2f7e054",
+     "models": [
+      "skivvy"
+     ]
+    },
+    {
+     "w": "e46ad028",
+     "label": "Finish e46ad028",
+     "models": [
+      "lurepredator",
+      "skivvy"
+     ]
+    },
+    {
+     "w": "eed383a5",
+     "label": "Finish eed383a5",
+     "models": [
+      "lurepredator",
+      "skivvy"
+     ]
+    },
+    {
+     "w": "ffa599b7",
+     "label": "Finish ffa599b7",
+     "models": [
+      "skivvy"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "ext_roof_vinyl",
+   "label": "Roof vinyl",
+   "options": [
+    {
+     "w": "007beafe",
+     "label": "Finish 007beafe",
+     "models": [
+      "stallion"
+     ]
+    },
+    {
+     "w": "3a9cc6ef",
+     "label": "Finish 3a9cc6ef",
+     "models": [
+      "ganado",
+      "stallion",
+      "sungrazer"
+     ]
+    },
+    {
+     "w": "57fa8525",
+     "label": "Finish 57fa8525",
+     "models": [
+      "sungrazer"
+     ]
+    },
+    {
+     "w": "c078032b",
+     "label": "Finish c078032b",
+     "models": [
+      "sungrazer"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "ext_skirt_detail",
+   "label": "Skirt detail",
+   "options": [
+    {
+     "w": "d238666f",
+     "label": "Black plastic",
+     "models": [
+      "banshee",
+      "dominator7",
+      "tulip"
+     ],
+     "internal": "cmn_respray_ext_skirt_detail_plastic_black"
+    },
+    {
+     "w": "d83df27a",
+     "label": "Carbon, gloss",
+     "models": [
+      "carbonizzare"
+     ],
+     "internal": "cmn_respray_ext_skirt_detail_carbon_glossy"
+    },
+    {
+     "w": "e1d29a70",
+     "label": "Shiny black plastic (on no model)",
+     "internal": "cmn_respray_ext_skirt_detail_plastic_shiny_black"
+    }
+   ]
+  },
+  {
+   "kind": "ext_skirt_splitter",
+   "label": "Skirt splitter",
+   "options": [
+    {
+     "w": "47a42a54",
+     "label": "Black plastic (on no model)",
+     "internal": "cmn_respray_ext_skirt_splitter_plastic_black"
+    },
+    {
+     "w": "3835d3a0",
+     "label": "Carbon, gloss (on no model)",
+     "internal": "cmn_respray_ext_skirt_splitter_carbon_glossy"
+    },
+    {
+     "w": "84ae4f48",
+     "label": "Carbon, matte",
+     "models": [
+      "thrax"
+     ],
+     "internal": "cmn_respray_ext_skirt_splitter_carbon_matte"
+    }
+   ]
+  },
+  {
+   "kind": "ext_skirts",
+   "label": "Skirts",
+   "options": [
+    {
+     "w": "02afaa9f",
+     "label": "Black plastic",
+     "models": [
+      "banshee",
+      "dominator7"
+     ],
+     "internal": "cmn_respray_ext_skirts_plastic_black"
+    },
+    {
+     "w": "5f47def9",
+     "label": "Carbon, gloss (on no model)",
+     "internal": "cmn_respray_ext_skirts_carbon_glossy"
+    },
+    {
+     "w": "fb0fcf01",
+     "label": "Carbon, matte",
+     "models": [
+      "thrax"
+     ],
+     "internal": "cmn_respray_ext_skirts_carbon_matte"
+    },
+    {
+     "w": "00631aef",
+     "label": "Chrome",
+     "models": [
+      "tulip"
+     ],
+     "internal": "cmn_respray_ext_skirts_metal_chrome"
+    },
+    {
+     "w": "03f8dca2",
+     "label": "Shiny black plastic (on no model)",
+     "internal": "cmn_respray_ext_skirts_plastic_shiny_black"
+    },
+    {
+     "w": "0bfd0d38",
+     "label": "Finish 0bfd0d38",
+     "models": [
+      "digger"
+     ]
+    },
+    {
+     "w": "2954c7e7",
+     "label": "Finish 2954c7e7",
+     "models": [
+      "carbonizzare"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "ext_splitter_f",
+   "label": "Front splitter",
+   "options": [
+    {
+     "w": "f99325a2",
+     "label": "Black plastic (on no model)",
+     "internal": "cmn_respray_ext_splitter_f_plastic_black"
+    },
+    {
+     "w": "c8d22fa9",
+     "label": "Carbon, gloss (on no model)",
+     "internal": "cmn_respray_ext_splitter_f_carbon_glossy"
+    },
+    {
+     "w": "7e7b5fd1",
+     "label": "Carbon, matte",
+     "models": [
+      "thrax"
+     ],
+     "internal": "cmn_respray_ext_splitter_f_carbon_matte"
+    },
+    {
+     "w": "dc614cce",
+     "label": "Shiny black plastic (on no model)",
+     "internal": "cmn_respray_ext_splitter_f_plastic_shiny_black"
+    }
+   ]
+  },
+  {
+   "kind": "ext_spoiler_tips",
+   "label": "Spoiler tips",
+   "options": [
+    {
+     "w": "97d0038b",
+     "label": "Carbon, gloss (on no model)",
+     "internal": "cmn_respray_ext_spoiler_tips_carbon_glossy"
+    },
+    {
+     "w": "6be293ac",
+     "label": "Carbon, matte (on no model)",
+     "internal": "cmn_respray_ext_spoiler_tips_carbon_matte"
+    },
+    {
+     "w": "b5c9517a",
+     "label": "Finish b5c9517a",
+     "models": [
+      "sultan"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "ext_trim2",
+   "label": "Trim 2",
+   "options": [
+    {
+     "w": "e8b223e4",
+     "label": "Anodized black",
+     "models": [
+      "cometretro"
+     ],
+     "internal": "cmn_respray_ext_trim2_metal_anodized_black"
+    },
+    {
+     "w": "f3630694",
+     "label": "Black plastic",
+     "models": [
+      "akane",
+      "aleutian",
+      "allander",
+      "animus",
+      "arcturus",
+      "asterope2",
+      "astron",
+      "banshee",
+      "bfinjection4",
+      "bison",
+      "bison1800",
+      "bison3800",
+      "bison4",
+      "bison900",
+      "blista2",
+      "bobcatxl",
+      "bogan",
+      "boxville",
+      "buccaneer",
+      "buffalo",
+      "buffalo6",
+      "burrito",
+      "caracara4x4",
+      "carbonizzare",
+      "cavalcade3",
+      "chavosxs",
+      "cheetah2",
+      "chino",
+      "comet7",
+      "contender",
+      "coquette",
+      "coquette2",
+      "coquette4",
+      "crawler",
+      "cypher",
+      "declasse500",
+      "devanity",
+      "deviant",
+      "dominator7",
+      "dominator9",
+      "dominatorbuggy",
+      "dominatorclassic",
+      "dorado",
+      "drafter",
+      "dubsta",
+      "elegy",
+      "emerus",
+      "emperor",
+      "feroci",
+      "fr36",
+      "furia",
+      "futo",
+      "ganado",
+      "gauntlet4",
+      "gauntlet5",
+      "granger",
+      "granger3600lx",
+      "gresleyxt",
+      "greta",
+      "grouse",
+      "growler",
+      "hellion",
+      "hermes",
+      "hustler",
+      "impaler5",
+      "impaler6",
+      "infernus2",
+      "intruder",
+      "italirsx",
+      "jubilee",
+      "jugular",
+      "kamacho",
+      "landstalker2",
+      "lasso",
+      "lowline",
+      "mambagt",
+      "manana",
+      "marshall",
+      "mb210",
+      "meritlx",
+      "mesa",
+      "minivan",
+      "montagne",
+      "montagnepu",
+      "montagnexl",
+      "neon",
+      "packer",
+      "paragon",
+      "parkland",
+      "patriot3",
+      "penumbra",
+      "penumbraff",
+      "primo",
+      "raiden",
+      "rancher",
+      "rebel",
+      "reblagts",
+      "reclaimer",
+      "reclaimerclassic",
+      "riata",
+      "ruiner",
+      "rumpo",
+      "sandking_4dr",
+      "sandkingxt",
+      "schafter3",
+      "schafters",
+      "schutzen",
+      "sentinelclassic2",
+      "shifter",
+      "shuttle",
+      "slamvan",
+      "speedo",
+      "spritz",
+      "stallion",
+      "stanier55",
+      "stanierg2",
+      "sugoi",
+      "sultan",
+      "sungrazer",
+      "tailgater2",
+      "tempesta",
+      "thrax",
+      "tiptruck",
+      "toros",
+      "towtruck",
+      "transgressor",
+      "tulip",
+      "vamos",
+      "vectre",
+      "vigero3",
+      "vitello",
+      "vivanite",
+      "vstr",
+      "walton",
+      "willard",
+      "windsor2",
+      "woodland",
+      "wymankitcar",
+      "xls",
+      "yosemite",
+      "yosemite1500",
+      "yougaxl",
+      "zion2",
+      "zorrusso"
+     ],
+     "internal": "cmn_respray_ext_trim2_plastic_black"
+    },
+    {
+     "w": "a9e5bbca",
+     "label": "Carbon, gloss",
+     "models": [
+      "comet7"
+     ],
+     "internal": "cmn_respray_ext_trim2_carbon_glossy"
+    },
+    {
+     "w": "3e40289e",
+     "label": "Chrome",
+     "models": [
+      "ambulance",
+      "ambulance2",
+      "benson",
+      "biff",
+      "cometretro",
+      "dominator",
+      "dubsta",
+      "guardiantx2",
+      "hauler",
+      "intruder",
+      "iota",
+      "mule",
+      "phoenix",
+      "picador",
+      "pmp700",
+      "primo",
+      "riot",
+      "rubble",
+      "stanierg2",
+      "stockade",
+      "youga2"
+     ],
+     "internal": "cmn_respray_ext_trim2_metal_chrome"
+    },
+    {
+     "w": "20f0b861",
+     "label": "Satin chrome",
+     "models": [
+      "baller2",
+      "baller8"
+     ],
+     "internal": "cmn_respray_ext_trim2_metal_chrome_satin"
+    },
+    {
+     "w": "f0e1a03e",
+     "label": "Shiny black plastic",
+     "models": [
+      "baller2",
+      "baller8",
+      "comet7",
+      "cometretro",
+      "gauntlet4",
+      "paragon"
+     ],
+     "internal": "cmn_respray_ext_trim2_plastic_shiny_black"
+    },
+    {
+     "w": "c1c5a2b7",
+     "label": "Silver plastic",
+     "models": [
+      "tiptruck"
+     ],
+     "internal": "cmn_respray_ext_trim2_plastic_silver"
+    },
+    {
+     "w": "82f21de0",
+     "label": "Steel grey plastic",
+     "models": [
+      "tiptruck"
+     ],
+     "internal": "cmn_respray_ext_trim2_plastic_steel_grey"
+    },
+    {
+     "w": "2c0d877a",
+     "label": "Finish 2c0d877a",
+     "models": [
+      "airgator"
+     ]
+    },
+    {
+     "w": "5e6cc41f",
+     "label": "Finish 5e6cc41f",
+     "models": [
+      "digger"
+     ]
+    },
+    {
+     "w": "7948f9d7",
+     "label": "Finish 7948f9d7",
+     "models": [
+      "brigade",
+      "digger",
+      "pmp700",
+      "primo",
+      "stanierg2",
+      "tiptruck"
+     ]
+    },
+    {
+     "w": "90a68040",
+     "label": "Finish 90a68040",
+     "models": [
+      "tiptruck"
+     ]
+    },
+    {
+     "w": "9f09717b",
+     "label": "Finish 9f09717b",
+     "models": [
+      "airgator"
+     ]
+    },
+    {
+     "w": "e044185c",
+     "label": "Finish e044185c",
+     "models": [
+      "airgator"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "ext_wings",
+   "label": "Wings (fenders)",
+   "options": [
+    {
+     "w": "3d38d1a4",
+     "label": "Carbon, gloss",
+     "models": [
+      "akane"
+     ],
+     "internal": "cmn_respray_ext_wings_carbon_glossy"
+    },
+    {
+     "w": "66310c27",
+     "label": "Finish 66310c27",
+     "models": [
+      "nimbe"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "int_carpet",
+   "label": "Carpet",
+   "options": [
+    {
+     "w": "c387adfc",
+     "label": "Finish c387adfc",
+     "models": [
+      "voyager"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "int_trim1",
+   "label": "Interior trim",
+   "options": [
+    {
+     "w": "003cb0c8",
+     "label": "12K gold (on no model)",
+     "internal": "cmn_respray_int_trim1_metal_gold_12k"
+    },
+    {
+     "w": "324b2d34",
+     "label": "18K gold (on no model)",
+     "internal": "cmn_respray_int_trim1_metal_gold_18k"
+    },
+    {
+     "w": "30f7240a",
+     "label": "24K gold (on no model)",
+     "internal": "cmn_respray_int_trim1_metal_gold_24k"
+    },
+    {
+     "w": "168eb65d",
+     "label": "Anodized pink (on no model)",
+     "internal": "cmn_respray_int_trim1_metal_anodized_pink"
+    },
+    {
+     "w": "c7651590",
+     "label": "Anodized red (on no model)",
+     "internal": "cmn_respray_int_trim1_metal_anodized_red"
+    },
+    {
+     "w": "216d440c",
+     "label": "Carbon, gloss (on no model)",
+     "internal": "cmn_respray_int_trim1_carbon_glossy"
+    },
+    {
+     "w": "aa5191b0",
+     "label": "Carbon, matte (on no model)",
+     "internal": "cmn_respray_int_trim1_carbon_matte"
+    },
+    {
+     "w": "43598a94",
+     "label": "Chrome",
+     "models": [
+      "walton",
+      "wymankitcar"
+     ],
+     "internal": "cmn_respray_int_trim1_metal_chrome"
+    },
+    {
+     "w": "9f2c2be3",
+     "label": "Satin chrome (on no model)",
+     "internal": "cmn_respray_int_trim1_metal_chrome_satin"
+    },
+    {
+     "w": "1a4f003f",
+     "label": "Shiny black plastic (on no model)",
+     "internal": "cmn_respray_int_trim1_plastic_shiny_black"
+    },
+    {
+     "w": "21cf6442",
+     "label": "Stainless steel (on no model)",
+     "internal": "cmn_respray_int_trim1_metal_stainless"
+    }
+   ]
+  },
+  {
+   "kind": "eng_cage",
+   "label": "Engine cage",
+   "options": [
+    {
+     "w": "74825f9d",
+     "label": "Finish 74825f9d",
+     "models": [
+      "airgator"
+     ]
+    },
+    {
+     "w": "85996e7b",
+     "label": "Finish 85996e7b",
+     "models": [
+      "airgator"
+     ]
+    },
+    {
+     "w": "95552146",
+     "label": "Finish 95552146",
+     "models": [
+      "airgator"
+     ]
+    },
+    {
+     "w": "ba634b38",
+     "label": "Finish ba634b38",
+     "models": [
+      "airgator"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "truckbed_body",
+   "label": "Truck bed body",
+   "options": [
+    {
+     "w": "10e5910d",
+     "label": "Finish 10e5910d",
+     "models": [
+      "benson",
+      "biff",
+      "guardiantx2",
+      "mb210",
+      "tiptruck",
+      "towtruck",
+      "trailers"
+     ]
+    },
+    {
+     "w": "231f3580",
+     "label": "Finish 231f3580",
+     "models": [
+      "towtruck",
+      "trailers"
+     ]
+    },
+    {
+     "w": "a48b385e",
+     "label": "Finish a48b385e",
+     "models": [
+      "guardiantx2",
+      "towtruck",
+      "trailers"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "truckbed_doors",
+   "label": "Truck bed doors",
+   "options": [
+    {
+     "w": "52a4e9a7",
+     "label": "Finish 52a4e9a7",
+     "models": [
+      "guardiantx2"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "truckbed_frame",
+   "label": "Truck bed frame",
+   "options": [
+    {
+     "w": "0ffeb7e8",
+     "label": "Finish 0ffeb7e8",
+     "models": [
+      "mule"
+     ]
+    },
+    {
+     "w": "316cce2a",
+     "label": "Finish 316cce2a",
+     "models": [
+      "mule"
+     ]
+    },
+    {
+     "w": "344dfa2a",
+     "label": "Finish 344dfa2a",
+     "models": [
+      "iota",
+      "mule",
+      "tiptruck"
+     ]
+    },
+    {
+     "w": "515b2ac5",
+     "label": "Finish 515b2ac5",
+     "models": [
+      "mule"
+     ]
+    },
+    {
+     "w": "65a562dc",
+     "label": "Finish 65a562dc",
+     "models": [
+      "mule"
+     ]
+    },
+    {
+     "w": "6a043b0a",
+     "label": "Finish 6a043b0a",
+     "models": [
+      "mule"
+     ]
+    },
+    {
+     "w": "80f6a294",
+     "label": "Finish 80f6a294",
+     "models": [
+      "mule",
+      "tiptruck",
+      "trailers"
+     ]
+    },
+    {
+     "w": "a8de9ccd",
+     "label": "Finish a8de9ccd",
+     "models": [
+      "benson",
+      "biff",
+      "guardiantx2",
+      "mb210",
+      "rubble",
+      "tiptruck",
+      "towtruck"
+     ]
+    },
+    {
+     "w": "b155f96b",
+     "label": "Finish b155f96b",
+     "models": [
+      "mule",
+      "tiptruck"
+     ]
+    },
+    {
+     "w": "be0c4728",
+     "label": "Finish be0c4728",
+     "models": [
+      "benson",
+      "towtruck",
+      "trailers"
+     ]
+    },
+    {
+     "w": "cc52e3b5",
+     "label": "Finish cc52e3b5",
+     "models": [
+      "benson",
+      "guardiantx2",
+      "tiptruck",
+      "trailers"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "wheel_rim_lip",
+   "label": "Rim lip",
+   "options": [
+    {
+     "w": "08179f1f",
+     "label": "Chrome",
+     "models": [
+      "toros",
+      "yosemite1500"
+     ],
+     "internal": "cmn_respray_wheel_rim_lip_chrome"
+    }
+   ]
+  }
+ ],
+ "presets": []
+}

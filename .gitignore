@@ -1,0 +1,44 @@
+# runtime data never belongs in git; only the shipped data files below
+data/*
+!/data/families/
+!/data/kyoworks_tested.json
+!/data/saveflow_names.json
+build_out/
+dist/
+__pycache__/
+*.pyc
+*.spec
+# except the KyoWorks release spec (scripts/kyoworks_build.py)
+!/packaging/kyoworks.spec
+.venv/
+.venv-build/
+.pytest_cache/
+.DS_Store
+# game car models and model packs (KyoWorks imports them in place from the user's own folder): never commit them
+*.glb
+*.gltf
+*.opts.json
+*.zip
+*.7z
+*.rar
+*.rpf
+*.ytd
+*.yft
+*.ydr
+CarModels/
+# saves (KyoWorks never reads one; keep them out anyway)
+*.sav
+*.save
+saves/
+# tokens, keys and local app config
+*.token
+token.hex
+*.pem
+*.key
+*.pfx
+*.p12
+.env
+.env.*
+kyoworks.json
+.claude/
+CLAUDE.md

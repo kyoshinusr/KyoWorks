@@ -1,0 +1,85 @@
+{
+ "format": "saveflow-family/1",
+ "id": "tints_more",
+ "label": "More tints",
+ "order": 69,
+ "note": "Window tints cmn_window_tints_black_50/70/100 (slot window_tints, 6 models; labels \"50% Black\", \"70% Black\") and indicator tints indicator_tint_front/rear_black_70 (PMP 700 only). In game option lists, never in a save; not offered. Untested: found by research, not tried on a console yet.",
+ "about": "Overnight research run 2026-12-13 (build_out/overnight, topic other): see build_out/overnight/other/notes.md",
+ "kinds": [
+  {
+   "kind": "indicator_tint_front",
+   "label": "indicator tint front",
+   "options": [
+    {
+     "w": "7023e483",
+     "label": "Indicator Tint Front Black 70",
+     "models": [
+      "pmp700"
+     ],
+     "internal": "indicator_tint_front_black_70",
+     "note": "joaat(indicator_tint_front_black_70)==7023e483; in the game option list (studio o, slot d0fabda3) of 1 model(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "indicator_tint_rear",
+   "label": "indicator tint rear",
+   "options": [
+    {
+     "w": "abef5466",
+     "label": "Indicator Tint Rear Black 70",
+     "models": [
+      "pmp700"
+     ],
+     "internal": "indicator_tint_rear_black_70",
+     "note": "joaat(indicator_tint_rear_black_70)==abef5466; in the game option list (studio o, slot d3e631b2) of 1 model(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "window_tints",
+   "label": "window tints",
+   "options": [
+    {
+     "w": "0da1fcc2",
+     "label": "Window Tints Black 100",
+     "models": [
+      "bison1800",
+      "burrito"
+     ],
+     "internal": "cmn_window_tints_black_100",
+     "note": "joaat(cmn_window_tints_black_100)==0da1fcc2; in the game option list (studio o, slot 84fc20a8) of 2 model(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "24f31682",
+     "label": "Window Tints Black 50",
+     "models": [
+      "calder",
+      "yakuruna"
+     ],
+     "internal": "cmn_window_tints_black_50",
+     "note": "joaat(cmn_window_tints_black_50)==24f31682; in the game option list (studio o, slot 84fc20a8) of 2 model(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "f480a342",
+     "label": "Window Tints Black 70",
+     "models": [
+      "dibnah",
+      "nepa"
+     ],
+     "internal": "cmn_window_tints_black_70",
+     "note": "joaat(cmn_window_tints_black_70)==f480a342; in the game option list (studio o, slot 84fc20a8) of 2 model(s); name from gpu_crack or sibling computation (overnight/other) Confidence: confirmed.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  }
+ ],
+ "presets": []
+}

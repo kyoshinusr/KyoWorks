@@ -1,0 +1,3488 @@
+{
+ "format": "saveflow-family/1",
+ "id": "parts_hidden",
+ "label": "Hidden parts (unsold)",
+ "order": 62,
+ "note": "Every word of a model's own game option list (upstream 1.60.1 studio-cars.json 'o') that no shop list, LOOSE list or SaveFlow family/partname offers, one kind per slot (stickers and liveries left to their own topics; a model's single chassis word left out). A pick swaps the word in, forced; also = the shop words of that slot on those models. confidence: confirmed = drawn by the 3D view AND used by a game variant recipe (garagevariants) or seen in a save; likely = drawn; guess = the 3D view cannot draw it (studio n: often stock/none placeholders, interior prop sets, non-visual). Untested in game. Slot names of hash-only slots cracked with gpu_crack (joaat-checked). Untested: found by research, not tried on a console yet.",
+ "about": "Overnight research run 2026-12-13 (build_out/overnight, topic slots): see build_out/overnight/slots/notes.md",
+ "kinds": [
+  {
+   "kind": "truckbed",
+   "label": "Truckbed (unsold)",
+   "options": [
+    {
+     "w": "a8b5aebc",
+     "label": "Stock Truck Bed",
+     "models": [
+      "bison"
+     ],
+     "internal": "bison_truckbed_pickup_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name bison_truckbed_pickup_01 (cracked-family) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "09c55592",
+     "label": "Stock Truck Bed",
+     "models": [
+      "bison1800"
+     ],
+     "internal": "bison1800_truckbed_pickup_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name bison1800_truckbed_pickup_01 (cracked-family) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "c9766167",
+     "label": "Stock Truck Bed",
+     "models": [
+      "bison3800"
+     ],
+     "internal": "bison3800_truckbed_pickup_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 2 game variant recipe(s): Bison 3800 bull bar (mission version); Bison 3800 off-road (mission version); name bison3800_truckbed_pickup_01 (cracked-family) Confidence: confirmed. Seen on: bison3800 ?.",
+     "tested": false
+    },
+    {
+     "w": "5a72592e",
+     "label": "Stock Truck Bed",
+     "models": [
+      "bison900"
+     ],
+     "internal": "bison900_truckbed_pickup_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): Gator Shack Bison; name bison900_truckbed_pickup_01 (cracked-family) Confidence: confirmed. Seen on: bison900 ZPN 8236.",
+     "tested": false
+    },
+    {
+     "w": "42ec4f53",
+     "label": "Stock Truck Bed",
+     "models": [
+      "bobcatxl"
+     ],
+     "internal": "bobcatxl_truckbed_pickup_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 2 game variant recipe(s): Beach Candy Bobcat; Flamingo Bobcat; name bobcatxl_truckbed_pickup_01 (cracked-family) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "b81f8be3",
+     "label": "Stock Truck Bed",
+     "models": [
+      "caracara4x4"
+     ],
+     "internal": "caracara4x4_truckbed_pickup_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 3 game variant recipe(s): Jackals Caracara; Old Glory Caracara; Smuggler Caracara; name caracara4x4_truckbed_pickup_01 (cracked-family) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "cbc45be8",
+     "label": "Stock Truck Bed",
+     "models": [
+      "contender"
+     ],
+     "internal": "contender_truckbed_pickup_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name contender_truckbed_pickup_01 (cracked-family) Confidence: confirmed. Seen on: contender ?, contender HY6 08P.",
+     "tested": false
+    },
+    {
+     "w": "ffff1dfa",
+     "label": "Stock Truck Bed",
+     "models": [
+      "declasse500"
+     ],
+     "internal": "declasse500_truckbed_pickup_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 2 game variant recipe(s): Applesauce Bobcat; Broken Oak Bobcat; name declasse500_truckbed_pickup_01 (cracked-family) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "44022630",
+     "label": "Truck Bed with Storage Enabled",
+     "models": [
+      "dominatorbuggy"
+     ],
+     "internal": "dominatorbuggy_truckbed_flatbed_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name dominatorbuggy_truckbed_flatbed_01 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "5dfd8634",
+     "label": "Double Spare Wheel Mount",
+     "models": [
+      "dominatorbuggy"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "026f3a9a",
+     "label": "Stock Truck Bed",
+     "models": [
+      "kamacho"
+     ],
+     "internal": "kamacho_truckbed_pickup_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name kamacho_truckbed_pickup_01 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "3c978c1f",
+     "label": "Marshall truckbed pickup 01",
+     "models": [
+      "marshall"
+     ],
+     "internal": "marshall_truckbed_pickup_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 3 game variant recipe(s): Beer Monster Marshall; DriveShaft Marshall; Venomous Marshall; name marshall_truckbed_pickup_01 (cracked-family) Confidence: confirmed. Seen on: marshall LIF TED.",
+     "tested": false
+    },
+    {
+     "w": "71631b3a",
+     "label": "Stock Truck Bed",
+     "models": [
+      "montagnepu"
+     ],
+     "internal": "montagnepu_truckbed_pickup_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name montagnepu_truckbed_pickup_01 (cracked-family) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "4b47f692",
+     "label": "Stock Truck Bed",
+     "models": [
+      "rancher"
+     ],
+     "internal": "rancher_truckbed_pickup_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 3 game variant recipe(s): Flower Powered Rancher; Mud Crasher Rancher; Red Apple Orchard Rancher; name rancher_truckbed_pickup_01 (cracked-family) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "ac441000",
+     "label": "Stock Truck Bed",
+     "models": [
+      "rebel"
+     ],
+     "internal": "rebel_truckbed_pickup_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 4 game variant recipe(s): Bret's Rebel; Busted Cheater Rebel; Cheshire Rebel; name rebel_truckbed_pickup_01 (cracked-family) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "69946493",
+     "label": "Stock Truck Bed",
+     "models": [
+      "reclaimer"
+     ],
+     "internal": "reclaimer_truckbed_pickup_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name reclaimer_truckbed_pickup_01 (cracked-family) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "2d6401b4",
+     "label": "'70 Reclaimer Truckbed 1 (unsold)",
+     "models": [
+      "reclaimerclassic"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): '70 Reclaimer (mission version ee6d0531) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "6194aa05",
+     "label": "Stock Truck Bed",
+     "models": [
+      "reclaimerclassic"
+     ],
+     "internal": "reclaimerclassic_truckbed_pickup_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 2 game variant recipe(s): '70 Reclaimer Tow (config 2); Finns Reclaimer; name reclaimerclassic_truckbed_pickup_01 (cracked-family) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "88e8935b",
+     "label": "'70 Reclaimer Truckbed 3 (unsold)",
+     "models": [
+      "reclaimerclassic"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): '70 Reclaimer (mission version 74b7bc25) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "f1717a7c",
+     "label": "'70 Reclaimer Truckbed 5 (unsold)",
+     "models": [
+      "reclaimerclassic"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 4 game variant recipe(s): '70 Reclaimer Tow (config 0); '70 Reclaimer Tow (config 1); '70 Reclaimer Tow (config 3) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "631523bb",
+     "label": "Stock Truck Bed",
+     "models": [
+      "sandking_4dr"
+     ],
+     "internal": "sandking_4dr_truckbed_pickup_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): AudaCity Sandking; name sandking_4dr_truckbed_pickup_01 (cracked-family) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "6a8c1d07",
+     "label": "Stock Truck Bed",
+     "models": [
+      "sandkingxt"
+     ],
+     "internal": "sandkingxt_truckbed_pickup_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name sandkingxt_truckbed_pickup_01 (cracked-family) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "be0dce28",
+     "label": "Stock Truck Bed",
+     "models": [
+      "slamvan"
+     ],
+     "internal": "slamvan_truckbed_pickup_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): Grady's Slamvan; name slamvan_truckbed_pickup_01 (cracked-family) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "1bc2aee6",
+     "label": "Stock Truck Bed",
+     "models": [
+      "walton"
+     ],
+     "internal": "walton_truckbed_pickup_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 4 game variant recipe(s): Blue Silk Walton; Fruit Outlet Walton; Gravekeeper Walton; name walton_truckbed_pickup_01 (cracked-family) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "7cb7d8d6",
+     "label": "Stock Truck Bed",
+     "models": [
+      "yosemite"
+     ],
+     "internal": "yosemite_truckbed_pickup_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): Mountain Yosemite; name yosemite_truckbed_pickup_01 (cracked-family) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "f9c86e7b",
+     "label": "Stock Truck Bed",
+     "models": [
+      "yosemite1500"
+     ],
+     "internal": "yosemite1500_truckbed_pickup_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): Beer Nuts Yosemite; name yosemite1500_truckbed_pickup_01 (cracked-family) Confidence: confirmed.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "interior",
+   "label": "Interior (unsold)",
+   "options": [
+    {
+     "w": "6b2d499f",
+     "label": "Montagne Interior 1 (unsold)",
+     "models": [
+      "montagne"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it Confidence: confirmed. Seen on: montagne SAV GAR.",
+     "tested": false
+    },
+    {
+     "w": "1dca7608",
+     "label": "Taxi Part PARTITION_01",
+     "models": [
+      "stanierg2"
+     ],
+     "internal": "stanierg2_taxi_partition_01",
+     "note": "joaat(stanierg2_taxi_partition_01)==1dca7608 (hash DB name); game list (studio o) of 1 model(s); in no game record; drawn by the 3D view. Taxi kit piece no shop sells: found while tracing the <model>_taxi_spec specs (second-order). Write with the taxi sign/adboard shop parts of the same model. r2_carangles. Confidence: likely.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "boot",
+   "label": "Boot (unsold)",
+   "options": [
+    {
+     "w": "1448f05f",
+     "label": "Dubsta Boot 1 (unsold)",
+     "models": [
+      "dubsta"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): Dubsta widebody (configuration 6) Confidence: confirmed. Seen on: dubsta ? (spawned), dubsta BD5 12L, dubsta BRA BUS, dubsta GG4 65Q (spawned), dubsta HF9 13P, dubsta IS6 43H (spawned).",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "wheelie_bar",
+   "label": "Wheelie bar (unsold)",
+   "options": [
+    {
+     "w": "5e489e66",
+     "label": "Reinforced Wheelie Bar",
+     "models": [
+      "coquette2"
+     ],
+     "internal": "coquette2_wheeliebar_mu_03",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name coquette2_wheeliebar_mu_03 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "79d25579",
+     "label": "Single Wheelie Bar",
+     "models": [
+      "coquette2"
+     ],
+     "internal": "coquette2_wheeliebar_mu_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name coquette2_wheeliebar_mu_01 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "887ef2d2",
+     "label": "Double Wheelie Bars",
+     "models": [
+      "coquette2"
+     ],
+     "internal": "coquette2_wheeliebar_mu_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name coquette2_wheeliebar_mu_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "095418fa",
+     "label": "Reinforced Wheelie Bar",
+     "models": [
+      "deviant"
+     ],
+     "internal": "deviant_wheeliebar_mu_03",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name deviant_wheeliebar_mu_03 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "50d727ff",
+     "label": "Single Wheelie Bar",
+     "models": [
+      "deviant"
+     ],
+     "internal": "deviant_wheeliebar_mu_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name deviant_wheeliebar_mu_01 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "7a967b7d",
+     "label": "Double Wheelie Bars",
+     "models": [
+      "deviant"
+     ],
+     "internal": "deviant_wheeliebar_mu_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name deviant_wheeliebar_mu_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "297c5f18",
+     "label": "Reinforced Wheelie Bar",
+     "models": [
+      "dominator"
+     ],
+     "internal": "dominator_wheeliebar_mu_03",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name dominator_wheeliebar_mu_03 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "42da11d3",
+     "label": "Single Wheelie Bar",
+     "models": [
+      "dominator"
+     ],
+     "internal": "dominator_wheeliebar_mu_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name dominator_wheeliebar_mu_01 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "732af274",
+     "label": "Double Wheelie Bars",
+     "models": [
+      "dominator"
+     ],
+     "internal": "dominator_wheeliebar_mu_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name dominator_wheeliebar_mu_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "6bde9122",
+     "label": "Double Wheelie Bars",
+     "models": [
+      "dominator7"
+     ],
+     "internal": "dominator7_wheeliebar_mu_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name dominator7_wheeliebar_mu_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "828dbe80",
+     "label": "Single Wheelie Bar",
+     "models": [
+      "dominator7"
+     ],
+     "internal": "dominator7_wheeliebar_mu_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name dominator7_wheeliebar_mu_01 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "dee1f727",
+     "label": "Reinforced Wheelie Bar",
+     "models": [
+      "dominator7"
+     ],
+     "internal": "dominator7_wheeliebar_mu_03",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name dominator7_wheeliebar_mu_03 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "3be6d0cf",
+     "label": "Single Wheelie Bar",
+     "models": [
+      "dominator9"
+     ],
+     "internal": "dominator9_wheeliebar_mu_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name dominator9_wheeliebar_mu_01 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "4600e517",
+     "label": "Reinforced Wheelie Bar",
+     "models": [
+      "dominator9"
+     ],
+     "internal": "dominator9_wheeliebar_mu_03",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name dominator9_wheeliebar_mu_03 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "4da5744c",
+     "label": "Double Wheelie Bars",
+     "models": [
+      "dominator9"
+     ],
+     "internal": "dominator9_wheeliebar_mu_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name dominator9_wheeliebar_mu_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "56a5e40e",
+     "label": "Double Wheelie Bars",
+     "models": [
+      "dominatorclassic"
+     ],
+     "internal": "dominatorclassic_wheeliebar_mu_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name dominatorclassic_wheeliebar_mu_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "e472ffa6",
+     "label": "Reinforced Wheelie Bar",
+     "models": [
+      "dominatorclassic"
+     ],
+     "internal": "dominatorclassic_wheeliebar_mu_03",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name dominatorclassic_wheeliebar_mu_03 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "e8e3088a",
+     "label": "Single Wheelie Bar",
+     "models": [
+      "dominatorclassic"
+     ],
+     "internal": "dominatorclassic_wheeliebar_mu_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name dominatorclassic_wheeliebar_mu_01 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "40f00acb",
+     "label": "Single Wheelie Bar",
+     "models": [
+      "ganado"
+     ],
+     "internal": "ganado_wheeliebar_mu_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name ganado_wheeliebar_mu_01 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "5d12c310",
+     "label": "Reinforced Wheelie Bar",
+     "models": [
+      "ganado"
+     ],
+     "internal": "ganado_wheeliebar_mu_03",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name ganado_wheeliebar_mu_03 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "b027693c",
+     "label": "Double Wheelie Bars",
+     "models": [
+      "ganado"
+     ],
+     "internal": "ganado_wheeliebar_mu_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name ganado_wheeliebar_mu_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "6bff1310",
+     "label": "Reinforced Wheelie Bar",
+     "models": [
+      "gauntlet4"
+     ],
+     "internal": "gauntlet4_wheeliebar_mu_03",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name gauntlet4_wheeliebar_mu_03 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "a4c5049b",
+     "label": "Double Wheelie Bars",
+     "models": [
+      "gauntlet4"
+     ],
+     "internal": "gauntlet4_wheeliebar_mu_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name gauntlet4_wheeliebar_mu_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "d696683d",
+     "label": "Single Wheelie Bar",
+     "models": [
+      "gauntlet4"
+     ],
+     "internal": "gauntlet4_wheeliebar_mu_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name gauntlet4_wheeliebar_mu_01 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "73601e31",
+     "label": "Reinforced Wheelie Bar",
+     "models": [
+      "gauntlet5"
+     ],
+     "internal": "gauntlet5_wheeliebar_mu_03",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name gauntlet5_wheeliebar_mu_03 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "8cecd14a",
+     "label": "Single Wheelie Bar",
+     "models": [
+      "gauntlet5"
+     ],
+     "internal": "gauntlet5_wheeliebar_mu_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name gauntlet5_wheeliebar_mu_01 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "9ebb74e7",
+     "label": "Double Wheelie Bars",
+     "models": [
+      "gauntlet5"
+     ],
+     "internal": "gauntlet5_wheeliebar_mu_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name gauntlet5_wheeliebar_mu_02 (hashdb) Confidence: confirmed. Seen on: gauntlet5 ?.",
+     "tested": false
+    },
+    {
+     "w": "9d183068",
+     "label": "Single Wheelie Bar",
+     "models": [
+      "impaler5"
+     ],
+     "internal": "impaler5_wheeliebar_mu_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name impaler5_wheeliebar_mu_01 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "acd34fde",
+     "label": "Double Wheelie Bars",
+     "models": [
+      "impaler5"
+     ],
+     "internal": "impaler5_wheeliebar_mu_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name impaler5_wheeliebar_mu_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "ba72eb1d",
+     "label": "Reinforced Wheelie Bar",
+     "models": [
+      "impaler5"
+     ],
+     "internal": "impaler5_wheeliebar_mu_03",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name impaler5_wheeliebar_mu_03 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "bf6cffe5",
+     "label": "Reinforced Wheelie Bar",
+     "models": [
+      "phoenix"
+     ],
+     "internal": "phoenix_wheeliebar_mu_03",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name phoenix_wheeliebar_mu_03 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "c0840213",
+     "label": "Double Wheelie Bars",
+     "models": [
+      "phoenix"
+     ],
+     "internal": "phoenix_wheeliebar_mu_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name phoenix_wheeliebar_mu_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "d1eea4e8",
+     "label": "Single Wheelie Bar",
+     "models": [
+      "phoenix"
+     ],
+     "internal": "phoenix_wheeliebar_mu_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name phoenix_wheeliebar_mu_01 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "4b07120b",
+     "label": "Double Wheelie Bars",
+     "models": [
+      "picador"
+     ],
+     "internal": "picador_wheeliebar_mu_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name picador_wheeliebar_mu_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "5d7bb6f4",
+     "label": "Reinforced Wheelie Bar",
+     "models": [
+      "picador"
+     ],
+     "internal": "picador_wheeliebar_mu_03",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name picador_wheeliebar_mu_03 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "76d869ad",
+     "label": "Single Wheelie Bar",
+     "models": [
+      "picador"
+     ],
+     "internal": "picador_wheeliebar_mu_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name picador_wheeliebar_mu_01 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "1cb253ee",
+     "label": "Double Wheelie Bars",
+     "models": [
+      "ruiner"
+     ],
+     "internal": "ruiner_wheeliebar_mu_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name ruiner_wheeliebar_mu_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "31ec7e62",
+     "label": "Single Wheelie Bar",
+     "models": [
+      "ruiner"
+     ],
+     "internal": "ruiner_wheeliebar_mu_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name ruiner_wheeliebar_mu_01 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "b74b8922",
+     "label": "Reinforced Wheelie Bar",
+     "models": [
+      "ruiner"
+     ],
+     "internal": "ruiner_wheeliebar_mu_03",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name ruiner_wheeliebar_mu_03 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "293bab0d",
+     "label": "Double Wheelie Bars",
+     "models": [
+      "stallion"
+     ],
+     "internal": "stallion_wheeliebar_mu_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): Rampant Stallion; name stallion_wheeliebar_mu_02 (hashdb) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "3b8a4faa",
+     "label": "Reinforced Wheelie Bar",
+     "models": [
+      "stallion"
+     ],
+     "internal": "stallion_wheeliebar_mu_03",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name stallion_wheeliebar_mu_03 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "8bfd708f",
+     "label": "Single Wheelie Bar",
+     "models": [
+      "stallion"
+     ],
+     "internal": "stallion_wheeliebar_mu_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name stallion_wheeliebar_mu_01 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "51b01d69",
+     "label": "Reinforced Wheelie Bar",
+     "models": [
+      "stanierg2"
+     ],
+     "internal": "stanierg2_wheeliebar_mu_03",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name stanierg2_wheeliebar_mu_03 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "5fe6b9d6",
+     "label": "Double Wheelie Bars",
+     "models": [
+      "stanierg2"
+     ],
+     "internal": "stanierg2_wheeliebar_mu_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name stanierg2_wheeliebar_mu_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "ed05d412",
+     "label": "Single Wheelie Bar",
+     "models": [
+      "stanierg2"
+     ],
+     "internal": "stanierg2_wheeliebar_mu_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name stanierg2_wheeliebar_mu_01 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "bcc9487d",
+     "label": "Reinforced Wheelie Bar",
+     "models": [
+      "transgressor"
+     ],
+     "internal": "transgressor_wheeliebar_mu_03",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name transgressor_wheeliebar_mu_03 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "ce81ebee",
+     "label": "Double Wheelie Bars",
+     "models": [
+      "transgressor"
+     ],
+     "internal": "transgressor_wheeliebar_mu_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name transgressor_wheeliebar_mu_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "eb99a63d",
+     "label": "Single Wheelie Bar",
+     "models": [
+      "transgressor"
+     ],
+     "internal": "transgressor_wheeliebar_mu_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name transgressor_wheeliebar_mu_01 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "0e4f5c06",
+     "label": "Reinforced Wheelie Bar",
+     "models": [
+      "tulip"
+     ],
+     "internal": "tulip_wheeliebar_mu_03",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name tulip_wheeliebar_mu_03 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "2bb116c9",
+     "label": "Single Wheelie Bar",
+     "models": [
+      "tulip"
+     ],
+     "internal": "tulip_wheeliebar_mu_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name tulip_wheeliebar_mu_01 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "46024b6b",
+     "label": "Double Wheelie Bars",
+     "models": [
+      "tulip"
+     ],
+     "internal": "tulip_wheeliebar_mu_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name tulip_wheeliebar_mu_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "9d730ab8",
+     "label": "Double Wheelie Bars",
+     "models": [
+      "tulip2"
+     ],
+     "internal": "tulip2_wheeliebar_mu_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name tulip2_wheeliebar_mu_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "aca9a925",
+     "label": "Single Wheelie Bar",
+     "models": [
+      "tulip2"
+     ],
+     "internal": "tulip2_wheeliebar_mu_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name tulip2_wheeliebar_mu_01 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "d0337038",
+     "label": "Reinforced Wheelie Bar",
+     "models": [
+      "tulip2"
+     ],
+     "internal": "tulip2_wheeliebar_mu_03",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name tulip2_wheeliebar_mu_03 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "0b8f4ba9",
+     "label": "Single Wheelie Bar",
+     "models": [
+      "vamos"
+     ],
+     "internal": "vamos_wheeliebar_mu_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name vamos_wheeliebar_mu_01 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "afcc9425",
+     "label": "Double Wheelie Bars",
+     "models": [
+      "vamos"
+     ],
+     "internal": "vamos_wheeliebar_mu_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name vamos_wheeliebar_mu_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "e29af9c1",
+     "label": "Reinforced Wheelie Bar",
+     "models": [
+      "vamos"
+     ],
+     "internal": "vamos_wheeliebar_mu_03",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name vamos_wheeliebar_mu_03 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "65d216b9",
+     "label": "Reinforced Wheelie Bar",
+     "models": [
+      "vigero3"
+     ],
+     "internal": "vigero3_wheeliebar_mu_03",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name vigero3_wheeliebar_mu_03 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "72f7b104",
+     "label": "Double Wheelie Bars",
+     "models": [
+      "vigero3"
+     ],
+     "internal": "vigero3_wheeliebar_mu_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name vigero3_wheeliebar_mu_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "89fcdf0e",
+     "label": "Single Wheelie Bar",
+     "models": [
+      "vigero3"
+     ],
+     "internal": "vigero3_wheeliebar_mu_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name vigero3_wheeliebar_mu_01 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "14d12e00",
+     "label": "Reinforced Wheelie Bar",
+     "models": [
+      "yosemite"
+     ],
+     "internal": "yosemite_wheeliebar_mu_03",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name yosemite_wheeliebar_mu_03 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "62cf49fb",
+     "label": "Double Wheelie Bars",
+     "models": [
+      "yosemite"
+     ],
+     "internal": "yosemite_wheeliebar_mu_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name yosemite_wheeliebar_mu_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "78fc7655",
+     "label": "Single Wheelie Bar",
+     "models": [
+      "yosemite"
+     ],
+     "internal": "yosemite_wheeliebar_mu_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name yosemite_wheeliebar_mu_01 (hashdb) Confidence: likely.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "sign_mesh",
+   "label": "Sign mesh (unsold)",
+   "options": [
+    {
+     "w": "7fdccdb8",
+     "label": "Volatus Sign mesh 2 (unsold)",
+     "models": [
+      "volatus"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): Atlantic Volatus Confidence: confirmed.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "interior_accessories",
+   "label": "Interior accessories (unsold)",
+   "options": [
+    {
+     "w": "53f3d5b0",
+     "label": "Boxville int acc deliveryshelving 02",
+     "models": [
+      "boxville"
+     ],
+     "internal": "boxville_int_acc_deliveryshelving_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): Cherry Popper Boxville; name boxville_int_acc_deliveryshelving_02 (hashdb) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "1d8396d4",
+     "label": "Burrito int acc cabinet 03",
+     "models": [
+      "burrito"
+     ],
+     "internal": "burrito_int_acc_cabinet_03",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): Truther Burrito; name burrito_int_acc_cabinet_03 (hashdb) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "4b427251",
+     "label": "Burrito int acc cabinet 02",
+     "models": [
+      "burrito"
+     ],
+     "internal": "burrito_int_acc_cabinet_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name burrito_int_acc_cabinet_02 (hashdb) Confidence: confirmed. Seen on: burrito DG9 74E.",
+     "tested": false
+    },
+    {
+     "w": "b6b46557",
+     "label": "Caddy rear footboard",
+     "models": [
+      "caddy"
+     ],
+     "internal": "caddy_rear_footboard",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 3 game variant recipe(s): Donk Caddy; Partytime Caddy; Punk Putter Caddy; name caddy_rear_footboard (hashdb) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "16a334a0",
+     "label": "Erode Interior accessories 1 (unsold)",
+     "models": [
+      "erode"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): Glacier Erode Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "5e00ca6b",
+     "label": "Mobilityscooter armrest",
+     "models": [
+      "mobilityscooter"
+     ],
+     "internal": "mobilityscooter_armrest",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 5 game variant recipe(s): Boomazoom (mission version 42bd8f69, config 1); Speedy Boomazoom (mission version, config 0); Donk Boomazoom; name mobilityscooter_armrest (hashdb) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "009a9996",
+     "label": "Montagne pol cargo partition 02",
+     "models": [
+      "montagne"
+     ],
+     "internal": "montagne_pol_cargo_partition_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name montagne_pol_cargo_partition_02 (hashdb) Confidence: confirmed. Seen on: montagne SAV GAR.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "rims_rear",
+   "label": "Rims rear (unsold)",
+   "options": [
+    {
+     "w": "b371e58d",
+     "label": "Street Blazer Rims rear 1 (unsold)",
+     "models": [
+      "blazer4"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 2 game variant recipe(s): Chrome Street Blazer; Tormentor Street Blazer Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "98c69775",
+     "label": "'90 Elegy Rims rear 2 (unsold)",
+     "models": [
+      "elegy"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): Drifter Elegy Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "55aef031",
+     "label": "Rims rear 1 (unsold)",
+     "models": [
+      "mobilityscooter"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): Lowrider Boomazoom Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "ff1e5754",
+     "label": "Rims rear 2 (unsold)",
+     "models": [
+      "mobilityscooter"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): Yesteryear Boomazoom Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "9cba682a",
+     "label": "Picador rear rim (unverified name)",
+     "models": [
+      "picador"
+     ],
+     "note": "Run #2 check: the earlier name was a hash collision (free_memory_for_high_quality_photo); name dropped. in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): Caliente Picador; name free_memory_for_high_quality_photo (hashdb) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "8cda00db",
+     "label": "'84 Rebel Rims rear 1 (unsold)",
+     "models": [
+      "rebel"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): Trash Rebel Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "9b3ac8f8",
+     "label": "'82 Ruiner Rims rear 2 (unsold)",
+     "models": [
+      "ruiner"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): Turbo Ruiner Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "e827fa2d",
+     "label": "'68 Stallion Rims rear 1 (unsold)",
+     "models": [
+      "stallion"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): Apocalypse Stallion Confidence: confirmed.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "slot_1c85a733",
+   "label": "Slot 1c85a733 (unsold)",
+   "options": [
+    {
+     "w": "9cabdbdd",
+     "label": "FR36 Slot 1c85a733 2 (unsold)",
+     "models": [
+      "fr36"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it Confidence: confirmed. Seen on: fr36 HS3 34Q.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "bike_rear_extras",
+   "label": "Bike rear extras (unsold)",
+   "options": [
+    {
+     "w": "726b119c",
+     "label": "Added Reflectors",
+     "models": [
+      "blazer4"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "95e0d887",
+     "label": "Cargo Bar",
+     "models": [
+      "blazer4"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "a432f52b",
+     "label": "Roll Bar",
+     "models": [
+      "blazer4"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "1c5fd0e6",
+     "label": "Splatter Guard",
+     "models": [
+      "enduro"
+     ],
+     "internal": "enduro_rear_extras_offrbk_04",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name enduro_rear_extras_offrbk_04 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "2e5874d7",
+     "label": "Cargo Bar",
+     "models": [
+      "enduro"
+     ],
+     "internal": "enduro_rear_extras_offrbk_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name enduro_rear_extras_offrbk_01 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "b74dcc20",
+     "label": "Rugged Panniers",
+     "models": [
+      "fcr"
+     ],
+     "internal": "fcr_rear_extras_allbk_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name fcr_rear_extras_allbk_01 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "dcb69709",
+     "label": "Rear Box",
+     "models": [
+      "fcr"
+     ],
+     "internal": "fcr_rear_extras_allbk_03",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name fcr_rear_extras_allbk_03 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "e56da877",
+     "label": "Box Panniers",
+     "models": [
+      "fcr"
+     ],
+     "internal": "fcr_rear_extras_allbk_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name fcr_rear_extras_allbk_02 (cracked-known-neighbour) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "78a7e150",
+     "label": "Cargo Bar",
+     "models": [
+      "manchez"
+     ],
+     "internal": "manchez_rear_extras_offrbk_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name manchez_rear_extras_offrbk_01 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "4f97bf83",
+     "label": "Rear Box",
+     "models": [
+      "nimbe"
+     ],
+     "internal": "nimbe_rear_extras_scootbk_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name nimbe_rear_extras_scootbk_01 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "735006f3",
+     "label": "Pizza Box",
+     "models": [
+      "nimbe"
+     ],
+     "internal": "nimbe_rear_extras_scootbk_03",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name nimbe_rear_extras_scootbk_03 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "8115a27e",
+     "label": "Delivery Service",
+     "models": [
+      "nimbe"
+     ],
+     "internal": "nimbe_rear_extras_scootbk_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name nimbe_rear_extras_scootbk_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "40741efc",
+     "label": "Rear Box",
+     "models": [
+      "ragno"
+     ],
+     "internal": "ragno_rear_extras_scootbk_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name ragno_rear_extras_scootbk_01 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "5b09d427",
+     "label": "Pizza Box",
+     "models": [
+      "ragno"
+     ],
+     "internal": "ragno_rear_extras_scootbk_03",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name ragno_rear_extras_scootbk_03 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "6acb73aa",
+     "label": "Delivery Service",
+     "models": [
+      "ragno"
+     ],
+     "internal": "ragno_rear_extras_scootbk_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name ragno_rear_extras_scootbk_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "0e8b6b67",
+     "label": "Cargo Bar",
+     "models": [
+      "sanchez"
+     ],
+     "internal": "sanchez_rear_extras_offrbk_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name sanchez_rear_extras_offrbk_01 (hashdb) Confidence: confirmed. Seen on: sanchez ?.",
+     "tested": false
+    },
+    {
+     "w": "68c00f0a",
+     "label": "Classic Panniers",
+     "models": [
+      "sovereign107"
+     ],
+     "internal": "sovereign107_rear_extras_tourbk_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name sovereign107_rear_extras_tourbk_01 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "84b22d05",
+     "label": "Rugged Panniers",
+     "models": [
+      "sovereign107"
+     ],
+     "internal": "sovereign107_rear_extras_allbk_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name sovereign107_rear_extras_allbk_01 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "bd3e3805",
+     "label": "Box Panniers",
+     "models": [
+      "sovereign107"
+     ],
+     "internal": "sovereign107_rear_extras_tourbk_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name sovereign107_rear_extras_tourbk_02 (hashdb) Confidence: likely.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "badges",
+   "label": "Badges (unsold)",
+   "options": [
+    {
+     "w": "5264ed3a",
+     "label": "Burrito badge",
+     "models": [
+      "burrito"
+     ],
+     "internal": "burrito_badge",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 2 game variant recipe(s): Bugstars Burrito; Truther Burrito; name burrito_badge (cracked-family) Confidence: confirmed. Seen on: burrito DG9 74E.",
+     "tested": false
+    },
+    {
+     "w": "a4821563",
+     "label": "Fcr badge",
+     "models": [
+      "fcr"
+     ],
+     "internal": "fcr_badge",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): Booty FCR 1000; name fcr_badge (cracked-family) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "54ef7911",
+     "label": "Hermes badge",
+     "models": [
+      "hermes"
+     ],
+     "internal": "hermes_badge",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): Cuban Hermes; name hermes_badge (cracked-family) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "30b102c8",
+     "label": "Picador badge",
+     "models": [
+      "picador"
+     ],
+     "internal": "picador_badge",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 3 game variant recipe(s): Battler Picador; Caliente Picador; Seafoam Picador; name picador_badge (cracked-family) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "90f24242",
+     "label": "Rancher wing badge",
+     "models": [
+      "rancher"
+     ],
+     "internal": "rancher_wing_badge",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): Red Apple Orchard Rancher; name rancher_wing_badge (cracked-family) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "992d4507",
+     "label": "Rancher badge",
+     "models": [
+      "rancher"
+     ],
+     "internal": "rancher_badge",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): Flower Powered Rancher; name rancher_badge (cracked-family) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "06115ecf",
+     "label": "Shifter door dside r badge",
+     "models": [
+      "shifter"
+     ],
+     "internal": "shifter_door_dside_r_badge",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name shifter_door_dside_r_badge (hashdb) Confidence: confirmed. Seen on: shifter HO5 37R.",
+     "tested": false
+    },
+    {
+     "w": "91668a9d",
+     "label": "Shifter badge",
+     "models": [
+      "shifter"
+     ],
+     "internal": "shifter_badge",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): Shrimp and Save Shifter; name shifter_badge (cracked-family) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "1632ee8b",
+     "label": "Sovereign107 badge",
+     "models": [
+      "sovereign107"
+     ],
+     "internal": "sovereign107_badge",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 2 game variant recipe(s): DriveShaft Sovereign; Peacock Sovereign; name sovereign107_badge (cracked-family) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "dbebd56d",
+     "label": "Yougaxl badge",
+     "models": [
+      "yougaxl"
+     ],
+     "internal": "yougaxl_badge",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 5 game variant recipe(s): Acid Youga; Circles of Hell Youga; DriveShaft Youga; name yougaxl_badge (cracked-family) Confidence: confirmed.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "truckbed_extras",
+   "label": "Truckbed extras (unsold)",
+   "options": [
+    {
+     "w": "457b302b",
+     "label": "Double Spare Wheel Mount",
+     "models": [
+      "bison"
+     ],
+     "internal": "bison_tb_ext_offr_04",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name bison_tb_ext_offr_04 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "b6371199",
+     "label": "Spare Wheel Mount",
+     "models": [
+      "bison"
+     ],
+     "internal": "bison_tb_ext_offr_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name bison_tb_ext_offr_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "35f30be6",
+     "label": "Double Spare Wheel Mount",
+     "models": [
+      "bison1800"
+     ],
+     "internal": "bison1800_tb_ext_offr_04",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name bison1800_tb_ext_offr_04 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "4f573e8e",
+     "label": "Spare Wheel Mount",
+     "models": [
+      "bison1800"
+     ],
+     "internal": "bison1800_tb_ext_offr_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name bison1800_tb_ext_offr_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "06707667",
+     "label": "Double Spare Wheel Mount",
+     "models": [
+      "bison3800"
+     ],
+     "internal": "bison3800_tb_ext_offr_04",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name bison3800_tb_ext_offr_04 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "eac8bf18",
+     "label": "Spare Wheel Mount",
+     "models": [
+      "bison3800"
+     ],
+     "internal": "bison3800_tb_ext_offr_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name bison3800_tb_ext_offr_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "866764fc",
+     "label": "Double Spare Wheel Mount",
+     "models": [
+      "bison900"
+     ],
+     "internal": "bison900_tb_ext_offr_04",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name bison900_tb_ext_offr_04 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "c5fee41e",
+     "label": "Spare Wheel Mount",
+     "models": [
+      "bison900"
+     ],
+     "internal": "bison900_tb_ext_offr_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name bison900_tb_ext_offr_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "243aee97",
+     "label": "Spare Wheel Mount",
+     "models": [
+      "bobcatxl"
+     ],
+     "internal": "bobcatxl_tb_ext_offr_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name bobcatxl_tb_ext_offr_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "ee5f02e8",
+     "label": "Double Spare Wheel Mount",
+     "models": [
+      "bobcatxl"
+     ],
+     "internal": "bobcatxl_tb_ext_offr_04",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name bobcatxl_tb_ext_offr_04 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "441b81f0",
+     "label": "Spare Wheel Mount",
+     "models": [
+      "caracara4x4"
+     ],
+     "internal": "caracara4x4_tb_ext_offr_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name caracara4x4_tb_ext_offr_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "a737c827",
+     "label": "Double Spare Wheel Mount",
+     "models": [
+      "caracara4x4"
+     ],
+     "internal": "caracara4x4_tb_ext_offr_04",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name caracara4x4_tb_ext_offr_04 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "02699a7a",
+     "label": "Double Spare Wheel Mount",
+     "models": [
+      "contender"
+     ],
+     "internal": "contender_tb_ext_offr_04",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name contender_tb_ext_offr_04 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "26b06303",
+     "label": "Spare Wheel Mount",
+     "models": [
+      "contender"
+     ],
+     "internal": "contender_tb_ext_offr_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name contender_tb_ext_offr_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "9a4ba04f",
+     "label": "Spare Wheel Mount",
+     "models": [
+      "crawler"
+     ],
+     "internal": "crawler_tb_ext_offr_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): Nancy's Crawler; name crawler_tb_ext_offr_02 (hashdb) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "68d5181b",
+     "label": "Double Spare Wheel Mount",
+     "models": [
+      "montagnepu"
+     ],
+     "internal": "montagnepu_tb_ext_offr_04",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name montagnepu_tb_ext_offr_04 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "adaf21de",
+     "label": "Spare Wheel Mount",
+     "models": [
+      "montagnepu"
+     ],
+     "internal": "montagnepu_tb_ext_offr_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name montagnepu_tb_ext_offr_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "2cd3f4e4",
+     "label": "Double Spare Wheel Mount",
+     "models": [
+      "rancher"
+     ],
+     "internal": "rancher_tb_ext_offr_04",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name rancher_tb_ext_offr_04 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "c287204c",
+     "label": "Spare Wheel Mount",
+     "models": [
+      "rancher"
+     ],
+     "internal": "rancher_tb_ext_offr_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name rancher_tb_ext_offr_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "1524eb9a",
+     "label": "Double Spare Wheel Mount",
+     "models": [
+      "rebel"
+     ],
+     "internal": "rebel_tb_ext_offr_04",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name rebel_tb_ext_offr_04 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "48d1d303",
+     "label": "Spare Wheel Mount",
+     "models": [
+      "rebel"
+     ],
+     "internal": "rebel_tb_ext_offr_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): Cheshire Rebel; name rebel_tb_ext_offr_02 (hashdb) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "62461da4",
+     "label": "Double Spare Wheel Mount",
+     "models": [
+      "reclaimer"
+     ],
+     "internal": "reclaimer_tb_ext_offr_04",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name reclaimer_tb_ext_offr_04 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "bdfe5513",
+     "label": "Spare Wheel Mount",
+     "models": [
+      "reclaimer"
+     ],
+     "internal": "reclaimer_tb_ext_offr_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name reclaimer_tb_ext_offr_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "30f923f3",
+     "label": "Spare Wheel Mount",
+     "models": [
+      "reclaimerclassic"
+     ],
+     "internal": "reclaimerclassic_tb_ext_offr_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name reclaimerclassic_tb_ext_offr_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "5313e828",
+     "label": "Double Spare Wheel Mount",
+     "models": [
+      "reclaimerclassic"
+     ],
+     "internal": "reclaimerclassic_tb_ext_offr_04",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name reclaimerclassic_tb_ext_offr_04 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "2458619e",
+     "label": "Spare Wheel Mount",
+     "models": [
+      "riata"
+     ],
+     "internal": "riata_tb_ext_offr_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name riata_tb_ext_offr_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "cfae384b",
+     "label": "Double Spare Wheel Mount",
+     "models": [
+      "riata"
+     ],
+     "internal": "riata_tb_ext_offr_04",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name riata_tb_ext_offr_04 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "0f4993ce",
+     "label": "Spare Wheel Mount",
+     "models": [
+      "sandking_4dr"
+     ],
+     "internal": "sandking_4dr_tb_ext_offr_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name sandking_4dr_tb_ext_offr_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "aab2caa2",
+     "label": "Double Spare Wheel Mount",
+     "models": [
+      "sandking_4dr"
+     ],
+     "internal": "sandking_4dr_tb_ext_offr_04",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name sandking_4dr_tb_ext_offr_04 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "7c4e9ea4",
+     "label": "Spare Wheel Mount",
+     "models": [
+      "sandkingxt"
+     ],
+     "internal": "sandkingxt_tb_ext_offr_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name sandkingxt_tb_ext_offr_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "9999d93a",
+     "label": "Double Spare Wheel Mount",
+     "models": [
+      "sandkingxt"
+     ],
+     "internal": "sandkingxt_tb_ext_offr_04",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name sandkingxt_tb_ext_offr_04 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "199f6541",
+     "label": "Double Spare Wheel Mount",
+     "models": [
+      "walton"
+     ],
+     "internal": "walton_tb_ext_offr_04",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name walton_tb_ext_offr_04 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "3d122c2a",
+     "label": "Spare Wheel Mount",
+     "models": [
+      "walton"
+     ],
+     "internal": "walton_tb_ext_offr_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name walton_tb_ext_offr_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "0c33dbf8",
+     "label": "Spare Wheel Mount",
+     "models": [
+      "yosemite1500"
+     ],
+     "internal": "yosemite1500_tb_ext_offr_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name yosemite1500_tb_ext_offr_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "273b9217",
+     "label": "Double Spare Wheel Mount",
+     "models": [
+      "yosemite1500"
+     ],
+     "internal": "yosemite1500_tb_ext_offr_04",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name yosemite1500_tb_ext_offr_04 (hashdb) Confidence: likely.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "bike_sumpguard",
+   "label": "Bike sumpguard (unsold)",
+   "options": [
+    {
+     "w": "653e5761",
+     "label": "Simple Sump Guard",
+     "models": [
+      "aphid"
+     ],
+     "internal": "aphid_sumpguard_offrbk_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name aphid_sumpguard_offrbk_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "cc46cc72",
+     "label": "Weight-Saving Sump Guard",
+     "models": [
+      "aphid"
+     ],
+     "internal": "aphid_sumpguard_allbk_03",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name aphid_sumpguard_allbk_03 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "f905a5f3",
+     "label": "Lightweight Sump Guard",
+     "models": [
+      "aphid"
+     ],
+     "internal": "aphid_sumpguard_allbk_06",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name aphid_sumpguard_allbk_06 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "1520a372",
+     "label": "Weight-Saving Sump Guard",
+     "models": [
+      "avarus"
+     ],
+     "internal": "avarus_sumpguard_allbk_03",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name avarus_sumpguard_allbk_03 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "4c869219",
+     "label": "Lightweight Sump Guard",
+     "models": [
+      "avarus"
+     ],
+     "internal": "avarus_sumpguard_allbk_06",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name avarus_sumpguard_allbk_06 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "717935d1",
+     "label": "Custom Chopped Sump Guard",
+     "models": [
+      "avarus"
+     ],
+     "internal": "avarus_sumpguard_chopbk_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): Final Chapter Avarus; name avarus_sumpguard_chopbk_01 (hashdb) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "342d6abe",
+     "label": "Heavy Duty Sump Guard",
+     "models": [
+      "cliffhanger"
+     ],
+     "internal": "cliffhanger_sumpguard_allbk_04",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name cliffhanger_sumpguard_allbk_04 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "58c833f3",
+     "label": "Lightweight Sump Guard",
+     "models": [
+      "cliffhanger"
+     ],
+     "internal": "cliffhanger_sumpguard_allbk_06",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name cliffhanger_sumpguard_allbk_06 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "b37ce95b",
+     "label": "Custom Sump Guard",
+     "models": [
+      "cliffhanger"
+     ],
+     "internal": "cliffhanger_sumpguard_allbk_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name cliffhanger_sumpguard_allbk_01 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "8e40962b",
+     "label": "Weight-Saving Sump Guard",
+     "models": [
+      "enduro"
+     ],
+     "internal": "enduro_sumpguard_allbk_03",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name enduro_sumpguard_allbk_03 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "aae64f76",
+     "label": "Custom Sump Guard",
+     "models": [
+      "enduro"
+     ],
+     "internal": "enduro_sumpguard_allbk_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name enduro_sumpguard_allbk_01 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "efabd900",
+     "label": "Off-Road Sump Guard",
+     "models": [
+      "enduro"
+     ],
+     "internal": "enduro_sumpguard_allbk_05",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name enduro_sumpguard_allbk_05 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "6ed72568",
+     "label": "Off-Road Sump Guard",
+     "models": [
+      "esskey"
+     ],
+     "internal": "esskey_sumpguard_allbk_05",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name esskey_sumpguard_allbk_05 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "d9a0fafa",
+     "label": "Heavy Duty Sump Guard",
+     "models": [
+      "esskey"
+     ],
+     "internal": "esskey_sumpguard_allbk_04",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name esskey_sumpguard_allbk_04 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "e3199f1b",
+     "label": "Piped Sump Guard",
+     "models": [
+      "esskey"
+     ],
+     "internal": "esskey_sumpguard_offrbk_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name esskey_sumpguard_offrbk_01 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "5b469c5f",
+     "label": "Off-Road Sump Guard",
+     "models": [
+      "fcr"
+     ],
+     "internal": "fcr_sumpguard_allbk_05",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name fcr_sumpguard_allbk_05 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "6f00c3d3",
+     "label": "Heavy Duty Sump Guard",
+     "models": [
+      "fcr"
+     ],
+     "internal": "fcr_sumpguard_allbk_04",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name fcr_sumpguard_allbk_04 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "c29d3f2c",
+     "label": "Rugged Sump Guard",
+     "models": [
+      "manchez"
+     ],
+     "internal": "manchez_sumpguard_allbk_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name manchez_sumpguard_allbk_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "d176dcdf",
+     "label": "Off-Road Sump Guard",
+     "models": [
+      "manchez"
+     ],
+     "internal": "manchez_sumpguard_allbk_05",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): Pacific Manchez; name manchez_sumpguard_allbk_05 (hashdb) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "df307852",
+     "label": "Heavy Duty Sump Guard",
+     "models": [
+      "manchez"
+     ],
+     "internal": "manchez_sumpguard_allbk_04",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name manchez_sumpguard_allbk_04 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "03b6073c",
+     "label": "Rugged Sump Guard",
+     "models": [
+      "nightblade2"
+     ],
+     "internal": "nightblade2_sumpguard_allbk_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name nightblade2_sumpguard_allbk_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "9b637f6d",
+     "label": "Touring Sump Guard",
+     "models": [
+      "nightblade2"
+     ],
+     "internal": "nightblade2_sumpguard_tourbk_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name nightblade2_sumpguard_tourbk_01 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "b9b27336",
+     "label": "Lightweight Sump Guard",
+     "models": [
+      "nightblade2"
+     ],
+     "internal": "nightblade2_sumpguard_allbk_06",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name nightblade2_sumpguard_allbk_06 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "42bd327a",
+     "label": "Heavy Duty Sump Guard",
+     "models": [
+      "sanchez"
+     ],
+     "internal": "sanchez_sumpguard_allbk_04",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): Sunset Sanchez; name sanchez_sumpguard_allbk_04 (hashdb) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "4a35c16b",
+     "label": "Custom Sump Guard",
+     "models": [
+      "sanchez"
+     ],
+     "internal": "sanchez_sumpguard_allbk_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): Royal Sanchez; name sanchez_sumpguard_allbk_01 (hashdb) Confidence: confirmed. Seen on: sanchez ?.",
+     "tested": false
+    },
+    {
+     "w": "fd81a800",
+     "label": "Weight-Saving Sump Guard",
+     "models": [
+      "sanchez"
+     ],
+     "internal": "sanchez_sumpguard_allbk_03",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): Pharaoh Sanchez; name sanchez_sumpguard_allbk_03 (hashdb) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "12a9f01c",
+     "label": "Rugged Sump Guard",
+     "models": [
+      "sovereign107"
+     ],
+     "internal": "sovereign107_sumpguard_allbk_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): DriveShaft Sovereign; name sovereign107_sumpguard_allbk_02 (hashdb) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "bc6e43a6",
+     "label": "Lightweight Sump Guard",
+     "models": [
+      "sovereign107"
+     ],
+     "internal": "sovereign107_sumpguard_allbk_06",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): Blood Fever Sovereign; name sovereign107_sumpguard_allbk_06 (hashdb) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "d0856bd4",
+     "label": "Weight-Saving Sump Guard",
+     "models": [
+      "sovereign107"
+     ],
+     "internal": "sovereign107_sumpguard_allbk_03",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 2 game variant recipe(s): Obsidian Sovereign; Peacock Sovereign; name sovereign107_sumpguard_allbk_03 (hashdb) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "9c64d5c5",
+     "label": "Lightweight Sump Guard",
+     "models": [
+      "zombieb"
+     ],
+     "internal": "zombieb_sumpguard_allbk_06",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): Dirt Rocket Zombie Bobber; name zombieb_sumpguard_allbk_06 (hashdb) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "d51c4733",
+     "label": "Rugged Sump Guard",
+     "models": [
+      "zombieb"
+     ],
+     "internal": "zombieb_sumpguard_allbk_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): Oxygen Zombie Bobber; name zombieb_sumpguard_allbk_02 (hashdb) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "e349e38e",
+     "label": "Weight-Saving Sump Guard",
+     "models": [
+      "zombieb"
+     ],
+     "internal": "zombieb_sumpguard_allbk_03",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name zombieb_sumpguard_allbk_03 (hashdb) Confidence: likely.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "drag_chute",
+   "label": "Drag chute (unsold)",
+   "options": [
+    {
+     "w": "e08d1337",
+     "label": "Drag Chute",
+     "models": [
+      "coquette2"
+     ],
+     "internal": "coquette2_drag_chute_mu_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name coquette2_drag_chute_mu_01 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "279ffb75",
+     "label": "Drag Chute",
+     "models": [
+      "deviant"
+     ],
+     "internal": "deviant_drag_chute_mu_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name deviant_drag_chute_mu_01 (cracked-family) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "a4040bee",
+     "label": "Drag Chute",
+     "models": [
+      "dominator"
+     ],
+     "internal": "dominator_drag_chute_mu_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name dominator_drag_chute_mu_01 (cracked-family) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "b13f582c",
+     "label": "Drag Chute",
+     "models": [
+      "dominator7"
+     ],
+     "internal": "dominator7_drag_chute_mu_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name dominator7_drag_chute_mu_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "bd81ecd3",
+     "label": "Drag Chute",
+     "models": [
+      "dominator9"
+     ],
+     "internal": "dominator9_drag_chute_mu_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name dominator9_drag_chute_mu_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "59c37949",
+     "label": "Drag Chute",
+     "models": [
+      "dominatorclassic"
+     ],
+     "internal": "dominatorclassic_drag_chute_mu_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name dominatorclassic_drag_chute_mu_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "1c479239",
+     "label": "Drag Chute",
+     "models": [
+      "ganado"
+     ],
+     "internal": "ganado_drag_chute_mu_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name ganado_drag_chute_mu_01 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "883b44ac",
+     "label": "Drag Chute",
+     "models": [
+      "gauntlet4"
+     ],
+     "internal": "gauntlet4_drag_chute_mu_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name gauntlet4_drag_chute_mu_01 (cracked-family) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "cf649b99",
+     "label": "Drag Chute",
+     "models": [
+      "gauntlet5"
+     ],
+     "internal": "gauntlet5_drag_chute_mu_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name gauntlet5_drag_chute_mu_02 (hashdb) Confidence: confirmed. Seen on: gauntlet5 ?.",
+     "tested": false
+    },
+    {
+     "w": "12b20fda",
+     "label": "Drag Chute",
+     "models": [
+      "impaler5"
+     ],
+     "internal": "impaler5_drag_chute_mu_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name impaler5_drag_chute_mu_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "c1d34163",
+     "label": "Drag Chute",
+     "models": [
+      "phoenix"
+     ],
+     "internal": "phoenix_drag_chute_mu_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name phoenix_drag_chute_mu_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "21032b77",
+     "label": "Drag Chute",
+     "models": [
+      "picador"
+     ],
+     "internal": "picador_drag_chute_mu_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name picador_drag_chute_mu_01 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "dccaa581",
+     "label": "Drag Chute",
+     "models": [
+      "ruiner"
+     ],
+     "internal": "ruiner_drag_chute_mu_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name ruiner_drag_chute_mu_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "4ef8c754",
+     "label": "Drag Chute",
+     "models": [
+      "stallion"
+     ],
+     "internal": "stallion_drag_chute_mu_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name stallion_drag_chute_mu_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "73b2fdd6",
+     "label": "Drag Chute",
+     "models": [
+      "stanierg2"
+     ],
+     "internal": "stanierg2_drag_chute_mu_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name stanierg2_drag_chute_mu_01 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "6851cb76",
+     "label": "Drag Chute",
+     "models": [
+      "transgressor"
+     ],
+     "internal": "transgressor_drag_chute_mu_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name transgressor_drag_chute_mu_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "a4beecec",
+     "label": "Drag Chute",
+     "models": [
+      "tulip"
+     ],
+     "internal": "tulip_drag_chute_mu_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name tulip_drag_chute_mu_01 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "4f6de7d5",
+     "label": "Drag Chute",
+     "models": [
+      "tulip2"
+     ],
+     "internal": "tulip2_drag_chute_mu_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name tulip2_drag_chute_mu_01 (cracked-family) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "747f186f",
+     "label": "Drag Chute",
+     "models": [
+      "vamos"
+     ],
+     "internal": "vamos_drag_chute_mu_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name vamos_drag_chute_mu_01 (cracked-family) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "3799b958",
+     "label": "Drag Chute",
+     "models": [
+      "vigero3"
+     ],
+     "internal": "vigero3_drag_chute_mu_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name vigero3_drag_chute_mu_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "a103a6fe",
+     "label": "Drag Chute",
+     "models": [
+      "yosemite"
+     ],
+     "internal": "yosemite_drag_chute_mu_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name yosemite_drag_chute_mu_01 (hashdb) Confidence: likely.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "bike_sissybar",
+   "label": "Bike sissybar (unsold)",
+   "options": [
+    {
+     "w": "1ad4748a",
+     "label": "Simple Chopper Sissy Bar",
+     "models": [
+      "avarus"
+     ],
+     "internal": "avarus_sissybar_chopbk_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name avarus_sissybar_chopbk_01 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "c189c202",
+     "label": "Piped Sissy Bar",
+     "models": [
+      "avarus"
+     ],
+     "internal": "avarus_sissybar_chopbk_03",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name avarus_sissybar_chopbk_03 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "d3d0668f",
+     "label": "Padded Chopper Sissy Bar",
+     "models": [
+      "avarus"
+     ],
+     "internal": "avarus_sissybar_chopbk_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name avarus_sissybar_chopbk_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "a70bbba8",
+     "label": "Padded Sissy Bar",
+     "models": [
+      "fcr"
+     ],
+     "internal": "fcr_sissybar_allbk_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name fcr_sissybar_allbk_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "bca4e6da",
+     "label": "Simple Padded Sissy Bar",
+     "models": [
+      "fcr"
+     ],
+     "internal": "fcr_sissybar_allbk_03",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name fcr_sissybar_allbk_03 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "df4eac31",
+     "label": "Simple Sissy Bar",
+     "models": [
+      "fcr"
+     ],
+     "internal": "fcr_sissybar_allbk_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name fcr_sissybar_allbk_01 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "43f367c3",
+     "label": "Simple Sissy Bar",
+     "models": [
+      "nightblade2"
+     ],
+     "internal": "nightblade2_sissybar_allbk_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name nightblade2_sissybar_allbk_01 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "b1e14395",
+     "label": "Simple Padded Sissy Bar",
+     "models": [
+      "nightblade2"
+     ],
+     "internal": "nightblade2_sissybar_allbk_03",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name nightblade2_sissybar_allbk_03 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "c39ae708",
+     "label": "Padded Sissy Bar",
+     "models": [
+      "nightblade2"
+     ],
+     "internal": "nightblade2_sissybar_allbk_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name nightblade2_sissybar_allbk_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "3c0293ff",
+     "label": "Sissy Bar with Cargo Bars",
+     "models": [
+      "nimbe"
+     ],
+     "internal": "nimbe_sissybar_scootbk_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name nimbe_sissybar_scootbk_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "447024de",
+     "label": "Padded Sissy Bar",
+     "models": [
+      "nimbe"
+     ],
+     "internal": "nimbe_sissybar_scootbk_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name nimbe_sissybar_scootbk_01 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "4dbc3772",
+     "label": "Big Padded Sissy Bar",
+     "models": [
+      "nimbe"
+     ],
+     "internal": "nimbe_sissybar_scootbk_03",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name nimbe_sissybar_scootbk_03 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "053ed81b",
+     "label": "Big Padded Sissy Bar",
+     "models": [
+      "ragno"
+     ],
+     "internal": "ragno_sissybar_scootbk_03",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name ragno_sissybar_scootbk_03 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "1bfe0599",
+     "label": "Sissy Bar with Cargo Bars",
+     "models": [
+      "ragno"
+     ],
+     "internal": "ragno_sissybar_scootbk_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name ragno_sissybar_scootbk_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "49c0e11e",
+     "label": "Padded Sissy Bar",
+     "models": [
+      "ragno"
+     ],
+     "internal": "ragno_sissybar_scootbk_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name ragno_sissybar_scootbk_01 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "070bbb7d",
+     "label": "Simple Padded Sissy Bar",
+     "models": [
+      "sovereign107"
+     ],
+     "internal": "sovereign107_sissybar_allbk_03",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): DriveShaft Sovereign; name sovereign107_sissybar_allbk_03 (hashdb) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "228a727a",
+     "label": "Simple Sissy Bar",
+     "models": [
+      "sovereign107"
+     ],
+     "internal": "sovereign107_sissybar_allbk_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name sovereign107_sissybar_allbk_01 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "f14d9001",
+     "label": "Padded Sissy Bar",
+     "models": [
+      "sovereign107"
+     ],
+     "internal": "sovereign107_sissybar_allbk_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name sovereign107_sissybar_allbk_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "85391e33",
+     "label": "Padded Chopper Sissy Bar",
+     "models": [
+      "zombieb"
+     ],
+     "internal": "zombieb_sissybar_chopbk_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name zombieb_sissybar_chopbk_02 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "b3e1fb84",
+     "label": "Piped Sissy Bar",
+     "models": [
+      "zombieb"
+     ],
+     "internal": "zombieb_sissybar_chopbk_03",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name zombieb_sissybar_chopbk_03 (hashdb) Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "cd4963bf",
+     "label": "Simple Sissy Bar",
+     "models": [
+      "zombieb"
+     ],
+     "internal": "zombieb_sissybar_allbk_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): Emerald Zombie Bobber; name zombieb_sissybar_allbk_01 (hashdb) Confidence: confirmed.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "chassis",
+   "label": "Chassis (unsold)",
+   "options": [
+    {
+     "w": "3a2da28a",
+     "label": "Hermes chassis",
+     "models": [
+      "hermes"
+     ],
+     "internal": "hermes_chassis",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): Cuban Hermes; name hermes_chassis (cracked-family) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "8d1271c0",
+     "label": "Sovereign107 chassis",
+     "models": [
+      "sovereign107"
+     ],
+     "internal": "sovereign107_chassis",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 4 game variant recipe(s): Blood Fever Sovereign; DriveShaft Sovereign; Obsidian Sovereign; name sovereign107_chassis (cracked-family) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "86008e67",
+     "label": "Stanierg2 chassis",
+     "models": [
+      "stanierg2"
+     ],
+     "internal": "stanierg2_chassis",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): Peppermint Stanier; name stanierg2_chassis (cracked-family) Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "5cb36189",
+     "label": "Tempesta chassis",
+     "models": [
+      "tempesta"
+     ],
+     "internal": "tempesta_chassis",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 2 game variant recipe(s): Mojito Tempesta; Raul's Tempesta; name tempesta_chassis (cracked-family) Confidence: confirmed. Seen on: tempesta ?, tempesta CUS TOM, tempesta NA6 5NY.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "slot_1ace9851",
+   "label": "Slot 1ace9851 (unsold)",
+   "options": [
+    {
+     "w": "348aee2e",
+     "label": "Furia Slot 1ace9851 1 (unsold)",
+     "models": [
+      "furia"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it Confidence: confirmed. Seen on: furia AE7 54E (spawned).",
+     "tested": false
+    },
+    {
+     "w": "61ab1187",
+     "label": "Furia Slot 1ace9851 2 (unsold)",
+     "models": [
+      "furia"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it Confidence: confirmed. Seen on: furia HY8 36Q.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "lights_truckbed",
+   "label": "Lights truckbed (unsold)",
+   "options": [
+    {
+     "w": "9f3fdb82",
+     "label": "Rugged Spotlights X3",
+     "models": [
+      "bison"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "d27fcfda",
+     "label": "Rugged Spotlights X2",
+     "models": [
+      "bison1800"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "5061e697",
+     "label": "Classic Spotlights X4",
+     "models": [
+      "bison900"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "253d35ed",
+     "label": "Classic Spotlights X5",
+     "models": [
+      "rancher"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "7f8eea2b",
+     "label": "Small Swivel Spotlights X5",
+     "models": [
+      "rancher"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "ba2e3a32",
+     "label": "Capped Cutout Classics",
+     "models": [
+      "rebel"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "1d4dd7b8",
+     "label": "Small Swivel Spotlights X3",
+     "models": [
+      "walton"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it Confidence: likely.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "seat_lf",
+   "label": "Seat lf (unsold)",
+   "options": [
+    {
+     "w": "a820629a",
+     "label": "Seat lf hiend 02",
+     "models": [
+      "cypher"
+     ],
+     "internal": "cmn_seat_lf_hiend_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name cmn_seat_lf_hiend_02 (hashdb) Confidence: confirmed. Seen on: tempesta ?.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "seat_rf",
+   "label": "Seat rf (unsold)",
+   "options": [
+    {
+     "w": "1862421d",
+     "label": "Seat rf hiend 02",
+     "models": [
+      "cypher"
+     ],
+     "internal": "cmn_seat_rf_hiend_02",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name cmn_seat_rf_hiend_02 (hashdb) Confidence: confirmed. Seen on: tempesta ?.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "slot_b93c5532",
+   "label": "Slot b93c5532 (unsold)",
+   "options": [
+    {
+     "w": "34e1eed8",
+     "label": "Furia Slot b93c5532 1 (unsold)",
+     "models": [
+      "furia"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it Confidence: confirmed. Seen on: furia AE7 54E (spawned).",
+     "tested": false
+    },
+    {
+     "w": "7e5acae6",
+     "label": "Furia Slot b93c5532 2 (unsold)",
+     "models": [
+      "furia"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it Confidence: confirmed. Seen on: furia HY8 36Q.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "body_kit",
+   "label": "Body kit (unsold)",
+   "options": [
+    {
+     "w": "6840fec1",
+     "label": "Cometretro body kit widearch 01",
+     "models": [
+      "cometretro"
+     ],
+     "internal": "cometretro_body_kit_widearch_01",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name cometretro_body_kit_widearch_01 (hashdb) Confidence: confirmed. Seen on: cometretro ID9 16C.",
+     "tested": false
+    },
+    {
+     "w": "f4649856",
+     "label": "Dubsta Body kit 1 (unsold)",
+     "models": [
+      "dubsta"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): Dubsta widebody (configuration 6) Confidence: confirmed. Seen on: dubsta ? (spawned), dubsta BRA BUS, dubsta HF9 13P, dubsta IS6 43H (spawned).",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "tyres_rear",
+   "label": "Tyres rear (unsold)",
+   "options": [
+    {
+     "w": "5cd57743",
+     "label": "'77 Bandito Tyres rear 4 (unsold)",
+     "models": [
+      "bandito"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): Blood Moon Bandito Confidence: confirmed.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "boot_accessories",
+   "label": "Boot accessories (unsold)",
+   "options": [
+    {
+     "w": "7c9a833b",
+     "label": "Caddy Boot accessories 1 (unsold)",
+     "models": [
+      "caddy"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 3 game variant recipe(s): Donk Caddy; Pink Champagne Caddy; Swampy Sal's Caddy Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "950980ab",
+     "label": "Caddy Boot accessories 2 (unsold)",
+     "models": [
+      "caddy"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 6 game variant recipe(s): Camo Caddy; Cellerica Caddy; Glamor Caddy Confidence: confirmed.",
+     "tested": false
+    },
+    {
+     "w": "bc24f17c",
+     "label": "Montagne Boot accessories 2 (unsold)",
+     "models": [
+      "montagne"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view cannot draw it (studio n) Confidence: guess. Seen on: montagne SAV GAR.",
+     "tested": false
+    },
+    {
+     "w": "424ce362",
+     "label": "Taxi Bootaccess C_01",
+     "models": [
+      "stanierg2"
+     ],
+     "internal": "stanierg2_bootaccess_taxi_c_01",
+     "note": "joaat(stanierg2_bootaccess_taxi_c_01)==424ce362 (hash DB name); game list (studio o) of 1 model(s); in no game record; drawn by the 3D view. Taxi kit piece no shop sells: found while tracing the <model>_taxi_spec specs (second-order). Write with the taxi sign/adboard shop parts of the same model. r2_carangles. Confidence: likely.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "calipers",
+   "label": "Calipers (unsold)",
+   "options": [
+    {
+     "w": "c867d11b",
+     "label": "Caliper 2pot 002",
+     "models": [
+      "blista2",
+      "dominatorclassic"
+     ],
+     "internal": "caliper_2pot_002",
+     "note": "in the game list (studio o) of 2 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): She's All That Blista; name caliper_2pot_002 (hashdb) Confidence: confirmed.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "roof_extras",
+   "label": "Roof extras (unsold)",
+   "options": [
+    {
+     "w": "61c52c38",
+     "label": "Taxi Roofext CV_01",
+     "models": [
+      "stanierg2"
+     ],
+     "internal": "stanierg2_roofext_taxi_cv_01",
+     "note": "joaat(stanierg2_roofext_taxi_cv_01)==61c52c38 (hash DB name); game list (studio o) of 1 model(s); in no game record; drawn by the 3D view. Taxi kit piece no shop sells: found while tracing the <model>_taxi_spec specs (second-order). Write with the taxi sign/adboard shop parts of the same model. r2_carangles. Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "6d77439c",
+     "label": "Taxi Roofext CV_02",
+     "models": [
+      "stanierg2"
+     ],
+     "internal": "stanierg2_roofext_taxi_cv_02",
+     "note": "joaat(stanierg2_roofext_taxi_cv_02)==6d77439c (hash DB name); game list (studio o) of 1 model(s); in no game record; drawn by the 3D view. Taxi kit piece no shop sells: found while tracing the <model>_taxi_spec specs (second-order). Write with the taxi sign/adboard shop parts of the same model. r2_carangles. Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "8834bb8a",
+     "label": "Taxi Roofext C_01",
+     "models": [
+      "stanierg2"
+     ],
+     "internal": "stanierg2_roofext_taxi_c_01",
+     "note": "joaat(stanierg2_roofext_taxi_c_01)==8834bb8a (hash DB name); game list (studio o) of 1 model(s); in no game record; drawn by the 3D view. Taxi kit piece no shop sells: found while tracing the <model>_taxi_spec specs (second-order). Write with the taxi sign/adboard shop parts of the same model. r2_carangles. Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "42a75f0b",
+     "label": "Taxi Roofext CV_01",
+     "models": [
+      "vivanite"
+     ],
+     "internal": "vivanite_roofext_taxi_cv_01",
+     "note": "joaat(vivanite_roofext_taxi_cv_01)==42a75f0b (hash DB name); game list (studio o) of 1 model(s); in no game record; drawn by the 3D view. Taxi kit piece no shop sells: found while tracing the <model>_taxi_spec specs (second-order). Write with the taxi sign/adboard shop parts of the same model. r2_carangles. Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "4cdc7375",
+     "label": "Taxi Roofext CV_02",
+     "models": [
+      "vivanite"
+     ],
+     "internal": "vivanite_roofext_taxi_cv_02",
+     "note": "joaat(vivanite_roofext_taxi_cv_02)==4cdc7375 (hash DB name); game list (studio o) of 1 model(s); in no game record; drawn by the 3D view. Taxi kit piece no shop sells: found while tracing the <model>_taxi_spec specs (second-order). Write with the taxi sign/adboard shop parts of the same model. r2_carangles. Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "fdaa7940",
+     "label": "Taxi Roofext CV_01",
+     "models": [
+      "minivan"
+     ],
+     "internal": "minivan_roofext_taxi_cv_01",
+     "note": "joaat(minivan_roofext_taxi_cv_01)==fdaa7940 (hash DB name); game list (studio o) of 1 model(s); in no game record; drawn by the 3D view. Taxi kit piece no shop sells: found while tracing the <model>_taxi_spec specs (second-order). Write with the taxi sign/adboard shop parts of the same model. r2_carangles. Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "a8c84f7d",
+     "label": "Taxi Roofext CV_02",
+     "models": [
+      "minivan"
+     ],
+     "internal": "minivan_roofext_taxi_cv_02",
+     "note": "joaat(minivan_roofext_taxi_cv_02)==a8c84f7d (hash DB name); game list (studio o) of 1 model(s); in no game record; drawn by the 3D view. Taxi kit piece no shop sells: found while tracing the <model>_taxi_spec specs (second-order). Write with the taxi sign/adboard shop parts of the same model. r2_carangles. Confidence: likely.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "slot_e176c1c8",
+   "label": "Slot e176c1c8 (unsold)",
+   "options": [
+    {
+     "w": "33a947d4",
+     "label": "'77 Bandito Slot e176c1c8 3 (unsold)",
+     "models": [
+      "bandito"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view cannot draw it (studio n) Confidence: guess. Seen on: dorado ?, dorado HF2 62G, dorado HV6 71X.",
+     "tested": false
+    },
+    {
+     "w": "6dbe7d1e",
+     "label": "'77 Bandito Slot e176c1c8 4 (unsold)",
+     "models": [
+      "bandito"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view cannot draw it (studio n) Confidence: guess. Seen on: caracara4x4 ?.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "kits",
+   "label": "Kits (unsold)",
+   "options": [
+    {
+     "w": "71883ff6",
+     "label": "'86 Rancher Kits 1 (unsold)",
+     "models": [
+      "rancher"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 3 game variant recipe(s): Flower Powered Rancher; Mud Crasher Rancher; Red Apple Orchard Rancher Confidence: confirmed.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "skirts",
+   "label": "Side skirts (unsold)",
+   "options": [
+    {
+     "w": "b326bf6a",
+     "label": "Custom Skirting",
+     "models": [
+      "futo"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it Confidence: likely.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "slot_526bdf44",
+   "label": "Slot 526bdf44 (unsold)",
+   "options": [
+    {
+     "w": "07a6eff2",
+     "label": "Slot 526bdf44 1 (unsold)",
+     "models": [
+      "trailerjetfuel"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view cannot draw it (studio n) Confidence: guess. Seen on: tiptruck SAV GAR, tiptruck V7D 2H6.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "interior_extras",
+   "label": "Interior extras (unsold)",
+   "options": [
+    {
+     "w": "81431e5a",
+     "label": "Moocher centerconsole mod",
+     "models": [
+      "moocher"
+     ],
+     "internal": "moocher_centerconsole_mod",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): Preacher's Moocher; name moocher_centerconsole_mod (hashdb) Confidence: confirmed.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "respray_ext_badge",
+   "label": "Respray ext badge (unsold)",
+   "options": [
+    {
+     "w": "2f40b51c",
+     "label": "Ext Badge: Metal Anodized Black",
+     "models": [
+      "aleutian"
+     ],
+     "note": "Run #2 check: named cmn_respray_ext_badge_metal_anodized_black (member decodes: joaat(cmn_respray_ext_badge_metal_anodized_black)==2f40b51c (prefix = confirmed slot name, suffix vocabulary sweep; total chance of the sweep 1.4e-4). Kind: joaat(name)==slot hash; re-). in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view cannot draw it (studio n) Confidence: guess. Seen on: dubsta ? (spawned), dubsta HF9 13P.",
+     "tested": false,
+     "internal": "cmn_respray_ext_badge_metal_anodized_black"
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "slot_41d16c7e",
+   "label": "Slot 41d16c7e (unsold)",
+   "options": [
+    {
+     "w": "339f90c0",
+     "label": "'73 Injection Slot 41d16c7e 1 (unsold)",
+     "models": [
+      "bfinjection4"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view cannot draw it (studio n); used by 2 game variant recipe(s): Battler Picador; Blue Drake Penumbra Confidence: guess. Seen on: montagne SAV GAR.",
+     "tested": false
+    },
+    {
+     "w": "b8e96248",
+     "label": "'81 Walton Slot 41d16c7e 2 (unsold)",
+     "models": [
+      "walton"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view cannot draw it (studio n); used by 4 game variant recipe(s): Cotton Candy Devanity; Preacher's Moocher; Raul's Coquette Classic Confidence: guess. Seen on: tailgater2 GR6 22C.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "slot_a4a1d57e",
+   "label": "Slot a4a1d57e (unsold)",
+   "options": [
+    {
+     "w": "7746ae15",
+     "label": "Street Blazer Slot a4a1d57e 1 (unsold)",
+     "models": [
+      "blazer4"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view cannot draw it (studio n); used by 9 game variant recipe(s): Sugoi rally (mission version, config 0); Sugoi rally (mission version, config 1); Sugoi rally (mission version, config 2) Confidence: guess. Seen on: comet7 BN8 21X.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "arch_covers",
+   "label": "Arch covers (unsold)",
+   "options": [
+    {
+     "w": "f224f1a0",
+     "label": "Tempesta offr arches",
+     "models": [
+      "tempesta"
+     ],
+     "internal": "tempesta_offr_arches",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): Raul's Tempesta; name tempesta_offr_arches (hashdb) Confidence: confirmed. Seen on: tempesta ?, tempesta CUS TOM, tempesta NA6 5NY.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "main_trim",
+   "label": "Main trim (unsold)",
+   "options": [
+    {
+     "w": "007dec35",
+     "label": "'86 Rancher Main trim 1 (unsold)",
+     "models": [
+      "rancher"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 3 game variant recipe(s): Flower Powered Rancher; Mud Crasher Rancher; Red Apple Orchard Rancher Confidence: confirmed.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "mudflaps_f",
+   "label": "Mudflaps f (unsold)",
+   "options": [
+    {
+     "w": "2445a7a0",
+     "label": "Tempesta offr mudguards",
+     "models": [
+      "tempesta"
+     ],
+     "internal": "tempesta_offr_mudguards",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; name tempesta_offr_mudguards (hashdb) Confidence: confirmed. Seen on: tempesta ?, tempesta CUS TOM.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "slot_785eda9f",
+   "label": "Truckbed deck",
+   "options": [
+    {
+     "w": "63e8bec5",
+     "label": "Quad Trailer Slot 785eda9f 2 (unsold)",
+     "models": [
+      "quadtrailer"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view cannot draw it (studio n); used by 1 game variant recipe(s): '70 Reclaimer (mission version 74b7bc25) Confidence: guess. Seen on: tiptruck SAV GAR, tiptruck V7D 2H6.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "bumper_f_accessories",
+   "label": "Bumper f accessories (unsold)",
+   "options": [
+    {
+     "w": "dc47ef7a",
+     "label": "Taxi Bumfaccess C_01",
+     "models": [
+      "stanierg2"
+     ],
+     "internal": "stanierg2_bumfaccess_taxi_c_01",
+     "note": "joaat(stanierg2_bumfaccess_taxi_c_01)==dc47ef7a (hash DB name); game list (studio o) of 1 model(s); in no game record; drawn by the 3D view. Taxi kit piece no shop sells: found while tracing the <model>_taxi_spec specs (second-order). Write with the taxi sign/adboard shop parts of the same model. r2_carangles. Confidence: likely.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "slot_df2c750a",
+   "label": "Slot df2c750a (unsold)",
+   "options": [
+    {
+     "w": "d51bfed9",
+     "label": "Thrax Slot df2c750a 1 (unsold)",
+     "models": [
+      "thrax"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view cannot draw it (studio n) Confidence: guess. Seen on: thrax ?.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "rims_front",
+   "label": "Rims front (unsold)",
+   "options": [
+    {
+     "w": "f1473a49",
+     "label": "Street Blazer Rims front 1 (unsold)",
+     "models": [
+      "blazer4"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 2 game variant recipe(s): Chrome Street Blazer; Tormentor Street Blazer Confidence: confirmed.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "slot_4e618bce",
+   "label": "Slot 4e618bce (unsold)",
+   "options": [
+    {
+     "w": "3b0634a8",
+     "label": "Custom Nerf Bars",
+     "models": [
+      "blazer4"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it Confidence: likely.",
+     "tested": false
+    },
+    {
+     "w": "8654cb48",
+     "label": "Off-Road Nerf Bars",
+     "models": [
+      "blazer4"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): Azalea Street Blazer Confidence: confirmed.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "slot_5c667635",
+   "label": "Slot 5c667635 (unsold)",
+   "options": [
+    {
+     "w": "d73ffca2",
+     "label": "Airgator Slot 5c667635 1 (unsold)",
+     "models": [
+      "airgator"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view cannot draw it (studio n); used by 6 game variant recipe(s): Blood Fever Sovereign; Bugstars Burrito; Candyman Scorcher Confidence: guess. Seen on: pulsebike ?.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "slot_b9c3d96f",
+   "label": "Ext skidplates",
+   "options": [
+    {
+     "w": "16ad2076",
+     "label": "Ext Skidplates: Metal Steel",
+     "models": [
+      "kamacho"
+     ],
+     "note": "Run #2 check: named cmn_respray_ext_skidplates_metal_steel (member decodes: joaat(cmn_respray_ext_skidplates_metal_steel)==16ad2076 (prefix = confirmed slot name, suffix vocabulary sweep; total chance of the sweep 1.4e-4). Kind: slot b9c3d96f -> respray_ext_sk). in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view cannot draw it (studio n); used by 8 game variant recipe(s): Beer Buggy Bandito; Blood Moon Bandito; Fatstaks Dubsta Confidence: guess. Seen on: dubsta ? (spawned), dubsta BRA BUS, dubsta HF9 13P, dubsta IS6 43H (spawned).",
+     "tested": false,
+     "internal": "cmn_respray_ext_skidplates_metal_steel"
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "slot_4b9516fd",
+   "label": "Slot 4b9516fd (unsold)",
+   "options": [
+    {
+     "w": "1aec05b0",
+     "label": "Airgator Slot 4b9516fd 1 (unsold)",
+     "models": [
+      "airgator"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view cannot draw it (studio n); used by 10 game variant recipe(s): Azalea Street Blazer; Blazin' Phoenix; Blue Silk Walton Confidence: guess. Seen on: phoenix ASS MAN.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "slot_562e47cd",
+   "label": "Chs fuel tank",
+   "options": [
+    {
+     "w": "69f4d17a",
+     "label": "Chs Fuel Tank: Metal Stainless",
+     "models": [
+      "graintrailer"
+     ],
+     "note": "Run #2 check: named cmn_respray_chs_fuel_tank_metal_stainless (member decodes: joaat(cmn_respray_chs_fuel_tank_metal_stainless)==69f4d17a (prefix = confirmed slot name, suffix vocabulary sweep; total chance of the sweep 1.4e-4). Kind: slot 562e47cd -> respray_chs). in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view cannot draw it (studio n); used by 21 game variant recipe(s): Anime Akane; Boxville (mission version b0fa08f4, config 0); Boxville (mission version b0fa08f4, config 1) Confidence: guess. Seen on: cypher ?.",
+     "tested": false,
+     "internal": "cmn_respray_chs_fuel_tank_metal_stainless"
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "slot_5ea03f6e",
+   "label": "Ext roof softtop",
+   "options": [
+    {
+     "w": "b80cfdbb",
+     "label": "Schutzen Slot 5ea03f6e 1 (unsold)",
+     "models": [
+      "schutzen"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view cannot draw it (studio n) Confidence: guess. Seen on: schutzen ?, schutzen BS7 25Z.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "slot_a008b82c",
+   "label": "Window tints tint1",
+   "options": [
+    {
+     "w": "408276de",
+     "label": "Ambulance Slot a008b82c 1 (unsold)",
+     "models": [
+      "ambulance"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view cannot draw it (studio n); used by 2 game variant recipe(s): Jackals Caracara; Seaspray Emerus Confidence: guess. Seen on: emerus BK2 52F.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "slot_fd12dc55",
+   "label": "Ext nose",
+   "options": [
+    {
+     "w": "741cbc01",
+     "label": "Valkyrie Slot fd12dc55 2 (unsold)",
+     "models": [
+      "valkyrie"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view cannot draw it (studio n); used by 4 game variant recipe(s): Black Dragon Mallard; Blazing Mallard; Bogskimmer Sea Sparrow Confidence: guess. Seen on: lazer ?.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "slot_2ae1e728",
+   "label": "Slot 2ae1e728 (unsold)",
+   "options": [
+    {
+     "w": "1ce269db",
+     "label": "Slot 2ae1e728 1 (unsold)",
+     "models": [
+      "graintrailer"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view cannot draw it (studio n); used by 7 game variant recipe(s): Chameleon Elegy; Drifter Elegy; GILF Windsor Confidence: guess. Seen on: fr36 HS3 34Q.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "slot_312aab15",
+   "label": "Slot 312aab15 (unsold)",
+   "options": [
+    {
+     "w": "fcdfaa9c",
+     "label": "Spritz Slot 312aab15 1 (unsold)",
+     "models": [
+      "spritz"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view cannot draw it (studio n); used by 4 game variant recipe(s): Boxville (mission version b0fa08f4, config 0); DIY Chavos; Glitterbomb APOC Confidence: guess. Seen on: montagne SAV GAR.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "slot_40c38113",
+   "label": "Slot 40c38113 (unsold)",
+   "options": [
+    {
+     "w": "689dbdba",
+     "label": "Spritz Slot 40c38113 1 (unsold)",
+     "models": [
+      "spritz"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view cannot draw it (studio n); used by 4 game variant recipe(s): Boxville (mission version b0fa08f4, config 0); DIY Chavos; Glitterbomb APOC Confidence: guess. Seen on: montagne SAV GAR.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "slot_433cc704",
+   "label": "Slot 433cc704 (unsold)",
+   "options": [
+    {
+     "w": "027d2ab0",
+     "label": "Sultan Slot 433cc704 1 (unsold)",
+     "models": [
+      "sultan"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view cannot draw it (studio n); used by 1 game variant recipe(s): Splattered Vitello Confidence: guess. Seen on: sultan ?.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "slot_55d7632d",
+   "label": "Slot 55d7632d (unsold)",
+   "options": [
+    {
+     "w": "207287e3",
+     "label": "'90 Elegy Slot 55d7632d 1 (unsold)",
+     "models": [
+      "elegy"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 2 game variant recipe(s): Chameleon Elegy; Drifter Elegy Confidence: confirmed.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "slot_57f3c1f7",
+   "label": "Slot 57f3c1f7 (unsold)",
+   "options": [
+    {
+     "w": "22dec050",
+     "label": "Slot 57f3c1f7 1 (unsold)",
+     "models": [
+      "supervolito"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): Avalanche Supervolito Confidence: confirmed.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "slot_866be5da",
+   "label": "Slot 866be5da (unsold)",
+   "options": [
+    {
+     "w": "78bbdf09",
+     "label": "Slot 866be5da 1 (unsold)",
+     "models": [
+      "graintrailer"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view cannot draw it (studio n); used by 7 game variant recipe(s): Anarchist Dominator; Chameleon Elegy; Drifter Elegy Confidence: guess. Seen on: fr36 HS3 34Q.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "boot_lip_spoiler",
+   "label": "Boot lip spoiler (unsold)",
+   "options": [
+    {
+     "w": "8a6fe176",
+     "label": "Elegy boot spoiler histr 03",
+     "models": [
+      "elegy"
+     ],
+     "internal": "elegy_boot_spoiler_histr_03",
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view draws it; used by 1 game variant recipe(s): Chameleon Elegy; name elegy_boot_spoiler_histr_03 (hashdb) Confidence: confirmed.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  },
+  {
+   "kind": "weight",
+   "label": "Weight (unsold)",
+   "options": [
+    {
+     "w": "4d055823",
+     "label": "Comet S2 Weight 1 (unsold)",
+     "models": [
+      "comet7"
+     ],
+     "note": "in the game list (studio o) of 1 model(s), no shop/LOOSE/family list offers it; 3D view cannot draw it (studio n) Confidence: guess. Seen on: comet7 ?.",
+     "tested": false
+    }
+   ],
+   "only": "models"
+  }
+ ],
+ "presets": []
+}

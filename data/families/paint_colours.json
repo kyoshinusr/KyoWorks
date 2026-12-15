@@ -1,0 +1,1782 @@
+{
+ "format": "saveflow-family/1",
+ "id": "paint_colours",
+ "label": "Body colour (respray)",
+ "order": 63.5,
+ "note": "The mod shop colour (inventory row slotid_vmod_<model>_base_manufacturer_paint, item hash) and a Pay n Spray respray (row ..._paynspray_paint, which wins over the shop row) write 6 record words: cmn_paint1/2/3_colour_<c> and cmn_paint1/2/3_specular_<c>, one colour stem for all 3 layers, placed right after the 3 type words. Item -> stem is consistent across cars (00f59f65 black on 5 models, 4bcb5b6d pure_white on 3, Pay n Spray 61a1131a \"Gray\" -> concrete_grey on 3, 3777650f -> graphite_black on 3). The 128 shop colour NAMES (Phantom, Powder...) cannot be tied to items: the game data that pairs a colour word with its catalogue item is not on disk. Presets are by colour stem; replace swaps out the other paint1-3 colour/specular words of the paint_layers kinds (add the new paint_layers options first). Untested on a console. Shop colour NAMES (Phantom, Powder... 128) are still not paired with items: the pairing lives in the game catalogue (catalog_sp) and paint library, not on disk (run #2, 6 angles failed; build_out/overnight/r2_paintnames). Untested: found by research, not tried on a console yet.",
+ "about": "Overnight research run 2026-12-13 (build_out/overnight, topic colours): see build_out/overnight/colours/notes.md",
+ "kinds": [],
+ "presets": [
+  {
+   "id": "paint_alpine_white",
+   "label": "Alpine White (body, all 3 layers)",
+   "words": [
+    "2c0a4902",
+    "34b657cc",
+    "ffb3caf8",
+    "17e09272",
+    "1c820c0e",
+    "cb142770"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_alpine_white + _specular_alpine_white (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 3 game standout/config(s). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_ash_grey",
+   "label": "Ash Grey (body, all 3 layers)",
+   "words": [
+    "2ff78dff",
+    "fd590c78",
+    "2060036f",
+    "f23301af",
+    "852d4730",
+    "27bc8518"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_ash_grey + _specular_ash_grey (the 6 words right after the 3 paint type words). Seen with all 6 together on 2 corpus car(s) and 0 game standout/config(s). Shop items writing it: shop 7fa40f35 (2). Shop colour name guess: Ash (name = first word of the stem; not proven). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_baby_pink",
+   "label": "Baby Pink (body, all 3 layers)",
+   "words": [
+    "a2045cd1",
+    "bf792317",
+    "a0616f47",
+    "09a48901",
+    "e6711a4d",
+    "fef1c4f4"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_baby_pink + _specular_baby_pink (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 2 game standout/config(s). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_black",
+   "label": "Black (body, all 3 layers)",
+   "words": [
+    "cd483452",
+    "d063ced8",
+    "7d72166d",
+    "26c65390",
+    "82b443e2",
+    "d9359958"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_black + _specular_black (the 6 words right after the 3 paint type words). Seen with all 6 together on 7 corpus car(s) and 21 game standout/config(s). Shop items writing it: shop 00f59f65 (5). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_black_blue",
+   "label": "Black Blue (body, all 3 layers)",
+   "words": [
+    "de15d170",
+    "5c32a908",
+    "483c3b03",
+    "71b0fa37",
+    "65ae9ff8",
+    "30546a85"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_black_blue + _specular_black_blue (the 6 words right after the 3 paint type words). Seen with all 6 together on 1 corpus car(s) and 0 game standout/config(s). Shop items writing it: shop 77c1f502 (1). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_black_purple",
+   "label": "Black Purple (body, all 3 layers)",
+   "words": [
+    "ee0cef10",
+    "cd08af46",
+    "c2106162",
+    "4743baec",
+    "f1e9828f",
+    "cf2bf0d9"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_black_purple + _specular_black_purple (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 1 game standout/config(s). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_black_red",
+   "label": "Black Red (body, all 3 layers)",
+   "words": [
+    "f0c0647b",
+    "09466243",
+    "16a70a81",
+    "e055f681",
+    "02838cd6",
+    "3d440475"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_black_red + _specular_black_red (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 1 game standout/config(s). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_blaze_red",
+   "label": "Blaze Red (body, all 3 layers)",
+   "words": [
+    "19530607",
+    "0a8d5f25",
+    "759df9a8",
+    "f5930806",
+    "40572608",
+    "9b029b1b"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_blaze_red + _specular_blaze_red (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 2 game standout/config(s). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_breakfast_blue",
+   "label": "Breakfast Blue (body, all 3 layers)",
+   "words": [
+    "caca54a9",
+    "16da363c",
+    "1ba21fee",
+    "9f19eb3f",
+    "0bd148b8",
+    "e58e847d"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_breakfast_blue + _specular_breakfast_blue (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 2 game standout/config(s). Shop colour name guess: Breakfast (name = first word of the stem; not proven). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_bright_blue",
+   "label": "Bright Blue (body, all 3 layers)",
+   "words": [
+    "cbd40d20",
+    "e84c4686",
+    "4ed6628b",
+    "ad4db9f0",
+    "4330fcaa",
+    "19c38260"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_bright_blue + _specular_bright_blue (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 2 game standout/config(s). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_bright_green",
+   "label": "Bright Green (body, all 3 layers)",
+   "words": [
+    "c80f0ffe",
+    "6c966e53",
+    "0e47b955",
+    "8e5200f2",
+    "54cf3e8d",
+    "91bfe792"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_bright_green + _specular_bright_green (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 1 game standout/config(s). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_bright_orange",
+   "label": "Bright Orange (body, all 3 layers)",
+   "words": [
+    "fdce9849",
+    "908f3909",
+    "ae2f2dab",
+    "ba2831d7",
+    "713b2130",
+    "426614d8"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_bright_orange + _specular_bright_orange (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 2 game standout/config(s). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_bright_red",
+   "label": "Bright Red (body, all 3 layers)",
+   "words": [
+    "28fca27b",
+    "846cae06",
+    "7f7b63bb",
+    "287c4416",
+    "1207b54a",
+    "cfe696c5"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_bright_red + _specular_bright_red (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 2 game standout/config(s). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_bright_sky_blue",
+   "label": "Bright Sky Blue (body, all 3 layers)",
+   "words": [
+    "cdd39e07",
+    "afae21b2",
+    "91a0538a",
+    "6ff27468",
+    "d7bb6bc2",
+    "984645d3"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_bright_sky_blue + _specular_bright_sky_blue (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 1 game standout/config(s). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_brilliant_blue",
+   "label": "Brilliant Blue (body, all 3 layers)",
+   "words": [
+    "c96a60a8",
+    "595afe65",
+    "3ae00a85",
+    "631c7d41",
+    "e9cbc7a0",
+    "af34a743"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_brilliant_blue + _specular_brilliant_blue (the 6 words right after the 3 paint type words). Seen with all 6 together on 1 corpus car(s) and 0 game standout/config(s). Shop items writing it: shop bd9f8bcc (1). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_canary_yellow",
+   "label": "Canary Yellow (body, all 3 layers)",
+   "words": [
+    "7d045893",
+    "481d6046",
+    "9194bd4b",
+    "d80553ee",
+    "dee184d4",
+    "01bd462d"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_canary_yellow + _specular_canary_yellow (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 1 game standout/config(s). Shop colour name guess: Canary (name = first word of the stem; not proven). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_candy_red",
+   "label": "Candy Red (body, all 3 layers)",
+   "words": [
+    "d03471e1",
+    "edbd13d1",
+    "b729db02",
+    "c94c3e48",
+    "45b6809a",
+    "58212b9d"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_candy_red + _specular_candy_red (the 6 words right after the 3 paint type words). Seen with all 6 together on 3 corpus car(s) and 3 game standout/config(s). Shop items writing it: shop 5ca1528e (1). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_carrot_orange",
+   "label": "Carrot Orange (body, all 3 layers)",
+   "words": [
+    "e3c925cd",
+    "7693d075",
+    "6421c91a",
+    "b34811bb",
+    "74e3d067",
+    "1c31a5e6"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_carrot_orange + _specular_carrot_orange (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 2 game standout/config(s). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_classic_gold",
+   "label": "Classic Gold (body, all 3 layers)",
+   "words": [
+    "afb08846",
+    "83b001b6",
+    "48361ef9",
+    "5f1b7d44",
+    "ea012580",
+    "95790f19"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_classic_gold + _specular_classic_gold (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 3 game standout/config(s). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_concrete_grey",
+   "label": "Gray (Concrete Grey, body, all 3 layers)",
+   "words": [
+    "b65742df",
+    "f0a9f612",
+    "d3d82152",
+    "d145b286",
+    "c91cd6b8",
+    "fdb4fc3d"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_concrete_grey + _specular_concrete_grey (the 6 words right after the 3 paint type words). Seen with all 6 together on 5 corpus car(s) and 0 game standout/config(s). Shop items writing it: pns 61a1131a (4), shop e3758a49 (1). Name proven (run #2): the Pay n Spray item 61a1131a has the game text \"Gray\" (upstream itemnames ITEM_LABELS, hash DB items.tsv) and writes these 6 words on 4 cars of 3 models. Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_cream_gold",
+   "label": "Cream Gold (body, all 3 layers)",
+   "words": [
+    "6d6a38b2",
+    "c5c681d6",
+    "61a11b9d",
+    "a77e9ccf",
+    "636d1b28",
+    "e7843058"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_cream_gold + _specular_cream_gold (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 3 game standout/config(s). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_dark_blue",
+   "label": "Dark Blue (body, all 3 layers)",
+   "words": [
+    "e0ce7beb",
+    "50f2a24c",
+    "c0ad5bb4",
+    "5acc8309",
+    "ec664350",
+    "80441f8c"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_dark_blue + _specular_dark_blue (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 1 game standout/config(s). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_dark_green",
+   "label": "Dark Green (body, all 3 layers)",
+   "words": [
+    "13ac6127",
+    "d5b777ee",
+    "ed4073a9",
+    "42e40e5a",
+    "6e0a9b3e",
+    "d14a4d49"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_dark_green + _specular_dark_green (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 2 game standout/config(s). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_dark_magenta",
+   "label": "Dark Magenta (body, all 3 layers)",
+   "words": [
+    "a9d2d2ce",
+    "de08f6eb",
+    "902b822d",
+    "1ecd46e1",
+    "fdaad867",
+    "6d4af24b"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_dark_magenta + _specular_dark_magenta (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 1 game standout/config(s). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_desert_brown",
+   "label": "Desert Brown (body, all 3 layers)",
+   "words": [
+    "2ce8712d",
+    "12a8124e",
+    "3c0fa1c2",
+    "76d0dfde",
+    "1ea04717",
+    "16d9617d"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_desert_brown + _specular_desert_brown (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 1 game standout/config(s). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_desert_tan",
+   "label": "Desert Tan (body, all 3 layers)",
+   "words": [
+    "e72ba734",
+    "5ce34825",
+    "341451de",
+    "3094eb91",
+    "8d40d5d0",
+    "a973851e"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_desert_tan + _specular_desert_tan (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 1 game standout/config(s). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_eggplant_purple",
+   "label": "Eggplant Purple (body, all 3 layers)",
+   "words": [
+    "97a1cd60",
+    "fe080e2c",
+    "096c7d28",
+    "3ab11f36",
+    "f8b60157",
+    "93757b2b"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_eggplant_purple + _specular_eggplant_purple (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 2 game standout/config(s). Shop colour name guess: Eggplant (name = first word of the stem; not proven). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_electric_blue",
+   "label": "Electric Blue (body, all 3 layers)",
+   "words": [
+    "2d25cf76",
+    "0f9f4578",
+    "2639585a",
+    "53c8d0a3",
+    "9d590c01",
+    "cfbbfc00"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_electric_blue + _specular_electric_blue (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 1 game standout/config(s). Shop colour name guess: Electric (name = first word of the stem; not proven). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_fire_orange",
+   "label": "Fire Orange (body, all 3 layers)",
+   "words": [
+    "ca75f9ea",
+    "b65d7f3c",
+    "2e3d211f",
+    "b8b2001e",
+    "685a91c5",
+    "64253f24"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_fire_orange + _specular_fire_orange (the 6 words right after the 3 paint type words). Seen with all 6 together on 1 corpus car(s) and 0 game standout/config(s). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_forest_green",
+   "label": "Forest Green (body, all 3 layers)",
+   "words": [
+    "77744027",
+    "8012b2be",
+    "df14a1c3",
+    "34d82c24",
+    "5be9d4e7",
+    "d5e3b73d"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_forest_green + _specular_forest_green (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 1 game standout/config(s). Shop colour name guess: Forest (name = first word of the stem; not proven). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_fossil_grey",
+   "label": "Fossil Grey (body, all 3 layers)",
+   "words": [
+    "3c221160",
+    "d3b96f32",
+    "8e7177a7",
+    "b2177f2e",
+    "29d0bd20",
+    "0e64ea07"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_fossil_grey + _specular_fossil_grey (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 1 game standout/config(s). Shop colour name guess: Fossil (name = first word of the stem; not proven). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_frost_white",
+   "label": "Frost, likely shop name (Frost White, body, all 3 layers)",
+   "words": [
+    "0ea55bbc",
+    "9f9e57f6",
+    "a9b1bc70",
+    "9697ddf0",
+    "deb43b7a",
+    "ef6569b4"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_frost_white + _specular_frost_white (the 6 words right after the 3 paint type words). Seen with all 6 together on 1 corpus car(s) and 0 game standout/config(s). Shop items writing it: shop 68fea020 (1). Shop colour name guess: Frost (name = first word of the stem; not proven). Shop name \"Frost\" is likely (run #2: a model whose shop colour list holds only/also \"Frost\" has this stem as its native paint; 5 of 186 configurations fit the first-word rule vs 1.4 by chance). Not proven. Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_garnet_red",
+   "label": "Garnet Red (body, all 3 layers)",
+   "words": [
+    "0853d6e9",
+    "e617bab7",
+    "3fdae19e",
+    "a5a2d39d",
+    "81359947",
+    "39c1842e"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_garnet_red + _specular_garnet_red (the 6 words right after the 3 paint type words). Seen with all 6 together on 1 corpus car(s) and 0 game standout/config(s). Shop colour name guess: Garnet (name = first word of the stem; not proven). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_gold_orange",
+   "label": "Gold Orange (body, all 3 layers)",
+   "words": [
+    "6f0c9b22",
+    "7254b0d2",
+    "74190ad3",
+    "8e97217b",
+    "09345edf",
+    "90e9b439"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_gold_orange + _specular_gold_orange (the 6 words right after the 3 paint type words). Seen with all 6 together on 1 corpus car(s) and 2 game standout/config(s). Shop items writing it: shop f6dc38dd (1). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_graceful_red",
+   "label": "Graceful Red (body, all 3 layers)",
+   "words": [
+    "d839d454",
+    "2b9b4949",
+    "3dc63f0d",
+    "0a72a191",
+    "0585808a",
+    "a3bcb5af"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_graceful_red + _specular_graceful_red (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 2 game standout/config(s). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_graphite_black",
+   "label": "Graphite, likely shop name (Graphite Black, body, all 3 layers)",
+   "words": [
+    "aa45a056",
+    "812ff3fe",
+    "e5f0cdef",
+    "f61e7bb8",
+    "d892273a",
+    "bcae8fe5"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_graphite_black + _specular_graphite_black (the 6 words right after the 3 paint type words). Seen with all 6 together on 6 corpus car(s) and 4 game standout/config(s). Shop items writing it: pns 3777650f (3), shop 8fdedc9f (1). Shop colour name guess: Graphite (name = first word of the stem; not proven). Shop name \"Graphite\" is likely (run #2: a model whose shop colour list holds only/also \"Graphite\" has this stem as its native paint; 5 of 186 configurations fit the first-word rule vs 1.4 by chance). Not proven. Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_harbor_grey",
+   "label": "Harbor Grey (body, all 3 layers)",
+   "words": [
+    "e99c8fa2",
+    "9c6ea4fb",
+    "0556a130",
+    "a2736a85",
+    "ddac12bf",
+    "86d288de"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_harbor_grey + _specular_harbor_grey (the 6 words right after the 3 paint type words). Seen with all 6 together on 2 corpus car(s) and 4 game standout/config(s). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_highland_green",
+   "label": "Highland Green (body, all 3 layers)",
+   "words": [
+    "2c2437ca",
+    "53d97c1b",
+    "2a355978",
+    "dc62c3e0",
+    "5ac69449",
+    "793fcd9e"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_highland_green + _specular_highland_green (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 1 game standout/config(s). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_hunter_green",
+   "label": "Hunter Green (body, all 3 layers)",
+   "words": [
+    "e57d2029",
+    "3c8e18e3",
+    "1058f856",
+    "66db9690",
+    "fbdee690",
+    "ed0e1d50"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_hunter_green + _specular_hunter_green (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 1 game standout/config(s). Shop colour name guess: Hunter (name = first word of the stem; not proven). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_inca_silver",
+   "label": "Inca Silver (body, all 3 layers)",
+   "words": [
+    "3725a52d",
+    "3d902717",
+    "80a20685",
+    "d31a030d",
+    "4984b450",
+    "6f20ab0b"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_inca_silver + _specular_inca_silver (the 6 words right after the 3 paint type words). Seen with all 6 together on 1 corpus car(s) and 0 game standout/config(s). Shop items writing it: shop 895dc4b2 (1). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_indigo",
+   "label": "Indigo (body, all 3 layers)",
+   "words": [
+    "360cc493",
+    "615171dc",
+    "38edd550",
+    "b2ae679f",
+    "41e31298",
+    "65f27ff6"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_indigo + _specular_indigo (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 1 game standout/config(s). Shop colour name guess: Indigo (name = first word of the stem; not proven). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_ink_black",
+   "label": "Ink Black (body, all 3 layers)",
+   "words": [
+    "8c773885",
+    "349ebde0",
+    "fe99fbe0",
+    "0c791a3b",
+    "7d8d706c",
+    "ade2a827"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_ink_black + _specular_ink_black (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 2 game standout/config(s). Shop colour name guess: Ink (name = first word of the stem; not proven). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_jungle_green",
+   "label": "Jungle, likely shop name (Jungle Green, body, all 3 layers)",
+   "words": [
+    "e982cb09",
+    "0b97438b",
+    "4e7c4a1b",
+    "68eae543",
+    "9171a2a7",
+    "7726f6c1"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_jungle_green + _specular_jungle_green (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 3 game standout/config(s). Shop colour name guess: Jungle (name = first word of the stem; not proven). Shop name \"Jungle\" is likely (run #2: a model whose shop colour list holds only/also \"Jungle\" has this stem as its native paint; 5 of 186 configurations fit the first-word rule vs 1.4 by chance). Not proven. Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_lime_green",
+   "label": "Lime Green (body, all 3 layers)",
+   "words": [
+    "0237f55a",
+    "0cd78526",
+    "c219bcb6",
+    "42e567e1",
+    "a08e7a7c",
+    "aa296706"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_lime_green + _specular_lime_green (the 6 words right after the 3 paint type words). Seen with all 6 together on 1 corpus car(s) and 0 game standout/config(s). Shop items writing it: shop 52e136cb (1). Shop colour name guess: Lime (name = first word of the stem; not proven). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_medium_pink",
+   "label": "Medium Pink (body, all 3 layers)",
+   "words": [
+    "e786f4a7",
+    "6d99bddf",
+    "352b87a5",
+    "b54bc558",
+    "29cf815d",
+    "a1c5f2b6"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_medium_pink + _specular_medium_pink (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 1 game standout/config(s). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_midnight_silver",
+   "label": "Midnight Silver (body, all 3 layers)",
+   "words": [
+    "8816e209",
+    "697b5005",
+    "a38ab2c4",
+    "c7f00c39",
+    "b833a393",
+    "65ab52ba"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_midnight_silver + _specular_midnight_silver (the 6 words right after the 3 paint type words). Seen with all 6 together on 2 corpus car(s) and 0 game standout/config(s). Shop colour name guess: Midnight (name = first word of the stem; not proven). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_moss_brown",
+   "label": "Moss Brown (body, all 3 layers)",
+   "words": [
+    "685311de",
+    "760e1291",
+    "6e8d1a1a",
+    "331ec7a1",
+    "56a31ab5",
+    "1b71114d"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_moss_brown + _specular_moss_brown (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 1 game standout/config(s). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_navy_blue",
+   "label": "Navy Blue (body, all 3 layers)",
+   "words": [
+    "4101fed5",
+    "a42a0243",
+    "102d7767",
+    "ccce7333",
+    "8fd64884",
+    "8394b755"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_navy_blue + _specular_navy_blue (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 1 game standout/config(s). Shop colour name guess: Navy (name = first word of the stem; not proven). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_night_brown",
+   "label": "Night Brown (body, all 3 layers)",
+   "words": [
+    "b844b173",
+    "1eaed408",
+    "b8e41496",
+    "9586db58",
+    "b4998fe6",
+    "41922613"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_night_brown + _specular_night_brown (the 6 words right after the 3 paint type words). Seen with all 6 together on 2 corpus car(s) and 0 game standout/config(s). Shop items writing it: shop 44b73b66 (2). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_nightshade_blue",
+   "label": "Nightshade Blue (body, all 3 layers)",
+   "words": [
+    "b74cbcb6",
+    "b5f85a3d",
+    "3f5ebc00",
+    "e083706e",
+    "24104e0c",
+    "2e371269"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_nightshade_blue + _specular_nightshade_blue (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 1 game standout/config(s). Shop colour name guess: Nightshade (name = first word of the stem; not proven). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_oat_beige",
+   "label": "Oat Beige (body, all 3 layers)",
+   "words": [
+    "e4e3b01a",
+    "f281a5d0",
+    "b68fc07c",
+    "e90654aa",
+    "92715435",
+    "daa20086"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_oat_beige + _specular_oat_beige (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 1 game standout/config(s). Shop colour name guess: Oat (name = first word of the stem; not proven). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_off_white",
+   "label": "Off White (body, all 3 layers)",
+   "words": [
+    "07446f7b",
+    "be2ab100",
+    "5efdceed",
+    "c3a8a3fb",
+    "f124d5aa",
+    "3fee5791"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_off_white + _specular_off_white (the 6 words right after the 3 paint type words). Seen with all 6 together on 3 corpus car(s) and 10 game standout/config(s). Shop items writing it: shop 7f26442d (1). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_onyx_black",
+   "label": "Onyx Black (body, all 3 layers)",
+   "words": [
+    "3942e5ed",
+    "02a9e8b2",
+    "353303f8",
+    "92646d14",
+    "cebd7aa0",
+    "3dec5ab1"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_onyx_black + _specular_onyx_black (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 2 game standout/config(s). Shop colour name guess: Onyx (name = first word of the stem; not proven). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_orange_burst",
+   "label": "Orange Burst (body, all 3 layers)",
+   "words": [
+    "095a1dc5",
+    "3d9951ee",
+    "a7f382f9",
+    "0865650d",
+    "b80738eb",
+    "ae79ed98"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_orange_burst + _specular_orange_burst (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 3 game standout/config(s). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_parakeet_green",
+   "label": "Parakeet Green (body, all 3 layers)",
+   "words": [
+    "8c52d264",
+    "5ae0c574",
+    "a0b540df",
+    "7cf8efa0",
+    "7ba231a2",
+    "4df6296b"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_parakeet_green + _specular_parakeet_green (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 1 game standout/config(s). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_persian_pink",
+   "label": "Persian Pink (body, all 3 layers)",
+   "words": [
+    "0640caf8",
+    "3a89764a",
+    "752e66b3",
+    "05bd4a52",
+    "e682cdd8",
+    "6a615fad"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_persian_pink + _specular_persian_pink (the 6 words right after the 3 paint type words). Seen with all 6 together on 2 corpus car(s) and 1 game standout/config(s). Shop items writing it: shop 34869a4d (2). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_plum_red",
+   "label": "Plum Red (body, all 3 layers)",
+   "words": [
+    "bf01eb6e",
+    "426518ed",
+    "91282967",
+    "c6434fe7",
+    "745f439d",
+    "dbf222c8"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_plum_red + _specular_plum_red (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 2 game standout/config(s). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_pure_black",
+   "label": "Pure Black (body, all 3 layers)",
+   "words": [
+    "7edeed60",
+    "fccb5ea3",
+    "f4c66348",
+    "7256cbc1",
+    "5abd7fef",
+    "c034e258"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_pure_black + _specular_pure_black (the 6 words right after the 3 paint type words). Seen with all 6 together on 1 corpus car(s) and 9 game standout/config(s). Shop items writing it: shop facb3b79 (1). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_pure_white",
+   "label": "Pure White (body, all 3 layers)",
+   "words": [
+    "bf536a49",
+    "1bab7252",
+    "5fa909bf",
+    "ac499a0a",
+    "fdcfc205",
+    "ba1cce2d"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_pure_white + _specular_pure_white (the 6 words right after the 3 paint type words). Seen with all 6 together on 5 corpus car(s) and 0 game standout/config(s). Shop items writing it: shop 4bcb5b6d (4). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_quartz_grey",
+   "label": "Quartz Grey (body, all 3 layers)",
+   "words": [
+    "b92d25d9",
+    "7f74ec80",
+    "fe598edb",
+    "9ee2cd24",
+    "1cbe2760",
+    "471dec8e"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_quartz_grey + _specular_quartz_grey (the 6 words right after the 3 paint type words). Seen with all 6 together on 1 corpus car(s) and 0 game standout/config(s). Shop items writing it: shop 2d6fb196 (1). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_race_yellow",
+   "label": "Race Yellow (body, all 3 layers)",
+   "words": [
+    "4177f85d",
+    "d6dea63d",
+    "a02c4799",
+    "64cbbe69",
+    "f290da18",
+    "86d9cd41"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_race_yellow + _specular_race_yellow (the 6 words right after the 3 paint type words). Seen with all 6 together on 2 corpus car(s) and 1 game standout/config(s). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_raven_black",
+   "label": "Raven Black (body, all 3 layers)",
+   "words": [
+    "5d8e1a9b",
+    "c7fd12c6",
+    "cc441d91",
+    "1a9ab54f",
+    "7782468c",
+    "ebc2237b"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_raven_black + _specular_raven_black (the 6 words right after the 3 paint type words). Seen with all 6 together on 1 corpus car(s) and 1 game standout/config(s). Shop colour name guess: Raven (name = first word of the stem; not proven). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_red",
+   "label": "Red (body, all 3 layers)",
+   "words": [
+    "3faff71e",
+    "a6956be9",
+    "a0789ad9",
+    "42f101af",
+    "38e0f8b0",
+    "78800dd8"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_red + _specular_red (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 1 game standout/config(s). Shop colour name guess: Red (name = first word of the stem; not proven). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_rust_orange",
+   "label": "Rust Orange (body, all 3 layers)",
+   "words": [
+    "3dbbb07d",
+    "3818883a",
+    "14ec8e1d",
+    "3ee8a8b7",
+    "622b6545",
+    "35d4c188"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_rust_orange + _specular_rust_orange (the 6 words right after the 3 paint type words). Seen with all 6 together on 2 corpus car(s) and 0 game standout/config(s). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_salmon_pink",
+   "label": "Salmon Pink (body, all 3 layers)",
+   "words": [
+    "b68adf1b",
+    "cdd1153b",
+    "9777b993",
+    "b6bb0aaa",
+    "2cf34aa8",
+    "13bfc8eb"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_salmon_pink + _specular_salmon_pink (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 1 game standout/config(s). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_silver",
+   "label": "Silver (body, all 3 layers)",
+   "words": [
+    "0ce57bbb",
+    "1af1c903",
+    "b2fca22a",
+    "4b605c33",
+    "0a73bfcd",
+    "bfb6428e"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_silver + _specular_silver (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 1 game standout/config(s). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_smoke_grey",
+   "label": "Smoke Grey (body, all 3 layers)",
+   "words": [
+    "2f0de63e",
+    "9b09bf50",
+    "b265c5d6",
+    "8bf04c5f",
+    "1124481a",
+    "1df161f5"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_smoke_grey + _specular_smoke_grey (the 6 words right after the 3 paint type words). Seen with all 6 together on 1 corpus car(s) and 0 game standout/config(s). Shop items writing it: shop dfb7d22d (1). Shop colour name guess: Smoke (name = first word of the stem; not proven). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_space_blue",
+   "label": "Space Blue (body, all 3 layers)",
+   "words": [
+    "83981de4",
+    "25bef710",
+    "1d585bcf",
+    "b59ee4e9",
+    "4c351667",
+    "121f6459"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_space_blue + _specular_space_blue (the 6 words right after the 3 paint type words). Seen with all 6 together on 1 corpus car(s) and 0 game standout/config(s). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_spinnaker_blue",
+   "label": "Spinnaker Blue (body, all 3 layers)",
+   "words": [
+    "f2fce65a",
+    "42c71996",
+    "7999e0ff",
+    "2193afd6",
+    "4a253578",
+    "44611986"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_spinnaker_blue + _specular_spinnaker_blue (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 3 game standout/config(s). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_steel_grey",
+   "label": "Steel Grey (body, all 3 layers)",
+   "words": [
+    "654eb661",
+    "43549b06",
+    "201d1cb3",
+    "9ed12e4b",
+    "a0964aea",
+    "e2d87e86"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_steel_grey + _specular_steel_grey (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 1 game standout/config(s). Shop colour name guess: Steel (name = first word of the stem; not proven). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_stone_silver",
+   "label": "Stone Silver (body, all 3 layers)",
+   "words": [
+    "56af9f80",
+    "3cfc8fd0",
+    "e3b32568",
+    "64b61fb8",
+    "d3a5ff32",
+    "be9d1cae"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_stone_silver + _specular_stone_silver (the 6 words right after the 3 paint type words). Seen with all 6 together on 2 corpus car(s) and 1 game standout/config(s). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_storm_grey",
+   "label": "Storm Grey (body, all 3 layers)",
+   "words": [
+    "610d0f3f",
+    "74ebc765",
+    "3d404a8a",
+    "890991ff",
+    "6fe5b9e8",
+    "48d87163"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_storm_grey + _specular_storm_grey (the 6 words right after the 3 paint type words). Seen with all 6 together on 2 corpus car(s) and 0 game standout/config(s). Shop items writing it: shop cddcd31d (2). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_surf_blue",
+   "label": "Surf Blue (body, all 3 layers)",
+   "words": [
+    "7f3586b2",
+    "5f672aad",
+    "59208c6f",
+    "f8531603",
+    "5ba793f6",
+    "60cbd3d8"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_surf_blue + _specular_surf_blue (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 1 game standout/config(s). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_thunder_beige",
+   "label": "Thunder Beige (body, all 3 layers)",
+   "words": [
+    "2548eab1",
+    "0b44e75a",
+    "de767feb",
+    "64440913",
+    "374ded92",
+    "c3848081"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_thunder_beige + _specular_thunder_beige (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 1 game standout/config(s). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_torero_red",
+   "label": "Torero Red (body, all 3 layers)",
+   "words": [
+    "31cf6d0f",
+    "0eaee385",
+    "cc6d7103",
+    "345918c9",
+    "02cfa8f9",
+    "2ec724ee"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_torero_red + _specular_torero_red (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 2 game standout/config(s). Shop colour name guess: Torero (name = first word of the stem; not proven). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_torino_red",
+   "label": "Torino Red (body, all 3 layers)",
+   "words": [
+    "5a7e41de",
+    "7bc4f880",
+    "4f348581",
+    "cb9033be",
+    "8b991087",
+    "bad0b06e"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_torino_red + _specular_torino_red (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 1 game standout/config(s). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_white",
+   "label": "White (body, all 3 layers)",
+   "words": [
+    "7607d92b",
+    "beeceb6e",
+    "9f1b818e",
+    "e2c8c412",
+    "87df3c39",
+    "1363bee4"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_white + _specular_white (the 6 words right after the 3 paint type words). Seen with all 6 together on 4 corpus car(s) and 5 game standout/config(s). Shop items writing it: shop 5135bb3f (3). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_wine_red",
+   "label": "Wine Red (body, all 3 layers)",
+   "words": [
+    "c25df5f3",
+    "9054e6c9",
+    "347bf5bc",
+    "ef3ea761",
+    "a9e6538d",
+    "3def5d30"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_wine_red + _specular_wine_red (the 6 words right after the 3 paint type words). Seen with all 6 together on 0 corpus car(s) and 1 game standout/config(s). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_worn_dark_green",
+   "label": "Worn Dark Green (body, all 3 layers)",
+   "words": [
+    "21baf8d8",
+    "0cd92f2e",
+    "5c8e96b2",
+    "fdf0d4cc",
+    "7344d29d",
+    "9fafcd52"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_worn_dark_green + _specular_worn_dark_green (the 6 words right after the 3 paint type words). Seen with all 6 together on 1 corpus car(s) and 0 game standout/config(s). Shop items writing it: shop ebd41a51 (1). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_worn_light_orange",
+   "label": "Worn Light Orange (body, all 3 layers)",
+   "words": [
+    "e21510c8",
+    "c32b8921",
+    "cab81e35",
+    "c3e72150",
+    "8b475917",
+    "33a9cf5d"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_worn_light_orange + _specular_worn_light_orange (the 6 words right after the 3 paint type words). Seen with all 6 together on 1 corpus car(s) and 0 game standout/config(s). Shop items writing it: shop 3747777e (1). Confidence: confirmed.",
+   "tested": false
+  },
+  {
+   "id": "paint_amber_orange",
+   "label": "Amber Orange (body, all 3 layers)",
+   "words": [
+    "43ca0fe7",
+    "f9c151ed",
+    "3c030f90",
+    "b1d09f25",
+    "75a27b4b",
+    "5b0f9aa0"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_amber_orange + _specular_amber_orange (6 words). All 6 exist in game data; seen together in 2 game record(s)/save(s). Confidence: confirmed. r2_carangles.",
+   "tested": false
+  },
+  {
+   "id": "paint_azure_blue",
+   "label": "Azure Blue (body, all 3 layers)",
+   "words": [
+    "fbf9e592",
+    "311ac307",
+    "abaed4be",
+    "e305db98",
+    "cb35dcdf",
+    "e1ec00a1"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_azure_blue + _specular_azure_blue (6 words). All 6 exist in game data; seen together in 1 game record(s)/save(s). Confidence: confirmed. r2_carangles.",
+   "tested": false
+  },
+  {
+   "id": "paint_beach_sand",
+   "label": "Beach Sand (body, all 3 layers)",
+   "words": [
+    "64532a50",
+    "4a2de82b",
+    "7695bebe",
+    "a18ad97b",
+    "5bf6c23c",
+    "47d6fba8"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_beach_sand + _specular_beach_sand (6 words). All 6 exist in game data; seen together in 1 game record(s)/save(s). Confidence: confirmed. r2_carangles.",
+   "tested": false
+  },
+  {
+   "id": "paint_blue",
+   "label": "Blue (body, all 3 layers)",
+   "words": [
+    "0a5cb938",
+    "30908d50",
+    "8d44cc25",
+    "5ce2f2b5",
+    "7b7c44a6",
+    "9f7134da"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_blue + _specular_blue (6 words). All 6 exist in game data; seen together in 1 game record(s)/save(s). Confidence: confirmed. r2_carangles.",
+   "tested": false
+  },
+  {
+   "id": "paint_blue_silver",
+   "label": "Blue Silver (body, all 3 layers)",
+   "words": [
+    "f67dc2a7",
+    "0b03bedf",
+    "d13108fd",
+    "856012de",
+    "5aa3e82d",
+    "bb1269a0"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_blue_silver + _specular_blue_silver (6 words). All 6 exist in game data; seen together in 1 game record(s)/save(s). Confidence: confirmed. r2_carangles.",
+   "tested": false
+  },
+  {
+   "id": "paint_brilliant_silver",
+   "label": "Brilliant Silver (body, all 3 layers)",
+   "words": [
+    "d25216a1",
+    "2f74f687",
+    "7b8aa18d",
+    "f696b474",
+    "e3f289f1",
+    "594ab95e"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_brilliant_silver + _specular_brilliant_silver (6 words). All 6 exist in game data; seen together in 1 game record(s)/save(s). Confidence: confirmed. r2_carangles.",
+   "tested": false
+  },
+  {
+   "id": "paint_cabernet_red",
+   "label": "Cabernet Red (body, all 3 layers)",
+   "words": [
+    "cb39dd49",
+    "5eac04df",
+    "684f6c3f",
+    "530b4052",
+    "62374e6e",
+    "bcd8dc59"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_cabernet_red + _specular_cabernet_red (6 words). All 6 exist in game data; seen together in 1 game record(s)/save(s). Confidence: confirmed. r2_carangles.",
+   "tested": false
+  },
+  {
+   "id": "paint_chalk_grey",
+   "label": "Chalk Grey (body, all 3 layers)",
+   "words": [
+    "40b51b42",
+    "6a0a15d4",
+    "3c7d8a27",
+    "c3fe32a4",
+    "8890d680",
+    "605d3eb9"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_chalk_grey + _specular_chalk_grey (6 words). All 6 exist in game data; seen together in 1 game record(s)/save(s). Confidence: confirmed. r2_carangles.",
+   "tested": false
+  },
+  {
+   "id": "paint_dark_brilliant_blue",
+   "label": "Dark Brilliant Blue (body, all 3 layers)",
+   "words": [
+    "2bcfc26f",
+    "ee93fdc8",
+    "23b242a5",
+    "29e62396",
+    "680b63b4",
+    "8a7b66e5"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_dark_brilliant_blue + _specular_dark_brilliant_blue (6 words). All 6 exist in game data; seen together in 1 game record(s)/save(s). Confidence: confirmed. r2_carangles.",
+   "tested": false
+  },
+  {
+   "id": "paint_dark_champagne",
+   "label": "Dark Champagne (body, all 3 layers)",
+   "words": [
+    "b1fcd15f",
+    "3c0b8bc1",
+    "a28fc36b",
+    "fa728998",
+    "47202894",
+    "49f20aac"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_dark_champagne + _specular_dark_champagne (6 words). All 6 exist in game data; seen together in 1 game record(s)/save(s). Confidence: confirmed. r2_carangles.",
+   "tested": false
+  },
+  {
+   "id": "paint_dark_silver",
+   "label": "Dark Silver (body, all 3 layers)",
+   "words": [
+    "40e49872",
+    "4cb8e974",
+    "e4b635f4",
+    "f657ceb6",
+    "5e36b700",
+    "26ba6b96"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_dark_silver + _specular_dark_silver (6 words). All 6 exist in game data; seen together in 0 game record(s)/save(s). Confidence: likely. r2_carangles.",
+   "tested": false
+  },
+  {
+   "id": "paint_desert_red",
+   "label": "Desert Red (body, all 3 layers)",
+   "words": [
+    "4c5cea23",
+    "2ecb494e",
+    "38def21f",
+    "3500c828",
+    "b0ad97fd",
+    "16a7a9d7"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_desert_red + _specular_desert_red (6 words). All 6 exist in game data; seen together in 1 game record(s)/save(s). Confidence: confirmed. r2_carangles.",
+   "tested": false
+  },
+  {
+   "id": "paint_formula_red",
+   "label": "Formula Red (body, all 3 layers)",
+   "words": [
+    "3feff3e4",
+    "81b0a905",
+    "3b9eea1d",
+    "6f8448c8",
+    "fb63deda",
+    "8441dfb6"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_formula_red + _specular_formula_red (6 words). All 6 exist in game data; seen together in 4 game record(s)/save(s). Confidence: confirmed. r2_carangles.",
+   "tested": false
+  },
+  {
+   "id": "paint_gasoline_blue_green",
+   "label": "Gasoline Blue Green (body, all 3 layers)",
+   "words": [
+    "903994b7",
+    "da4e85e5",
+    "df52c9c0",
+    "21c72382",
+    "101ab93f",
+    "46a52e27"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_gasoline_blue_green + _specular_gasoline_blue_green (6 words). All 6 exist in game data; seen together in 13 game record(s)/save(s). Confidence: confirmed. r2_carangles.",
+   "tested": false
+  },
+  {
+   "id": "paint_gunmetal",
+   "label": "Gunmetal (body, all 3 layers)",
+   "words": [
+    "ca2a1f20",
+    "7f8fea10",
+    "aabc8371",
+    "68e6e98b",
+    "4fd3bdd8",
+    "f1e3f9b9"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_gunmetal + _specular_gunmetal (6 words). All 6 exist in game data; seen together in 1 game record(s)/save(s). Confidence: confirmed. r2_carangles.",
+   "tested": false
+  },
+  {
+   "id": "paint_hickory_brown",
+   "label": "Hickory Brown (body, all 3 layers)",
+   "words": [
+    "005d8ca0",
+    "01bf32ad",
+    "560fe844",
+    "d51dd4b4",
+    "03d973ca",
+    "82065f2b"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_hickory_brown + _specular_hickory_brown (6 words). All 6 exist in game data; seen together in 1 game record(s)/save(s). Confidence: confirmed. r2_carangles.",
+   "tested": false
+  },
+  {
+   "id": "paint_hot_pink",
+   "label": "Hot Pink (body, all 3 layers)",
+   "words": [
+    "666809c5",
+    "143cc79c",
+    "824ce3fb",
+    "a387b615",
+    "446817d4",
+    "13107b2b"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_hot_pink + _specular_hot_pink (6 words). All 6 exist in game data; seen together in 0 game record(s)/save(s). Confidence: likely. r2_carangles.",
+   "tested": false
+  },
+  {
+   "id": "paint_iron_grey",
+   "label": "Iron Grey (body, all 3 layers)",
+   "words": [
+    "e327842a",
+    "9af478bb",
+    "970c0351",
+    "3c2f1349",
+    "3f090650",
+    "6af93fbf"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_iron_grey + _specular_iron_grey (6 words). All 6 exist in game data; seen together in 1 game record(s)/save(s). Confidence: confirmed. r2_carangles.",
+   "tested": false
+  },
+  {
+   "id": "paint_lava_red",
+   "label": "Lava Red (body, all 3 layers)",
+   "words": [
+    "4ab71456",
+    "52b87144",
+    "6dee263b",
+    "b5bd6b32",
+    "c451444e",
+    "f54092fd"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_lava_red + _specular_lava_red (6 words). All 6 exist in game data; seen together in 1 game record(s)/save(s). Confidence: confirmed. r2_carangles.",
+   "tested": false
+  },
+  {
+   "id": "paint_lime",
+   "label": "Lime (body, all 3 layers)",
+   "words": [
+    "191948e6",
+    "939111cd",
+    "642d30a9",
+    "dc0eb309",
+    "c3f51c6f",
+    "c924c733"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_lime + _specular_lime (6 words). All 6 exist in game data; seen together in 1 game record(s)/save(s). Confidence: confirmed. r2_carangles.",
+   "tested": false
+  },
+  {
+   "id": "paint_mahogany",
+   "label": "Mahogany (body, all 3 layers)",
+   "words": [
+    "23770bfb",
+    "e7374a39",
+    "c141d669",
+    "e135026f",
+    "064854b8",
+    "82ae9298"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_mahogany + _specular_mahogany (6 words). All 6 exist in game data; seen together in 2 game record(s)/save(s). Confidence: confirmed. r2_carangles.",
+   "tested": false
+  },
+  {
+   "id": "paint_maroon",
+   "label": "Maroon (body, all 3 layers)",
+   "words": [
+    "4d51534e",
+    "61d38228",
+    "23c534c5",
+    "9f59eb22",
+    "4531479e",
+    "e6867907"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_maroon + _specular_maroon (6 words). All 6 exist in game data; seen together in 5 game record(s)/save(s). Confidence: confirmed. r2_carangles.",
+   "tested": false
+  },
+  {
+   "id": "paint_met_blue",
+   "label": "Met Blue (body, all 3 layers)",
+   "words": [
+    "f2eb6442",
+    "c37d4568",
+    "27126dc4",
+    "8b2375fa",
+    "f408072e",
+    "8d1a7b65"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_met_blue + _specular_met_blue (6 words). All 6 exist in game data; seen together in 1 game record(s)/save(s). Confidence: confirmed. r2_carangles.",
+   "tested": false
+  },
+  {
+   "id": "paint_midnight_blue",
+   "label": "Midnight Blue (body, all 3 layers)",
+   "words": [
+    "88a79028",
+    "607b25c1",
+    "b32eb152",
+    "7f85df28",
+    "9eb2f2a2",
+    "06d9fd9f"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_midnight_blue + _specular_midnight_blue (6 words). All 6 exist in game data; seen together in 2 game record(s)/save(s). Confidence: confirmed. r2_carangles.",
+   "tested": false
+  },
+  {
+   "id": "paint_nautical_blue",
+   "label": "Nautical Blue (body, all 3 layers)",
+   "words": [
+    "4442482f",
+    "4b263371",
+    "c17fa3f7",
+    "9b6abce7",
+    "30ceea4b",
+    "17b1847b"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_nautical_blue + _specular_nautical_blue (6 words). All 6 exist in game data; seen together in 1 game record(s)/save(s). Confidence: confirmed. r2_carangles.",
+   "tested": false
+  },
+  {
+   "id": "paint_olive_drab",
+   "label": "Olive Drab (body, all 3 layers)",
+   "words": [
+    "e8f50cf5",
+    "4ec7ed18",
+    "77e58ca7",
+    "0cb69a73",
+    "4580220b",
+    "049e7bcc"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_olive_drab + _specular_olive_drab (6 words). All 6 exist in game data; seen together in 1 game record(s)/save(s). Confidence: confirmed. r2_carangles.",
+   "tested": false
+  },
+  {
+   "id": "paint_oyster_beige",
+   "label": "Oyster Beige (body, all 3 layers)",
+   "words": [
+    "dbf4208d",
+    "a1d4bcfb",
+    "3d146563",
+    "22b3ce05",
+    "f41738ab",
+    "b7b28438"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_oyster_beige + _specular_oyster_beige (6 words). All 6 exist in game data; seen together in 1 game record(s)/save(s). Confidence: confirmed. r2_carangles.",
+   "tested": false
+  },
+  {
+   "id": "paint_planet_blue",
+   "label": "Planet Blue (body, all 3 layers)",
+   "words": [
+    "ce73dbef",
+    "4ef3736c",
+    "1ce4c76e",
+    "b1cd794a",
+    "4e0e8978",
+    "e4059264"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_planet_blue + _specular_planet_blue (6 words). All 6 exist in game data; seen together in 1 game record(s)/save(s). Confidence: confirmed. r2_carangles.",
+   "tested": false
+  },
+  {
+   "id": "paint_racing_green",
+   "label": "Racing Green (body, all 3 layers)",
+   "words": [
+    "c46c1698",
+    "675ff06f",
+    "f6728940",
+    "6efce81a",
+    "6876ce1e",
+    "45507676"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_racing_green + _specular_racing_green (6 words). All 6 exist in game data; seen together in 1 game record(s)/save(s). Confidence: confirmed. r2_carangles.",
+   "tested": false
+  },
+  {
+   "id": "paint_sage_green",
+   "label": "Sage Green (body, all 3 layers)",
+   "words": [
+    "05a3b9be",
+    "906859a1",
+    "a18e9c98",
+    "b4f2b433",
+    "d59e8de7",
+    "6b437ff7"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_sage_green + _specular_sage_green (6 words). All 6 exist in game data; seen together in 1 game record(s)/save(s). Confidence: confirmed. r2_carangles.",
+   "tested": false
+  },
+  {
+   "id": "paint_sea_wash",
+   "label": "Sea Wash (body, all 3 layers)",
+   "words": [
+    "c6f36797",
+    "aea8bd06",
+    "10e76cf8",
+    "ce8e31a8",
+    "96322eb7",
+    "1648d1b3"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_sea_wash + _specular_sea_wash (6 words). All 6 exist in game data; seen together in 1 game record(s)/save(s). Confidence: confirmed. r2_carangles.",
+   "tested": false
+  },
+  {
+   "id": "paint_tanker_charcoal",
+   "label": "Tanker Charcoal (body, all 3 layers)",
+   "words": [
+    "b05f898e",
+    "30ad61d3",
+    "ddcad60d",
+    "9fe6e96d",
+    "9031b358",
+    "e67c465c"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_tanker_charcoal + _specular_tanker_charcoal (6 words). All 6 exist in game data; seen together in 0 game record(s)/save(s). Confidence: likely. r2_carangles.",
+   "tested": false
+  },
+  {
+   "id": "paint_tanker_green",
+   "label": "Tanker Green (body, all 3 layers)",
+   "words": [
+    "ec4e697b",
+    "8f023bbb",
+    "609ba2ed",
+    "400e0b79",
+    "f11d620f",
+    "f3b93027"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_tanker_green + _specular_tanker_green (6 words). All 6 exist in game data; seen together in 1 game record(s)/save(s). Confidence: confirmed. r2_carangles.",
+   "tested": false
+  },
+  {
+   "id": "paint_tanker_grey_white",
+   "label": "Tanker Grey White (body, all 3 layers)",
+   "words": [
+    "09f9af2e",
+    "b5dacc9c",
+    "a7ce6fa7",
+    "f0637e27",
+    "ab4fcf21",
+    "9ac5d7b2"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_tanker_grey_white + _specular_tanker_grey_white (6 words). All 6 exist in game data; seen together in 2 game record(s)/save(s). Confidence: confirmed. r2_carangles.",
+   "tested": false
+  },
+  {
+   "id": "paint_taxi_yellow",
+   "label": "Taxi Yellow (body, all 3 layers)",
+   "words": [
+    "79b22037",
+    "ec303b62",
+    "faa46813",
+    "16bffa1c",
+    "6f3318e6",
+    "ab597d7d"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_taxi_yellow + _specular_taxi_yellow (6 words). All 6 exist in game data; seen together in 2 game record(s)/save(s). Confidence: confirmed. r2_carangles.",
+   "tested": false
+  },
+  {
+   "id": "paint_ultra_blue",
+   "label": "Ultra Blue (body, all 3 layers)",
+   "words": [
+    "6dd1e799",
+    "9c017686",
+    "d6eb51ea",
+    "afaed23a",
+    "781fd6f7",
+    "7264dc13"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_ultra_blue + _specular_ultra_blue (6 words). All 6 exist in game data; seen together in 1 game record(s)/save(s). Confidence: confirmed. r2_carangles.",
+   "tested": false
+  },
+  {
+   "id": "paint_util_bright_blue",
+   "label": "Util Bright Blue (body, all 3 layers)",
+   "words": [
+    "0df67031",
+    "9b930fad",
+    "5ba4fda9",
+    "03f3a447",
+    "714da3b8",
+    "97864bb9"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_util_bright_blue + _specular_util_bright_blue (6 words). All 6 exist in game data; seen together in 1 game record(s)/save(s). Confidence: confirmed. r2_carangles.",
+   "tested": false
+  },
+  {
+   "id": "paint_util_green",
+   "label": "Util Green (body, all 3 layers)",
+   "words": [
+    "27e2751e",
+    "fa32fbd9",
+    "87baf20e",
+    "1ead3015",
+    "cde870d6",
+    "969a8e0e"
+   ],
+   "replace": true,
+   "note": "Respray as the game writes one: cmn_paint1..3_colour_util_green + _specular_util_green (6 words). All 6 exist in game data; seen together in 1 game record(s)/save(s). Confidence: confirmed. r2_carangles.",
+   "tested": false
+  }
+ ],
+ "show": "has"
+}

@@ -1,0 +1,7 @@
+{
+ "format": 1,
+ "about": "Options tried on an Xbox. A key is an option's 8-hex word (any slot) or a slot id and word ('pack/1176932334:6b7a4ffa'); the value has a date and a note. KyoWorks shows these options with a TESTED tag. Edit your own copy: ? > SETTINGS > EDIT TESTED LIST (it lives in the KyoWorks data folder and wins over this file).",
+ "tested": {
+  "174ff8a9": {"date": "2026-12-10", "note": "Smoked taillights: confirmed in game on the Dubsta SVE FLW"}
+ }
+}
