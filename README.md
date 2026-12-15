@@ -9,16 +9,16 @@ designed and directed by kyoshin and built with heavy help from AI coding tools:
 
 ## Download
 
-KyoWorks 0.2.4 (prerelease, unsigned). Pick the installer for your computer:
+KyoWorks 0.2.5 (prerelease, unsigned). Pick the installer for your computer:
 
-### [⬇ Windows 10/11: KyoWorks-0.2.4-Setup.exe](https://github.com/kyoshinusr/KyoWorks/releases/download/v0.2.4/KyoWorks-0.2.4-Setup.exe)
+### [⬇ Windows 10/11: KyoWorks-0.2.5-Setup.exe](https://github.com/kyoshinusr/KyoWorks/releases/download/v0.2.5/KyoWorks-0.2.5-Setup.exe)
 
-### [⬇ Mac with Apple Silicon (M1 and later): KyoWorks-0.2.4-arm64.dmg](https://github.com/kyoshinusr/KyoWorks/releases/download/v0.2.4/KyoWorks-0.2.4-arm64.dmg)
+### [⬇ Mac with Apple Silicon (M1 and later): KyoWorks-0.2.5-arm64.dmg](https://github.com/kyoshinusr/KyoWorks/releases/download/v0.2.5/KyoWorks-0.2.5-arm64.dmg)
 
-### [⬇ Mac with Intel: KyoWorks-0.2.4-x64.dmg](https://github.com/kyoshinusr/KyoWorks/releases/download/v0.2.4/KyoWorks-0.2.4-x64.dmg)
+### [⬇ Mac with Intel: KyoWorks-0.2.5-x64.dmg](https://github.com/kyoshinusr/KyoWorks/releases/download/v0.2.5/KyoWorks-0.2.5-x64.dmg)
 
-Portable zips (no install) and [SHA256SUMS](https://github.com/kyoshinusr/KyoWorks/releases/download/v0.2.4/SHA256SUMS) are on the
-[v0.2.4 release page](https://github.com/kyoshinusr/KyoWorks/releases/tag/v0.2.4); all versions are under [Releases](https://github.com/kyoshinusr/KyoWorks/releases).
+Portable zips (no install) and [SHA256SUMS](https://github.com/kyoshinusr/KyoWorks/releases/download/v0.2.5/SHA256SUMS) are on the
+[v0.2.5 release page](https://github.com/kyoshinusr/KyoWorks/releases/tag/v0.2.5); all versions are under [Releases](https://github.com/kyoshinusr/KyoWorks/releases).
 
 - **Windows:** run the Setup. It installs for your user only (no administrator rights) into
   `%LOCALAPPDATA%\Programs\KyoWorks`, adds a Start Menu shortcut (a desktop shortcut if you tick it) and can start
@@ -110,7 +110,7 @@ default browser instead of the window.
 
 ## Build a release
 
-`python scripts/kyoworks_build.py --version 0.2.4` (with PyInstaller installed) builds this machine's release into
+`python scripts/kyoworks_build.py --version 0.2.5` (with PyInstaller installed) builds this machine's release into
 `build_out/kyoworks_release/`: PyInstaller (`packaging/kyoworks.spec`), the built app's own self-test, a check that
 no models, saves, keys or tokens are inside, the portable zip, then the installer: `KyoWorks-<v>-Setup.exe` on Windows
 (Inno Setup 6, `packaging/kyoworks.iss`) or `KyoWorks-<v>-<arch>.dmg` on macOS (`--no-installer` skips it). Pushing a

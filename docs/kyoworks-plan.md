@@ -266,6 +266,19 @@ Layout (CSS grid, `kw.css`): a 32 px top bar; a 272 px left panel; the viewport;
 - ABOUT > CHANGES: one line per release.
 - Not done (time): style presets, clipboard import prompt, turntable video, first-run tour, README screenshots.
 
+## 0.2.5 (done)
+
+- Rims face out: most exports give the right-hand rims as copies of the left ones, so their spokes faced the car (the
+  Bison 3800's left rear too). hubFace measures which way a rim faces (its spokes and hub sit on the outer side of the
+  barrel); a stock or stand-in rim that faces the car is turned 180 deg about the vertical axis through its centre
+  (never mirrored), and swapped rims take their face from the same measure. Spacing, camber and rim offset are applied
+  outside the turn. rimFaces() / KW.rimFaces report each shown rim's face; the sweep checks the factory build and a rim
+  picked live from the front and the rear list (183 cars: every rim out, none mirrored); the self-test checks the
+  fixture's turned rims and the fit directions.
+- Own repository: kyoshinusr/KyoWorks now holds only KyoWorks (fresh history); the SaveFlow repository it came from is
+  kyoshinusr/SaveFlow. Same updater repo, Inno Setup AppId and asset names, so installed copies keep updating
+  (tests/test_kyoworks_update.py InstalledCopiesKeepUpdating).
+
 ## 0.2.4 (done)
 
 - All-cars sweep: scripts/kyoworks_sweep.py walks every car of an export in one headless Edge (?sweep=1; the page posts a

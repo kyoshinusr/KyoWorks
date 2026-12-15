@@ -91,7 +91,7 @@ SCRIPTS = os.path.dirname(os.path.abspath(__file__))
 BASE = getattr(sys, '_MEIPASS', None) or os.path.dirname(SCRIPTS)      # the repo, or the release build's own files
 ROOT = os.path.join(BASE, 'kyoworks')
 FROZEN = bool(getattr(sys, 'frozen', False))
-VERSION = '0.2.4'                                      # the release (scripts/kyoworks_build.py checks a tag build against it)
+VERSION = '0.2.5'                                      # the release (scripts/kyoworks_build.py checks a tag build against it)
 LINKS = {'repo': 'https://github.com/kyoshinusr/KyoWorks', 'releases': 'https://github.com/kyoshinusr/KyoWorks/releases',
          'issues': 'https://github.com/kyoshinusr/KyoWorks/issues', 'savegarage': 'https://github.com/NotHGM/save-garage',
          'license': 'https://www.gnu.org/licenses/gpl-3.0.html'}   # POST /api/link: the only pages the app opens in the browser
