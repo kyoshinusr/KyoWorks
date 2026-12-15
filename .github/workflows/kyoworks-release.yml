@@ -1,5 +1,5 @@
 # KyoWorks desktop release: on a v* tag, build KyoWorks for Windows (x64) and macOS (Apple Silicon and Intel) with
-# scripts/kyoworks_build.py (PyInstaller, the built app's self-test, the no-models/saves/tokens release check, then the
+# scripts/kyoworks_build.py after every test in tests/ (PyInstaller, the built app's self-test, the no-models/saves/tokens release check, then the
 # installer: Inno Setup KyoWorks-<v>-Setup.exe on Windows, KyoWorks-<v>-<arch>.dmg on macOS), then attach the installers,
 # the portable zips and SHA256SUMS to a GitHub prerelease for the tag. Run by hand (workflow_dispatch) it builds and
 # uploads the artifacts without a release.
