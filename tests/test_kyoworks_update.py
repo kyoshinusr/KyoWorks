@@ -241,5 +241,34 @@ class ServerSide(unittest.TestCase):
         self.assertEqual(ks.update_status()['error'], 'not_installed')
 
 
+class InstalledCopiesKeepUpdating(unittest.TestCase):
+    """Copies already installed (0.2.3 and later) look for releases at kyoshinusr/KyoWorks, install over the same Inno
+    Setup AppId and pick their download by file name: none of these may change, or those copies stop updating."""
+
+    def test_repo(self):
+        self.assertEqual(ku.REPO, 'kyoshinusr/KyoWorks')
+        old = os.environ.pop('KYOWORKS_UPDATE_API', None)
+        try:
+            self.assertEqual(ku.api_url(), 'https://api.github.com/repos/kyoshinusr/KyoWorks/releases?per_page=30')
+        finally:
+            if old is not None:
+                os.environ['KYOWORKS_UPDATE_API'] = old
+
+    def test_installer_appid_and_file_name(self):
+        iss = (ROOT / 'packaging' / 'kyoworks.iss').read_text(encoding='utf-8')
+        self.assertIn('\nAppId={{6F2B8C1E-4A7D-4E39-9C52-8D1F0B7A3E64}\n', iss.replace('\r\n', '\n'))
+        self.assertIn('OutputBaseFilename=KyoWorks-{#AppVer}-Setup', iss)
+        self.assertIn('AppUpdatesURL=https://github.com/kyoshinusr/KyoWorks/releases', iss)
+
+    def test_asset_names(self):
+        self.assertEqual(ku.asset_name('0.2.5', 'win32'), 'KyoWorks-0.2.5-Setup.exe')
+        self.assertEqual(ku.asset_name('0.2.5', 'darwin', 'arm64'), 'KyoWorks-0.2.5-arm64.dmg')
+        self.assertEqual(ku.asset_name('0.2.5', 'darwin', 'x86_64'), 'KyoWorks-0.2.5-x64.dmg')
+        wf = (ROOT / '.github' / 'workflows' / 'kyoworks-release.yml').read_text(encoding='utf-8')
+        self.assertIn('sha256sum KyoWorks-*-Setup.exe KyoWorks-*.dmg KyoWorks-*.zip > SHA256SUMS', wf)
+        self.assertIn('dist/KyoWorks-*-Setup.exe dist/KyoWorks-*.dmg dist/KyoWorks-*.zip dist/SHA256SUMS', wf)
+        self.assertIn('--prerelease', wf)
+
+
 if __name__ == '__main__':
     unittest.main()
