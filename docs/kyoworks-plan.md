@@ -285,7 +285,7 @@ Layout (CSS grid, `kw.css`): a 32 px top bar; a 272 px left panel; the viewport;
 - Checks: tests/test_kyoworks_borrow.py; the fixture has a second car (kwdonor) with a "Spoiler" slot; the self-test's
   borrow block (list, groups, tags, search, mount bone, legend, TESTED, toggle off, export, read back, saved build); the
   sweep borrows one part per car (spoiler, else a bumper, hood, exhaust or skirt), checks it shows and exports.
-- Long lists: has3d answers part slots without copying the whole state (Interior Props: 1,375 rows, 0.19 s to list).
+- Long lists: has3d answers part slots without copying the whole state (the longest list, 1,375 rows: 0.19 s to list).
 
 ## 0.2.5 (done)
 
