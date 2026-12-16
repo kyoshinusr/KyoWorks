@@ -266,6 +266,27 @@ Layout (CSS grid, `kw.css`): a 32 px top bar; a 272 px left panel; the viewport;
 - ABOUT > CHANGES: one line per release.
 - Not done (time): style presets, clipboard import prompt, turntable video, first-run tour, README screenshots.
 
+## 0.2.6 (done)
+
+- Parts from other cars (experimental). FROM OTHER CARS, a toggle over any part slot with pieces (pack_part), lists the
+  same slot's options from every other car: GET /models/borrow.json?car=&cat= (Models.borrow_index, read once from every
+  car's opts and parts files, ~7 s on the full export, warmed in the background 8 s after a car loads). The same slot is
+  the same group and label (slot_key: 'body.rear|spoiler'); a word is listed once, under the first car by name, and the
+  car's own words are left out. The list follows the car's own options, grouped by car, with a CLASS filter and the car's
+  name in the search; a picked one stays listed when the toggle is off.
+- Preview: the other car's pieces mount on this car's bones of the same name with their own matrix; a piece whose bone
+  this car lacks is left out (NO MOUNT HERE when none is left). It hides what every own swap of the slot hides, plus the
+  stock meshes its own entry names that this car has. Every row is tagged MAY NOT FIT (dashed border, no colour) and the
+  legend says "FROM <car> · MAY NOT FIT / MAY NOT SHOW IN GAME" while one is previewed or applied.
+- Export: a pick goes into the build like any other (kyoworks_export build_car borrow: other cars' words a pack slot also
+  takes; the slot's own words come off). The index is only built when a pick is not the car's own. Import reads such a
+  word back into its slot (/api/import borrow: word -> slot id); saved builds restore them. TESTED keys work as for any
+  option (word, or slot:word).
+- Checks: tests/test_kyoworks_borrow.py; the fixture has a second car (kwdonor) with a "Spoiler" slot; the self-test's
+  borrow block (list, groups, tags, search, mount bone, legend, TESTED, toggle off, export, read back, saved build); the
+  sweep borrows one part per car (spoiler, else a bumper, hood, exhaust or skirt), checks it shows and exports.
+- Long lists: has3d answers part slots without copying the whole state (Interior Props: 1,375 rows, 0.19 s to list).
+
 ## 0.2.5 (done)
 
 - Rims face out: most exports give the right-hand rims as copies of the left ones, so their spokes faced the car (the

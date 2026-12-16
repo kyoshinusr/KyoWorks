@@ -42,7 +42,7 @@ class KyoWorksImport(unittest.TestCase):
                 m, problems = ks.validate(p)
                 self.assertIsNotNone(m, problems)
                 self.assertEqual(problems, [])
-                self.assertEqual([e['model'] for e in m.index], ['futo'])
+                self.assertEqual([e['model'] for e in m.index], ['futo', 'kwdonor'])
                 self.assertTrue(m.fit_table())
 
     def test_invalid_exports(self):
@@ -54,6 +54,7 @@ class KyoWorksImport(unittest.TestCase):
         no_opts = os.path.join(self.tmp, 'noopts')
         shutil.copytree(self.fixture, no_opts)
         os.remove(os.path.join(no_opts, 'futo.opts.json'))
+        os.remove(os.path.join(no_opts, 'kwdonor.opts.json'))
         notzip = os.path.join(self.tmp, 'x.txt')
         pathlib.Path(notzip).write_text('hello')
         cases = {os.path.join(self.tmp, 'gone'): 'Not found', notzip: 'Not a zip', no_game: 'No game.json',
@@ -92,7 +93,7 @@ class KyoWorksImport(unittest.TestCase):
         self.assertEqual(lib.set(os.path.join(self.tmp, 'gone'))['state'], 'invalid')
         self.assertFalse(os.path.exists(ks.config_path()))            # nothing remembered for a bad path
         st = lib.set(self.fixture)
-        self.assertEqual((st['state'], st['cars']), ('ok', 1))
+        self.assertEqual((st['state'], st['cars']), ('ok', 2))
         self.assertEqual(json.loads(pathlib.Path(ks.config_path()).read_text())['models'], os.path.abspath(self.fixture))
         lib2 = ks.Library()
         lib2.load_saved()
@@ -191,7 +192,7 @@ class KyoWorksImport(unittest.TestCase):
                 self.assertEqual(call('/api/prefs', bad)[0], 400, bad)
             self.assertEqual(call('/api/log', {'msg': 'TypeError: x is undefined\n at kw.js:1'})[0], 200)
             d = json.loads(call('/api/diag')[1])
-            self.assertEqual((d['app'], d['version'], d['models']['state'], d['models']['cars']), ('KyoWorks', ks.VERSION, 'ok', 1))
+            self.assertEqual((d['app'], d['version'], d['models']['state'], d['models']['cars']), ('KyoWorks', ks.VERSION, 'ok', 2))
             self.assertTrue(any('page: TypeError: x is undefined at kw.js:1' in x for x in d['log']))
             self.assertNotIn(os.path.expanduser('~'), json.dumps(d))                               # the home folder shows as ~
             # saved builds: checked, kept in app data, newest first, forgotten by id

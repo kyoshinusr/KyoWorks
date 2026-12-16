@@ -9,16 +9,16 @@ designed and directed by kyoshin and built with heavy help from AI coding tools:
 
 ## Download
 
-KyoWorks 0.2.5 (prerelease, unsigned). Pick the installer for your computer:
+KyoWorks 0.2.6 (prerelease, unsigned). Pick the installer for your computer:
 
-### [⬇ Windows 10/11: KyoWorks-0.2.5-Setup.exe](https://github.com/kyoshinusr/KyoWorks/releases/download/v0.2.5/KyoWorks-0.2.5-Setup.exe)
+### [⬇ Windows 10/11: KyoWorks-0.2.6-Setup.exe](https://github.com/kyoshinusr/KyoWorks/releases/download/v0.2.6/KyoWorks-0.2.6-Setup.exe)
 
-### [⬇ Mac with Apple Silicon (M1 and later): KyoWorks-0.2.5-arm64.dmg](https://github.com/kyoshinusr/KyoWorks/releases/download/v0.2.5/KyoWorks-0.2.5-arm64.dmg)
+### [⬇ Mac with Apple Silicon (M1 and later): KyoWorks-0.2.6-arm64.dmg](https://github.com/kyoshinusr/KyoWorks/releases/download/v0.2.6/KyoWorks-0.2.6-arm64.dmg)
 
-### [⬇ Mac with Intel: KyoWorks-0.2.5-x64.dmg](https://github.com/kyoshinusr/KyoWorks/releases/download/v0.2.5/KyoWorks-0.2.5-x64.dmg)
+### [⬇ Mac with Intel: KyoWorks-0.2.6-x64.dmg](https://github.com/kyoshinusr/KyoWorks/releases/download/v0.2.6/KyoWorks-0.2.6-x64.dmg)
 
-Portable zips (no install) and [SHA256SUMS](https://github.com/kyoshinusr/KyoWorks/releases/download/v0.2.5/SHA256SUMS) are on the
-[v0.2.5 release page](https://github.com/kyoshinusr/KyoWorks/releases/tag/v0.2.5); all versions are under [Releases](https://github.com/kyoshinusr/KyoWorks/releases).
+Portable zips (no install) and [SHA256SUMS](https://github.com/kyoshinusr/KyoWorks/releases/download/v0.2.6/SHA256SUMS) are on the
+[v0.2.6 release page](https://github.com/kyoshinusr/KyoWorks/releases/tag/v0.2.6); all versions are under [Releases](https://github.com/kyoshinusr/KyoWorks/releases).
 
 - **Windows:** run the Setup. It installs for your user only (no administrator rights) into
   `%LOCALAPPDATA%\Programs\KyoWorks`, adds a Start Menu shortcut (a desktop shortcut if you tick it) and can start
@@ -54,6 +54,9 @@ from the game's own option lists, see them on the car in 3D as you go, and share
   on screen and copies it to the clipboard, to paste into Save Garage's Add car / Import. KyoWorks never reads or writes a
   save. The codes are not tested in the game yet.
 - **Build log.** Every change gets a timestamped row: green for a change, red for a part removed or reverted to stock.
+- **Parts from other cars (experimental).** In a part slot, FROM OTHER CARS lists the same slot's parts from every other
+  car (grouped by car, searchable, with a class filter) and mounts the one you hover on this car's matching mount points.
+  They are exported like any pick, but the game may not fit them or show them: each one is tagged MAY NOT FIT.
 
 Status: prototype. This repo holds only KyoWorks: the page (`kyoworks/`), its server and tools
 (`scripts/kyoworks_*.py`), the Save Garage engine modules the build code export uses (`engine/`) and their data
@@ -110,7 +113,7 @@ default browser instead of the window.
 
 ## Build a release
 
-`python scripts/kyoworks_build.py --version 0.2.5` (with PyInstaller installed) builds this machine's release into
+`python scripts/kyoworks_build.py --version 0.2.6` (with PyInstaller installed) builds this machine's release into
 `build_out/kyoworks_release/`: PyInstaller (`packaging/kyoworks.spec`), the built app's own self-test, a check that
 no models, saves, keys or tokens are inside, the portable zip, then the installer: `KyoWorks-<v>-Setup.exe` on Windows
 (Inno Setup 6, `packaging/kyoworks.iss`) or `KyoWorks-<v>-<arch>.dmg` on macOS (`--no-installer` skips it). Pushing a
@@ -131,7 +134,8 @@ cd ..
 The selftest runs headless Edge against its own server and a tiny synthetic car made of boxes and cylinders
 (`scripts/kyoworks_fixture.py`), so no game model is needed. With your own model export,
 `scripts/kyoworks_sweep.py <models>` loads every car and reports what looks wrong with each (load errors, missing or
-floating parts, wheels off their hubs, rims facing the car, unnamed parts).
+floating parts, wheels off their hubs, rims facing the car, unnamed parts, a part from another car that does not
+mount or export).
 
 Design notes: [docs/kyoworks-plan.md](docs/kyoworks-plan.md).
 

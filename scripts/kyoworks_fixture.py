@@ -1,8 +1,12 @@
-"""Write a tiny synthetic KyoWorks model export for tests: one box-and-cylinder car, no game data.
+"""Write a tiny synthetic KyoWorks model export for tests: two box-and-cylinder cars, no game data.
 
     python -I scripts/kyoworks_fixture.py OUT_DIR [--zip]
 
-OUT_DIR gets game.json, futo.glb and futo.opts.json (with --zip, also kyoworks_fixture.zip holding the same three files).
+OUT_DIR gets game.json, futo.glb, futo.opts.json and futo_parts.opts.json, the second car kwdonor (.glb, .opts.json,
+_parts.opts.json) and three part pieces (part_kwfx_*.glb); with --zip, also kyoworks_fixture.zip holding the same files.
+Both cars have a "Spoiler" slot (body.rear) for PARTS FROM OTHER CARS: futo's own lip (on its chassis bone), the donor's
+wing (on chassis: it mounts on futo) and an odd piece on a bone futo lacks (NO MOUNT HERE); the lip is on both cars (a
+word of futo's own, so not offered as a part from another car). The words are made up here (0x7e57....).
 The car is made here from boxes and cylinders, named with the bone names KyoWorks reads (bonnet, wheel_lf ...
 wheel_<c>_stock_rim, headlight_l, taillight_l, seat_dside_f, steeringwheel, mirror_l, bumper_f, bumper_r) and the material
 names it swaps (paint, glass, light_head, light_tail, rim, tyre). It borrows the game name "futo" only so that the
@@ -18,6 +22,12 @@ import zipfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MODEL = 'futo'
+DONOR = 'kwdonor'
+SPOILER = {MODEL: 7001, DONOR: 7002}                   # category ids of the "Spoiler" slot
+W_STOCK, W_LIP, W_WING, W_ODD = 0x7e570001, 0x7e570002, 0x7e570003, 0x7e570004   # made-up option words
+PIECES = {'part_kwfx_lip': ('chassis', (0, 0.84, -2.05, 1.5, 0.03, 0.12)),          # asset: (mount bone, box)
+          'part_kwfx_wing': ('chassis', (0, 1.5, -1.85, 1.5, 0.04, 0.32)),
+          'part_kwfx_odd': ('mod_spoiler_attach', (0, 1.2, -2.0, 0.5, 0.2, 0.2))}
 
 MATERIALS = {  # name: (rgba, metallic, roughness, alpha mode)
     'paint': ([0.8, 0.8, 0.82, 1], 0.5, 0.35, None),
@@ -67,8 +77,9 @@ def cylinder_x(cx, cy, cz, r, w, seg=24):
     return pos, nrm
 
 
-def car():
+def car(root=MODEL):
     """[(node name, parent name or None, [(material, (positions, normals))])]; glTF +z is the car's front, x its side"""
+    MODEL = root  # noqa: N806 (the root node is the car's name)
     W, R = 0.82, 0.32
     nodes = [(MODEL, None, []),
              ('chassis', MODEL, [('paint', box(0, 0.55, 0, 1.7, 0.5, 4.2)), ('glass', box(0, 1.08, -0.2, 1.5, 0.52, 2.0)),
@@ -95,8 +106,8 @@ def car():
     return nodes
 
 
-def glb():
-    nodes = car()
+def glb(nodes=None, root=MODEL):
+    nodes = nodes or car(root)
     mats = list(MATERIALS)
     blob, views, accessors, meshes, gnodes = bytearray(), [], [], [], []
 
@@ -136,7 +147,7 @@ def glb():
     while len(blob) % 4:
         blob.append(0)
     doc = {'asset': {'version': '2.0', 'generator': 'kyoworks_fixture.py (synthetic)'}, 'scene': 0,
-           'scenes': [{'nodes': [index[MODEL]]}], 'nodes': gnodes, 'meshes': meshes, 'materials': materials,
+           'scenes': [{'nodes': [index[root]]}], 'nodes': gnodes, 'meshes': meshes, 'materials': materials,
            'accessors': accessors, 'bufferViews': views, 'buffers': [{'byteLength': len(blob)}]}
     js = json.dumps(doc, separators=(',', ':')).encode()
     js += b' ' * (-len(js) % 4)
@@ -163,11 +174,30 @@ def game_json():
     return {'v': 1, 'synthetic': True, 'fit': fit}
 
 
+def piece(asset):
+    """one part piece: a box on its own root node (the pack's part_*.glb), in its mount bone's space"""
+    return glb([(asset, None, [('paint', box(*PIECES[asset][1]))])], asset)
+
+
+def spoiler(car, words, factory=None):
+    """(<car>.opts.json, <car>_parts.opts.json) with one "Spoiler" slot of these words (pieces from PIECES)"""
+    cid, by = SPOILER[car], {W_LIP: 'part_kwfx_lip', W_WING: 'part_kwfx_wing', W_ODD: 'part_kwfx_odd'}
+    labels = {W_STOCK: 'Spoiler \u00b7 Stock', W_LIP: 'Spoiler \u00b7 Ducktail lip', W_WING: 'Spoiler \u00b7 Tall wing', W_ODD: 'Spoiler \u00b7 Odd mount'}
+    name = 'Synthetic Test Car' if car == MODEL else 'Synthetic Donor Car'
+    opts = {'schema': 'kyoworks-fixture/1', 'model': car, 'name': name, 'factory': {str(cid): factory} if factory else {},
+            'categories': [{'id': cid, 'label': 'Spoiler', 'group': 'body.rear', 'options': words}]}
+    geo = {str(w): {'pieces': [{'asset': by[w], 'mount': PIECES[by[w]][0], 'matrix': [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}]} for w in words if w in by}
+    parts = {'labels': {str(w): labels[w] for w in words}, 'categoryNames': {str(cid): 'Spoiler'}, 'partGeometry': {str(cid): geo}}
+    return json.dumps(opts).encode(), json.dumps(parts).encode()
+
+
 def write(out, make_zip=False):
     os.makedirs(out, exist_ok=True)
-    files = {'game.json': json.dumps(game_json(), indent=0).encode(), '%s.glb' % MODEL: glb(),
-             '%s.opts.json' % MODEL: json.dumps({'schema': 'kyoworks-fixture/1', 'model': MODEL, 'name': 'Synthetic Test Car',
-                                                 'factory': {}, 'categories': []}).encode()}
+    fo, fp = spoiler(MODEL, [W_STOCK, W_LIP], W_STOCK)
+    do, dp = spoiler(DONOR, [W_LIP, W_WING, W_ODD])
+    files = {'game.json': json.dumps(game_json(), indent=0).encode(), '%s.glb' % MODEL: glb(), '%s.opts.json' % MODEL: fo,
+             '%s_parts.opts.json' % MODEL: fp, '%s.glb' % DONOR: glb(root=DONOR), '%s.opts.json' % DONOR: do, '%s_parts.opts.json' % DONOR: dp}
+    files.update({'%s.glb' % a: piece(a) for a in PIECES})
     for name, data in files.items():
         with open(os.path.join(out, name), 'wb') as f:
             f.write(data)

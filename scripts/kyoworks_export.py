@@ -114,9 +114,10 @@ def start_words(mh):
     return [w for w in dict.fromkeys(ws) if w not in g.TRACKER_WORDS and w != vs.MARKER]
 
 
-def build_car(model, picks, extra=None, plate=None):
+def build_car(model, picks, extra=None, plate=None, borrow=None):
     """model: the export's game name; picks: {slot id: 8-hex word} (or [[slot id, word], ...] in order) -> a car dict
-    as vehicleshare reads it (check_car normalised)."""
+    as vehicleshare reads it (check_car normalised). borrow: {'pack/<id>': other cars' words} that a pack slot also takes
+    (parts from other cars, experimental): such a pick goes on like any other, and the slot's own words come off."""
     fl, g, vs = _engine()
     if not isinstance(model, str) or not MODEL_NAME.match(model):
         raise ExportError('bad_model')
@@ -139,7 +140,7 @@ def build_car(model, picks, extra=None, plate=None):
         if not isinstance(w, str) or not WORD.match(w.lower()):
             raise ExportError('bad_word', str(w)[:20])
         word, kind = int(w, 16), slots[sid]
-        if word not in kind:
+        if word not in kind and not (borrow and PACK_SLOT.match(sid) and word in borrow.get(sid, ())):
             raise ExportError('not_in_slot', '%s %s' % (sid, w))
         at = next((i for i, x in enumerate(words) if x in kind), None)
         words = [x for x in words if x not in kind or x == word]
@@ -161,11 +162,12 @@ def build_car(model, picks, extra=None, plate=None):
         raise ExportError(str(e.args[0]) if e.args else 'share_bad_code', getattr(e, 'detail', None))
 
 
-def export(model, picks, extra=None, plate=None):
+def export(model, picks, extra=None, plate=None, borrow=None):
     """-> {code, model, label, words, picks, plate, importCheck: 'ok' or {code, detail}}. extra: {'pack/<id>': words} of
-    the car. plate: the text the player wrote (Save Garage's plate rules), or None for the game's own plate."""
+    the car. plate: the text the player wrote (Save Garage's plate rules), or None for the game's own plate. borrow: other
+    cars' words a pack slot also takes (build_car)."""
     fl, g, vs = _engine()
-    car = build_car(model, picks, extra, plate)
+    car = build_car(model, picks, extra, plate, borrow)
     try:
         code = vs.encode(car)
     except fl.FeatureError as e:

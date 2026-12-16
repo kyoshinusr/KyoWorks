@@ -856,6 +856,67 @@ function applyPack(s) {
   }
 }
 const c2w = (c) => c.opts.map(([w]) => w);
+// ---------------------------------------------------------------- parts from other cars (experimental)
+// FROM OTHER CARS (a toggle over any part slot with pieces): the same slot's options on every other car (/models/borrow.json:
+// same group and label), after the car's own, grouped by car, with a CLASS filter; the search also matches the car's name.
+// A pick mounts the other car's pieces on this car's bones of the same name (a piece whose bone this car lacks is left out:
+// NO MOUNT HERE when none is left) and hides what every own swap of the slot hides, and the stock meshes of this car its
+// own list names. Exported like any pick (the server takes other cars' words in the slot). The game may not fit or show
+// them: each row says MAY NOT FIT and the legend says so while one is previewed or applied. TESTED tags apply as to any option.
+const BORROW = { on: false, lists: new Map(), busy: new Set(), err: {}, v: 0 };
+const canBorrow = (slot) => !!(slot && slot.kind === 'pack_part' && PACK && MODEL);
+const borrowedOpt = (o) => !!(o && o.other);
+function borrowCtx(slot) { // what every borrowed option of a slot shares: this car's bone names, what every own swap hides
+  const bones = new Set(); for (const r of [MODEL.root, car]) r.traverse((o) => { if (o.name) bones.add(o.name); });
+  const own = (slot.ownOptions || slot.options).map((o) => geoOf(o.w)).filter((e) => e && !e.borrowed && e.pieces && e.pieces.length);
+  return { bones, common: own.length ? own.map((e) => new Set(e.hide || [])).reduce((a, b) => new Set([...a].filter((x) => b.has(x)))) : new Set() };
+}
+function borrowGeo(cx, g) { // another car's partGeometry entry as this car can show it
+  const pieces = (g.pieces || []).filter((p) => p.asset && cx.bones.has(p.mount));
+  return { pieces, hide: [...new Set([...cx.common, ...(g.hide || []).filter((n) => MODEL.byName.has(n))])], borrowed: true, all: (g.pieces || []).length };
+}
+async function loadBorrow(slot) { // -> the slot's options from other cars (read once per car page)
+  if (BORROW.lists.has(slot.id)) return BORROW.lists.get(slot.id);
+  if (BORROW.busy.has(slot.id)) { while (BORROW.busy.has(slot.id)) await new Promise((r) => setTimeout(r, 50)); return BORROW.lists.get(slot.id) || []; }
+  BORROW.busy.add(slot.id); BORROW.v++;
+  try {
+    const r = await fetch(`models/borrow.json?car=${encodeURIComponent(MODEL.model)}&cat=${slot.id.slice(5)}`);
+    if (!r.ok && r.status !== 404) BORROW.err[slot.id] = `OTHER CARS NOT READ (${r.status})`;
+    const j = r.ok ? await r.json() : { cars: [] }, list = [], own = new Set((slot.ownOptions || slot.options).map((o) => o.w)), cx = borrowCtx(slot);
+    for (const c of j.cars || []) for (const [w, label, g] of c.opts || []) {
+      if (own.has(w) || (PACK.geo[w] && !PACK.geo[w].borrowed)) continue; // a word of this car's own
+      PACK.geo[w] = borrowGeo(cx, g || {});
+      list.push({ w, label: label ? packLabel(slot, label) : 'option', family: up(c.name), other: { model: c.model, name: c.name, cls: c.cls || '' } });
+    }
+    BORROW.lists.set(slot.id, list); return list;
+  } catch (_) { BORROW.err[slot.id] = 'OTHER CARS NOT READ'; return []; } finally { BORROW.busy.delete(slot.id); BORROW.v++; }
+}
+function syncBorrow(slot) { // the list as the toggle says: the car's own options, then other cars' (all when on, else only a picked one)
+  if (!canBorrow(slot)) return;
+  const list = BORROW.lists.get(slot.id), cur = picks[slot.id] && picks[slot.id].w;
+  if (BORROW.on && !list && !BORROW.busy.has(slot.id)) loadBorrow(slot).then(() => { if (ui.part && curSlot() === slot) refreshList(); });
+  const want = `${BORROW.on}|${list ? list.length : -1}|${BORROW.on ? '' : cur}`; if (slot._bkey === want) return; slot._bkey = want;
+  if (!slot.ownOptions) slot.ownOptions = slot.options;
+  const extra = !list ? [] : BORROW.on ? list : list.filter((o) => o.w === cur);
+  if (extra.length) for (const o of slot.ownOptions) o.family ||= 'THIS CAR';
+  slot.options = extra.length ? [...slot.ownOptions, ...extra] : slot.ownOptions; slot.grouped = extra.length > 0;
+  delete slot._facets; WORDIDX = null; ui.optKey = '';
+  if (ui.part && curSlot() === slot && ui.cursor >= slot.options.length) ui.cursor = slot.options.length - 1;
+}
+async function borrowPick(slot, w) { // a saved or imported pick of another car's part: read the slot's list, then the option
+  if (!canBorrow(slot)) return null;
+  const list = await loadBorrow(slot), o = list.find((x) => x.w === w); if (!o) return null;
+  slot._bkey = null; return o;
+}
+async function borrowRestore(pairs) { // [[slot id, word]] of a saved build or a pasted code -> how many are not restored
+  let miss = 0;
+  for (const [id, w] of pairs) {
+    const sl = PACKSLOTS.find((x) => x.id === id), o = sl && await borrowPick(sl, w);
+    if (o) setPick(slotPart.get(sl) || sl.part, sl, o); else miss++;
+  }
+  state = rebuild(); preview = null; dirty = true; ui.optKey = ''; renderUI(); return miss;
+}
+const borrowNote = (o) => `FROM ${up(o.other.name)} \u00b7 MAY NOT FIT / MAY NOT SHOW IN GAME`;
 function prefetchPanel(slot, n = 8) { // a list just opened: its first rows, before the pointer reaches them
   if (!slot || !slot.pack) return;
   const files = [], texFiles = [];
@@ -1143,7 +1204,7 @@ const rideOf = (label) => (/lower/i.test(label) ? -1 : 1) * Math.abs(num(label))
 const RIDE_KIND = { susp: ['front', 'rear'], suspFront: ['front'], suspRear: ['rear'] };
 const HAS3D = new WeakMap();
 function has3d(slot, opt) { // the option changes the car in 3D (else its row gets NO 3D PREVIEW); asked once per option
-  let v = HAS3D.get(opt); if (v === undefined) { try { v = !!effect(slot, opt, clone(STOCK)); } catch (_) { v = false; } HAS3D.set(opt, v); }
+  let v = HAS3D.get(opt); if (v === undefined) { try { v = slot.kind === 'pack_part' ? !!packEffect(slot, opt) : !!effect(slot, opt, clone(STOCK)); } catch (_) { v = false; } HAS3D.set(opt, v); } // part pieces: no state copy (long lists)
   return v;
 }
 const GENERIC_ZONE = { ext_splitter_f: 'splitter', ext_diffuser: 'diffuser' }; // the shared material slots that name a respray zone
@@ -1201,6 +1262,7 @@ function effect(slot, opt, s) { // apply one option to a state; false when the p
   return false;
 }
 function packEffect(slot, opt) { // true when the option changes the car in 3D
+  if (borrowedOpt(opt)) { const e = geoOf(opt.w); return !!(e && e.pieces.length); } // another car's part: only if a piece mounts here
   return hasPieces(geoOf(opt.w)) || hasPieces(geoOf(slot.factory));
 }
 function rebuild(extra) { // state = stock + every pick (+ one previewed option)
@@ -1596,6 +1658,7 @@ function facetsOf(slot) { // the filters this slot's list gets: [{ id, label, of
     const ft = os.map((o) => finishType(o.label)), kinds = new Set(ft.filter(Boolean));
     if (kinds.size >= 2 && ft.filter(Boolean).length >= os.length * 0.4) f.push({ id: 'finish', label: 'FINISH', of: (o) => finishType(o.label) || 'OTHER' });
   }
+  if (os.some(borrowedOpt)) f.unshift({ id: 'cls', label: 'CLASS', of: (o) => (o.other ? up(o.other.cls || 'other') : 'THIS CAR') }); // parts from other cars
   if (os.some((o) => testedOf(slot, o))) f.push({ id: 'tested', label: 'XBOX', of: (o) => (testedOf(slot, o) ? 'TESTED' : 'UNTESTED') });
   if (os.length >= 12) { const n3 = os.filter((o) => has3d(slot, o)).length; if (n3 && n3 < os.length) f.push({ id: 'prev', label: 'PREVIEW', of: (o) => (has3d(slot, o) ? '3D PREVIEW' : 'NO 3D PREVIEW') }); }
   return (slot._facets = f);
@@ -1609,7 +1672,7 @@ function optRows() {
   const cur = picks[slot.id] && picks[slot.id].w;
   slot.options.forEach((o, i) => {
     if (o.hidden && !dev && o.w !== cur) return; // nothing says what it is (dev mode lists it)
-    if (q && !`${optName(o, i)} ${o.w} ${o.internal || ''} ${o.label}`.toLowerCase().includes(q)) return;
+    if (q && !`${optName(o, i)} ${o.w} ${o.internal || ''} ${o.label} ${o.other ? o.other.name : ''}`.toLowerCase().includes(q)) return;
     if (act.some((x) => x.of(o) !== FLT.opt[x.id])) return;
     if (view === 'fav' && !fav.has(o.w)) return;
     if (view === 'recent' && !rec.includes(o.w)) return;
@@ -1621,6 +1684,14 @@ function optRows() {
 }
 function optFilters(slot) { // the filter bar over an option list (none for short lists without filters)
   const fs = facetsOf(slot), rows = [];
+  if (canBorrow(slot)) { // FROM OTHER CARS (experimental): the same slot's options on other cars
+    const r = h('div', 'fr'), b = h('button', 'seg' + (BORROW.on ? ' on' : ''), 'FROM OTHER CARS'), list = BORROW.lists.get(slot.id);
+    b.dataset.borrow = '1'; b.title = 'Experimental: the same slot\u2019s parts from other cars, mounted on this car\u2019s matching bones. They may not fit / may not show in game';
+    b.append(h('span', 'num', BORROW.busy.has(slot.id) ? '\u2026' : list ? String(list.length) : ''));
+    b.onclick = () => { BORROW.on = !BORROW.on; slot._bkey = null; refreshList(); };
+    r.append(b); rows.push(r); if (!BORROW.on) rows.bare = 1; // the toggle alone: no count row under it
+    if (BORROW.on) rows.push(h('div', 'fr note', BORROW.err[slot.id] || (BORROW.busy.has(slot.id) || !list ? 'READING OTHER CARS\u2026' : list.length ? 'EXPERIMENTAL \u00b7 MAY NOT FIT / MAY NOT SHOW IN GAME' : 'NO OTHER CAR HAS PARTS FOR THIS SLOT')));
+  }
   if (isRims(slot)) {
     const v = FLT.rimView, seg = (id, t, n) => { const b = h('button', 'seg' + (v === id ? ' on' : ''), t); b.append(h('span', 'num', String(n))); b.onclick = () => { FLT.rimView = id; saveFlt(); refreshList(); }; return b; };
     const r = h('div', 'fr'); r.append(seg('all', 'ALL', slot.options.length), seg('fav', 'FAVOURITES', slot.options.filter((o) => FAV.rims.includes(o.w)).length), seg('recent', 'RECENT', slot.options.filter((o) => RECENT.rims.includes(o.w)).length)); rows.push(r);
@@ -1635,7 +1706,7 @@ function optFilters(slot) { // the filter bar over an option list (none for shor
       r.append(dropdown('f-' + x.id, x.label, n[FLT.opt[x.id]] ? FLT.opt[x.id] : '', keys.map((v) => [v, v, n[v], x.sw ? x.sw[v] : null]), (val) => { FLT.opt[x.id] = val; saveFlt(); refreshList(); }));
     }
   }
-  if (rows.length || slot.options.length > 30) {
+  if (rows.length > (rows.bare || 0) || slot.options.length > 30) {
     const total = slot.options.length, shown = ui.rows.filter((i) => i >= 0).length, r = h('div', 'fr'), st = h('span', 'stat'); st.append(h('b', '', String(shown)), ` OF ${total}`); r.append(st);
     if (shown < total) { const c = h('button', 'clr', 'CLEAR'); c.onclick = () => { for (const x of fs) FLT.opt[x.id] = ''; FLT.rimView = 'all'; clearSearch(); saveFlt(); refreshList(); }; r.append(c); }
     rows.push(r);
@@ -1825,7 +1896,7 @@ async function importCode(text) {
     sessionStorage.setItem('kwImport', JSON.stringify(got)); note('LOADING ' + up(got.car)); await api('api/prefs', { car: got.car });
     const u = new URL(location.href); u.searchParams.set('car', got.car); location.replace(u); return;
   }
-  applyImport(got);
+  return applyImport(got);
 }
 let WORDIDX = null; // word -> [{ pid, slot, opt }]: every slot of the car that lists the word
 function wordIndex() {
@@ -1836,10 +1907,11 @@ function wordIndex() {
   return WORDIDX;
 }
 const wordHit = (w) => { const l = wordIndex().get(w) || []; return l.find((x) => x.slot.pack) || l[0] || null; }; // the car's own slot first
-function applyImport(got) {
+function applyImport(got) { // -> a promise: done once parts from other cars (got.borrow: word -> slot id) are read back too
   for (const p of Object.values(picks)) setPick(p.pid || slotPart.get(p.slotRef), p.slotRef, null);
+  const pend = [];
   for (const w of got.words) {
-    const hit = wordHit(w); if (!hit) continue;
+    const hit = wordHit(w); if (!hit) { if (got.borrow && got.borrow[w]) pend.push([got.borrow[w], w]); continue; }
     if (hit.slot.pack && hit.slot.factory === w) { setPick(hit.pid, hit.slot, null); continue; } // the factory word: stock
     setPick(hit.pid, hit.slot, hit.opt);
   }
@@ -1850,7 +1922,8 @@ function applyImport(got) {
   if (ui.mode === 'import') { ui.mode = null; $('#top [data-act=import]').classList.remove('on'); }
   state = rebuild(); preview = null; dirty = true; ui.optKey = '';
   const n = got.words.length, drawn = buildWords().filter((r) => r.st === 'drawn').length;
-  note(`IMPORTED ${n} WORDS · ${drawn} DRAWN`); sound.tick(); renderUI();
+  note(`IMPORTED ${n} WORDS · ${drawn} DRAWN${pend.length ? ` · ${pend.length} FROM OTHER CARS` : ''}`); sound.tick(); renderUI();
+  return pend.length ? borrowRestore(pend) : Promise.resolve(0);
 }
 // the build's words (the imported list while it is this car's, else the picks and the car's factory words), each with its slot and status
 function buildWords() {
@@ -1949,7 +2022,8 @@ function renderOptions() {
     out.push(...savedBuildRows(sec));
     el.opts.replaceChildren(...out); return;
   }
-  const key = `${ui.part}|${ui.slot}|${ui.q}|${dev}|${JSON.stringify(FLT.opt)}|${FLT.rimView}|${FAV.rims.length}|${ddOpen}|${TESTED.v}`; if (key === ui.optKey) return; ui.optKey = key;
+  syncBorrow(curSlot());
+  const key = `${ui.part}|${ui.slot}|${ui.q}|${dev}|${JSON.stringify(FLT.opt)}|${FLT.rimView}|${FAV.rims.length}|${ddOpen}|${TESTED.v}|${BORROW.on}|${BORROW.v}`; if (key === ui.optKey) return; ui.optKey = key;
   const slot = curSlot(); el.search.disabled = false; el.optSlot.textContent = slotNames(ui.part)[ui.slot];
   ui.rows = optRows(); showFilters(optFilters(slot));
   const hues = slot._hue && FLT.rimView !== 'recent' ? slot._hue : null, hueN = {}; if (hues) for (const i of ui.rows) if (i >= 0) { const g = hues.get(slot.options[i]) || 'OTHER'; hueN[g] = (hueN[g] || 0) + 1; }
@@ -1968,7 +2042,8 @@ function renderOptions() {
     if (dev && o) nm.append(h('span', 'dv', `  ${o.internal || ''}${o.tested ? '  tested' : slot.cut ? '  cut' : slot.untested ? '  untested' : ''}`));
     const tz = testedOf(slot, o); if (tz) { const t = h('span', 'tag tested', 'TESTED'); t.title = `Tested on Xbox${tz.date ? ' ' + tz.date : ''}${tz.note ? ': ' + tz.note : ''}`; nm.append(t); }
     if (o && o.borrowed) { const t = h('span', 'tag', 'EXPERIMENTAL'); t.title = 'A part of another vehicle: it may not fit or show on this car in the game'; nm.append(t); }
-    if (o && !has3d(slot, o)) { nm.append(h('span', 'tag', 'NO 3D PREVIEW')); r.title = 'Picked and exported like any option; nothing on the 3D car shows it'; }
+    if (borrowedOpt(o)) { const t = h('span', 'tag warn', 'MAY NOT FIT'); t.title = `A part of the ${o.other.name} (experimental): it may not fit / may not show in game`; nm.append(t); }
+    if (o && !has3d(slot, o)) { if (borrowedOpt(o)) { nm.append(h('span', 'tag', 'NO MOUNT HERE')); r.title = 'This car has none of the mount bones the part goes on: exported like any pick, nothing shows in the preview'; } else { nm.append(h('span', 'tag', 'NO 3D PREVIEW')); r.title = 'Picked and exported like any option; nothing on the 3D car shows it'; } }
     r.append(h('span', 'mk'), h('span', 'ix num', o ? String(i + 1).padStart(3, '0') : '000'), nm);
     if (rimStar && o) { const on = FAV.rims.includes(o.w), st = h('span', 'star' + (on ? ' on' : ''), on ? '\u2605' : '\u2606'); st.title = 'Favourite rim'; st.dataset.rstar = o.w; r.append(st); }
     r.append(h('span', 'hx num', o ? o.w : '—'));
@@ -2022,7 +2097,8 @@ function renderLegend() {
   else if (ui.part && preview) {
     const i = ui.hoverOpt ?? ui.cursor, slot = curSlot();
     el.info.append(h('span', 'lbl', 'PREVIEW'), h('span', 'v', i >= 0 ? optName(slot.options[i], i) : 'STOCK'));
-  }
+    if (i >= 0 && borrowedOpt(slot.options[i])) el.info.append(h('span', 'tag warn', borrowNote(slot.options[i])));
+  } else if (ui.part && !ui.dragText) { const p = picks[curSlot().id]; if (p && borrowedOpt(p.optRef)) el.info.append(h('span', 'lbl', 'APPLIED'), h('span', 'tag warn', borrowNote(p.optRef))); }
   el.hoverInfo.replaceChildren();
   if (ui.hover && ui.hover !== ui.part) el.hoverInfo.append(h('span', 'lbl', 'HOVER'), h('span', '', `${TITLES[ui.hover]}  ·  ${PD[ui.hover].slots.length} SLOTS`));
 }
@@ -2348,6 +2424,7 @@ const HELP_KEYS = [['NAVIGATE', [['CLICK', 'Choose a part on the car'], ['Q / E'
 ['VIEW AND SHARE', [['P', 'Photo mode: frame the car, Enter saves a PNG with the spec card (S hides it), V a 5 s turntable clip (WebM)'], ['N', 'Day / night lighting (night: headlights on)'], ['B', 'Before / after wipe'], ['V', 'Take the current build as the before side'], ['X', 'Export the build as a share code'], ['I', 'Import a share code'],
   ['C', 'Copy the build with its hex words'], ['M', 'Sound on / off'], ['F', 'Frame time'], ['D', 'Dev mode (words and slot kinds)'], ['?', 'This screen']]]];
 const CHANGES = [ // ABOUT > CHANGES: newest first, one line per release
+  ['0.2.6', 'Parts from other cars (experimental): FROM OTHER CARS over a part slot lists the same slot\u2019s parts from every other car, grouped by car, with a CLASS filter and search; they mount on this car\u2019s matching bones and export like any pick, tagged MAY NOT FIT (they may not fit or show in game). TESTED tags apply to them too.'],
   ['0.2.5', 'Right-hand rims (and any other rim a model gives facing the car) are turned to face out, on stock, stand-in and swapped rims; the sweep and the self-test check every rim. KyoWorks now has its own repository.'],
   ['0.2.4', 'All 183 cars swept headlessly: stand-in wheels get their real rim and tyre, calipers take their colour, tyre walls and treads look like rubber. Real tyre and rim sizes (245/40 R18, 18 × 8J), offset, camber and ride in the CAR panel and photo card. Words other cars name show those names. A damaged car file opens another car; friendlier errors.'],
   ['0.2.3', 'Updates: on start (or ? > SETTINGS > CHECK FOR UPDATES) a newer release is offered; INSTALL downloads it, checks its SHA-256, installs it in place and restarts KyoWorks. Auto-check and prereleases can be turned off.'],
@@ -2947,11 +3024,29 @@ async function sweepRimSwap() { // dev: a rim from the front (or only) rim list 
   }
   return out;
 }
+async function sweepBorrow() { // dev: one part from another car (FROM OTHER CARS), live: offered, mounted on this car's bones, exported
+  const cands = PACKSLOTS.filter(canBorrow); if (!cands.length) return null;
+  const sl = [/spoiler/i, /front bumper/i, /rear bumper/i, /^hood$/i, /exhaust/i, /skirt/i].map((re) => cands.find((x) => re.test(x.label))).find(Boolean) || cands[0];
+  const t0 = performance.now(), list = await loadBorrow(sl), out = { slot: sl.label, offered: list.length, cars: new Set(list.map((o) => o.other.model)).size, ms: Math.round(performance.now() - t0) };
+  const ok = list.filter((o) => has3d(sl, o)); out.mountable = ok.length; if (!ok.length) return out;
+  const o = ok[Math.floor(ok.length / 2)], pid = slotPart.get(sl) || sl.part, e = geoOf(o.w); out.w = o.w; out.from = o.other.model; out.pieces = e.pieces.length; out.all = e.all;
+  car.updateMatrixWorld(true); const cb = new THREE.Box3().setFromObject(bodyGroup);
+  setPick(pid, sl, o); state = rebuild(); dirty = true;
+  for (let t = 0; t < 80 && !piecesReady(e); t++) await new Promise((r) => setTimeout(r, 100));
+  state = rebuild(); dirty = true; await new Promise((r) => setTimeout(r, 300)); car.updateMatrixWorld(true);
+  const objs = (swapObjs.get(sl.id + '|' + o.w) || []).filter((x) => x.visible); out.shown = objs.length;
+  if (objs.length) { const pb = new THREE.Box3(); for (const x of objs) pb.union(new THREE.Box3().setFromObject(x)); out.farCm = pb.isEmpty() ? null : Math.round(cb.distanceToPoint(pb.getCenter(V3())) * 100); }
+  out.legend = /MAY NOT FIT/.test(borrowNote(o)); out.tag = !!o.other;
+  const r = await api('api/export', { car: MODEL.model, picks: [[sl.id, o.w]] }); out.export = r.ok ? 'ok' : String(r.j.error || r.status);
+  setPick(pid, sl, null); state = rebuild(); dirty = true;
+  return out;
+}
 if (SWEEP) (async () => {
   await new Promise((r) => { const t = () => (window.__ready ? r() : setTimeout(t, 100)); t(); });
   await new Promise((r) => setTimeout(r, Number(Q.get('wait')) || 1500)); // factory parts mount
   let out; try { out = sweepCar(); } catch (e) { out = { car: MODEL.model, fatal: 'sweep: ' + String(e && e.stack || e).slice(0, 300), errs: SWEEP.errs }; }
   if (!out.fatal) try { out.swapFaces = await sweepRimSwap(); } catch (e) { out.swapFaces = [['swap', String(e).slice(0, 80), 0]]; }
+  if (!out.fatal) try { out.borrow = await sweepBorrow(); } catch (e) { out.borrow = 'error ' + String(e && e.message || e).slice(0, 120); }
   await sweepNext(out);
 })();
 { const pend = sessionStorage.getItem('kwImport'); if (pend) { sessionStorage.removeItem('kwImport'); try { const got = JSON.parse(pend); if (got.car === MODEL.model) applyImport(got); } catch (_) { /* a stale entry */ } } }
@@ -2959,8 +3054,9 @@ let frames = 0;
 renderer.setAnimationLoop((t) => { frame(t); if (frames === 0) TIMES.firstFrame = Math.round(performance.now()); if (++frames === 20) { TIMES.carOnScreen = Math.round(performance.now()); warmHoverShaders(); window.__ready = true; tourStart(); setTimeout(updCheck, 3000, false); if (!BENCH && !Q.has('selftest')) document.title = 'KyoWorks ready'; } });
 const findSlot = (id) => { for (const [pid, P] of Object.entries(PD)) { const s = P.slots.find((x) => x.id === id); if (s) return [pid, s]; } return [null, null]; };
 window.KW = { times: () => ({ ...TIMES }),
-  slots: (re) => Object.values(PD).flatMap((P) => P.slots).filter((s, i, a) => a.indexOf(s) === i && (!re || new RegExp(re, 'i').test(s.label + ' ' + s.id))).map((s) => ({ id: s.id, label: s.label, n: s.options.length })),
+  slots: (re) => Object.values(PD).flatMap((P) => P.slots).filter((s, i, a) => a.indexOf(s) === i && (!re || new RegExp(re, 'i').test(s.label + ' ' + s.id))).map((s) => ({ id: s.id, label: s.label, kind: s.kind, n: s.options.length })),
   opts: (id) => { const [, s] = findSlot(id); return s ? s.options.map((o) => ({ w: o.w, label: o.label, family: o.family })) : null; }, geo: (w) => geoOf(w), rim: (w) => PACK && PACK.rims[w], cats: () => (PACK ? PACK.cats.map((c) => ({ id: c.id, label: c.label, group: c.group, n: c.opts.length, opts: c.opts.map(([w, l]) => w + ' ' + l) })) : []), packCat: (w) => PACK && PACK.cats.filter((c) => c.opts.some(([x]) => x === w)).map((c) => ({ id: c.id, label: c.label, group: c.group, n: c.opts.length })),
+  open: (id) => { const [pid, s] = findSlot(id); if (!s) return false; focusPart(pid, true); ui.slot = PD[pid].slots.indexOf(s); ui.cursor = -1; ui.optKey = ''; renderUI(); return true; },
   pickSlot: (id, i) => { const [pid, s] = findSlot(id); if (!s) return false; setPick(pid, s, i < 0 ? null : s.options[i]); state = rebuild(); dirty = true; renderUI(); return true; },
   previewSlot: (id, i) => { const [, s] = findSlot(id); if (!s) return false; preview = i == null ? null : rebuild({ slot: s, opt: s.options[i] }); dirty = true; return true; },
   livery: () => ({ slots: LIVSLOTS.length, paintZones: [...PAINT_ZONES], drawn: LIVSLOTS.flatMap((x) => x.options.filter((o) => drawnTex(o, x.layer >= 0 ? 'livery' : 'print').length).map((o) => x.id + ':' + o.w)), shown: decShown.map((e) => e && e.file) }),
@@ -3097,10 +3193,11 @@ async function saveBuild(name) {
 async function deleteBuild(id) { BUILDS.confirm = null; await api('api/builds/delete', { id }); await loadBuilds(); }
 function applyBuild(b) { // -> the picks that are not on this car (none for a build saved here)
   for (const p of Object.values(picks)) setPick(p.pid || slotPart.get(p.slotRef), p.slotRef, null);
-  let miss = 0;
-  for (const [id, w] of b.picks) { const [pid, s] = findSlot(id), o = s && s.options.find((x) => x.w === w); if (o) setPick(pid, s, o); else miss++; }
+  let miss = 0; const pend = [];
+  for (const [id, w] of b.picks) { const [pid, s] = findSlot(id), o = s && s.options.find((x) => x.w === w); if (o) setPick(pid, s, o); else if (canBorrow(s)) pend.push([id, w]); else miss++; }
   setPlate(b.plate || ''); state = rebuild(); preview = null; dirty = true; if (ui.part) unfocus(); ui.optKey = ''; renderUI();
   note(`LOADED · ${up(b.name)}${miss ? ` · ${miss} PICKS NOT ON THIS CAR` : ''}`); sound.chime(); startSweep();
+  applyBuild.pending = pend.length ? borrowRestore(pend).then((m) => { if (m) note(`LOADED · ${up(b.name)} · ${m + miss} PICKS NOT ON THIS CAR`); return m; }) : Promise.resolve(0); // parts from other cars
   return miss;
 }
 async function loadBuild(b) {
@@ -3375,6 +3472,41 @@ if (Q.get('selftest') === '1') (async () => {
         spacingOut: sp.every((d) => d > 0.02), offsetOut: ro.every((d) => d > 0.005), camberTopIn: cb.every((d) => d < -0.005) };
       ok('rims', rm);
       if (!(faces.length === 4 && faces.every((f) => f[1] > 0) && !rm.mirrored && rm.turned.join() === 'wheel_rf,wheel_rr' && rm.spacingOut && rm.offsetOut && rm.camberTopIn)) out.error = 'rim faces / fit directions wrong';
+    }
+    { // PARTS FROM OTHER CARS (experimental): the toggle lists the donor's spoilers after futo's own, grouped by car (the lip is a
+      // word of futo's own: listed once), with a CLASS filter and the car's name in the search; the wing mounts on futo's chassis
+      // bone, the odd piece's bone is not on futo (NO MOUNT HERE); MAY NOT FIT on the rows and in the legend; TESTED applies;
+      // the pick is exported, read back from the code into its slot, kept when the toggle is off and restored from a saved build
+      openCopy(null); unfocus(); await wait(50);
+      const sl = PACKSLOTS.find((x) => x.kind === 'pack_part' && /spoiler/i.test(x.label)), pid = sl && (slotPart.get(sl) || sl.part);
+      focusPart(pid, true); ui.slot = PD[pid].slots.indexOf(sl); ui.cursor = -1; ui.optKey = ''; renderUI(); await wait(50);
+      const own = sl.options.length, tog = el.filters.querySelector('[data-borrow]'), bw = { own, toggle: !!tog };
+      tog.click(); for (let t = 0; t < 150 && !BORROW.lists.has(sl.id); t++) await wait(100); refreshList(); await wait(50);
+      const wi = sl.options.findIndex((o) => o.other && /wing/i.test(o.label)), oi = sl.options.findIndex((o) => o.other && /odd/i.test(o.label)), w = sl.options[wi].w;
+      const tagsOf = (i) => [...((el.opts.querySelector(`.opt[data-i="${i}"]`) || {}).querySelectorAll ? el.opts.querySelector(`.opt[data-i="${i}"]`).querySelectorAll('.tag') : [])].map((t) => t.textContent);
+      Object.assign(bw, { listed: sl.options.length, heads: [...el.opts.querySelectorAll('.sec span:first-child')].map((x) => x.textContent), wingTags: tagsOf(wi), oddTags: tagsOf(oi),
+        cls: facetsOf(sl).some((f) => f.id === 'cls'), lipOnce: sl.options.filter((o) => /lip/i.test(o.label)).length, note: (el.filters.querySelector('.fr.note') || {}).textContent || '' });
+      el.search.value = 'donor'; el.search.dispatchEvent(new Event('input')); bw.search = ui.rows.filter((i) => i >= 0).map((i) => (sl.options[i].other ? 1 : 0)).join(''); key('Escape', el.search);
+      const row = () => el.opts.querySelector(`.opt[data-i="${wi}"]`);
+      mouse(row(), 'mouseover'); for (let t = 0; t < 50 && !piecesReady(geoOf(w)); t++) await wait(100); previewIndex(wi); renderLegend(); bw.legend = el.info.textContent;
+      mouse(row(), 'click'); mouse(el.opts, 'mouseleave'); state = rebuild(); dirty = true; await wait(300); car.updateMatrixWorld(true); renderLegend(); bw.applied = el.info.textContent;
+      const objs = (swapObjs.get(sl.id + '|' + w) || []).filter((o) => o.visible), bone = MODEL.root.getObjectByName('chassis') || car.getObjectByName('chassis');
+      bw.mounted = objs.length; bw.onBone = objs.length > 0 && objs.every((o) => o.parent === bone);
+      { const cb = new THREE.Box3(); bodyGroup.traverse((m) => { if (m.isMesh && m.visible && !objs.some((o) => { for (let n = m; n; n = n.parent) if (n === o) return true; return false; })) cb.union(new THREE.Box3().setFromObject(m)); });
+        const pb = new THREE.Box3(); for (const o of objs) pb.union(new THREE.Box3().setFromObject(o)); bw.farCm = pb.isEmpty() ? null : Math.round(cb.distanceToPoint(pb.getCenter(V3())) * 100); }
+      TESTED.map[sl.id + ':' + w] = { date: '2026-12-15', note: 'selftest' }; TESTED.v++; delete sl._facets; refreshList(); bw.tested = tagsOf(wi).includes('TESTED');
+      delete TESTED.map[sl.id + ':' + w]; TESTED.v++; delete sl._facets;
+      tog.isConnected ? tog.click() : el.filters.querySelector('[data-borrow]').click(); refreshList(); bw.offListed = sl.options.length; bw.offKeepsPick = sl.options.some((o) => o.w === w);
+      const ex = await exportCode(); await wait(100); const back = ex && ex.code ? await api('api/import', { code: ex.code }) : null;
+      bw.exported = !!(back && back.ok && back.j.words.includes(w) && !back.j.words.includes(sl.factory)); bw.readBack = !!(back && back.ok && back.j.borrow[w] === sl.id);
+      resetAll(); BORROW.lists.clear(); sl._bkey = null; if (back && back.ok) await applyImport({ ...back.j, code: ex.code }); bw.restored = !!picks[sl.id] && picks[sl.id].w === w;
+      const id = await saveBuild('borrow build'), b = (BUILDS.list || []).find((x) => x.id === id); resetAll(); BORROW.lists.clear(); sl._bkey = null;
+      const miss = b ? applyBuild(b) : -1; const later = await applyBuild.pending; bw.build = miss === 0 && later === 0 && !!picks[sl.id] && picks[sl.id].w === w;
+      await deleteBuild(id); resetAll(); openCopy(null); unfocus(); BORROW.on = false;
+      ok('borrow', bw);
+      if (!(bw.toggle && own === 2 && bw.listed === 4 && bw.heads.includes('THIS CAR') && bw.heads.includes('SYNTHETIC DONOR CAR') && bw.wingTags.includes('MAY NOT FIT') && !bw.wingTags.includes('NO MOUNT HERE')
+        && bw.oddTags.includes('NO MOUNT HERE') && bw.cls && bw.lipOnce === 1 && /MAY NOT FIT/.test(bw.note) && bw.search === '11' && /MAY NOT FIT \/ MAY NOT SHOW IN GAME/.test(bw.legend) && /SYNTHETIC DONOR CAR/.test(bw.legend)
+        && /APPLIED/.test(bw.applied) && bw.mounted === 1 && bw.onBone && bw.farCm !== null && bw.farCm < 40 && bw.tested && bw.offListed === own + 1 && bw.offKeepsPick && bw.exported && bw.readBack && bw.restored && bw.build)) out.error = 'parts from other cars wrong';
     }
     // the plate (CAR panel): written by Save Garage's rules; a refused plate says so under the field; COPY MANUALLY box
     openCopy(null); unfocus(); ui.optKey = ''; renderOptions(); const pin = el.opts.querySelector('.kv.plate input');

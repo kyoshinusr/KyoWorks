@@ -36,6 +36,8 @@ kbd { font-size: 10px; color: var(--dim); }
 .empty.warn { color: var(--text); border-bottom: 1px solid var(--line); }
 .row .tag.tested { color: var(--text); border-color: var(--mid); }
 .row .tag { margin-left: 8px; padding: 0 4px; border: 1px solid var(--line); color: var(--dim); font-size: 8px; letter-spacing: .1em; vertical-align: 1px; }
+.row .tag.warn, #info .tag.warn { color: var(--text); border: 1px dashed var(--mid); } /* parts from other cars: may not fit / show in game */
+#info .tag.warn { margin-left: 10px; padding: 0 5px; font-size: 9px; letter-spacing: .1em; }
 .row.slot.layer { cursor: default; }
 .readout { border-bottom: 1px solid var(--line); padding: 4px 0; position: sticky; top: 0; z-index: 2; background: var(--panel, #0e0e0e); }
 .readout .kv .v { font-size: 10px; letter-spacing: .06em; }
@@ -225,6 +227,7 @@ body.stopped > :not(#stopped):not(script) { visibility: hidden; }
 #filters { flex: none; position: relative; z-index: 5; border-bottom: 1px solid var(--line); background: var(--panel); }
 #filters .fr { display: flex; border-bottom: 1px solid var(--line2); }
 #filters .fr:last-child { border-bottom: 0; }
+#filters .fr.note { padding: 5px 10px; color: var(--mid); font-size: 9px; letter-spacing: .12em; }
 #filters .seg { flex: 1; height: 26px; color: var(--dim); font-size: 9px; letter-spacing: .14em; }
 #filters .seg + .seg, #filters .dd + .dd { border-left: 1px solid var(--line2); }
 #filters .seg .num { margin-left: 6px; color: var(--dim); font-size: 10px; letter-spacing: 0; }

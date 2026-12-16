@@ -16,7 +16,11 @@ unknown (the factory build's words, and those KyoWorks cannot name); liv {slots,
 livery {n, art, drawn, stand, list} (LIVERY 1 / 2 options: all, with art, drawable on this car, needing a stand-in layer);
 rims {front, rear, both} (rim list sizes); faces [[wheel, face %, mirrored meshes]] (+ = the rim's spokes face
 away from the car's centre); swapFaces (the same for a rim picked live from the front list and from a separate rear
-list: rows 'front:<word>:<wheel>'); cal (caliper meshes); standin (the wheels are low-detail stand-ins).
+list: rows 'front:<word>:<wheel>'); cal (caliper meshes); standin (the wheels are low-detail stand-ins); borrow (FROM
+OTHER CARS, live, in one slot with part pieces: {slot, offered options, cars, ms to list, mountable (a piece's bone is on
+this car), w / from (the part picked), pieces / all (mounted here / in its list), shown (visible after the pick), farCm
+(the pieces' centre outside the body's box), tag / legend (MAY NOT FIT said), export ('ok' or the refusal)}, null when
+the car has no such slot).
 """
 import argparse
 import json
@@ -31,6 +35,9 @@ import urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from kyoworks_selftest import EDGE, free_port  # noqa: E402
+
+
+CAR_REFUSALS = ('no_base', 'unknown_model', 'bad_model')   # the export refuses the car whatever is picked (kyoworks_export)
 
 
 def problems(r, slow_ms=6000):
@@ -58,6 +65,16 @@ def problems(r, slow_ms=6000):
             p.append('%s: %s' % (t, ', '.join(r[k][:4])))
     if r.get('unknown'):
         p.append('%d unknown words' % len(r['unknown']))
+    b = r.get('borrow')
+    if isinstance(b, str):
+        p.append('from other cars: ' + b[:80])
+    elif isinstance(b, dict) and b.get('w'):
+        if not b.get('shown'):
+            p.append('part from %s not shown (%s)' % (b.get('from'), b.get('w')))
+        if b.get('export') not in ('ok',) + CAR_REFUSALS:   # a refusal of the car itself is not the borrowed part's
+            p.append('part from %s not exported: %s' % (b.get('from'), b.get('export')))
+        if not (b.get('tag') and b.get('legend')):
+            p.append('part from another car without its MAY NOT FIT tag')
     ms = (r.get('ms') or {}).get('glb') or 0
     if ms > slow_ms:
         p.append('slow load %.1f s' % (ms / 1000))

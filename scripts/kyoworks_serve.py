@@ -60,6 +60,10 @@ Routes (GET unless noted; POSTs take JSON from this page only: Host and Origin m
         file], ...]}, rims: {word: file}}; words are 8-hex like kw_data.js
     /models/f/<file>         one part, rim, tyre or plate .glb, or one livery/sticker/surface .webp/.png of the export
     /models/rimzones.json?mesh=<rim mesh>   the rim's paint zones (index.json rimZones -> wheel_*_parts.opts.json)
+    /models/borrow.json?car=<name>&cat=<category id>   PARTS FROM OTHER CARS (experimental): the same slot's options on every
+        other car (same group and label, e.g. body.rear "Spoiler"), one entry per word (the first car by name), grouped
+        by car: {model, key, cars: [{model, name, cls, opts: [[word, label, {pieces, hide}], ...]}]}; the car's own words
+        are left out. 404 when the slot has no part pieces. Built once from every car's opts files (Models.borrow_index).
     /models/wordnames.json?w=<hex>,...   {ready, names: {hex: 'Category · option'}}: names other cars' data give these
                              words (built once in the background from every car's opts files; ready false until then)
     POST /api/sweep          dev (KYOWORKS_SWEEP=<file>): scripts/kyoworks_sweep.py's per-car report, appended there
@@ -91,12 +95,19 @@ SCRIPTS = os.path.dirname(os.path.abspath(__file__))
 BASE = getattr(sys, '_MEIPASS', None) or os.path.dirname(SCRIPTS)      # the repo, or the release build's own files
 ROOT = os.path.join(BASE, 'kyoworks')
 FROZEN = bool(getattr(sys, 'frozen', False))
-VERSION = '0.2.5'                                      # the release (scripts/kyoworks_build.py checks a tag build against it)
+VERSION = '0.2.6'                                      # the release (scripts/kyoworks_build.py checks a tag build against it)
 LINKS = {'repo': 'https://github.com/kyoshinusr/KyoWorks', 'releases': 'https://github.com/kyoshinusr/KyoWorks/releases',
          'issues': 'https://github.com/kyoshinusr/KyoWorks/issues', 'savegarage': 'https://github.com/NotHGM/save-garage',
          'license': 'https://www.gnu.org/licenses/gpl-3.0.html'}   # POST /api/link: the only pages the app opens in the browser
 UI_KEYS = re.compile(r'^kw[A-Za-z]{1,20}(:[a-z0-9]{1,40})?$')    # the page's remembered state (localStorage keys) kept in kyoworks.json
 NAME = re.compile(r'^[a-z0-9]{1,40}$')
+BORROW_GROUP = re.compile(r'^(body|interior|performance\.(exhaust|intakes|turbo)|lights\.extra|plate)')   # slots with part pieces
+
+
+def slot_key(group, label):
+    """The same slot on every car: its group and its label without case or punctuation ('body.rear|spoiler')."""
+    return '%s|%s' % (str(group).lower(), re.sub(r'[^a-z0-9]+', ' ', str(label).lower()).strip())
+
 PACK_FILE = re.compile(r'^(?:(?:part|rim|tyre|plate)_[0-9a-z_]{1,60}\.glb|(?:surface|decal|print|airprint)_[0-9a-z_]{1,60}\.(?:webp|png)|wheel_[0-9a-f]{1,32}_parts\.opts\.json)$')
 PACK_TYPES = {'glb': 'model/gltf-binary', 'webp': 'image/webp', 'png': 'image/png', 'json': 'application/json'}
 MAX_BODY = 64 * 1024
@@ -151,6 +162,7 @@ class Models:
         self.words, self.words_busy = None, False                    # word -> name from every car's data (word_names)
         self.fit, self.rimfac, self.fitlock = None, {}, threading.Lock()
         self.imgsize = {}
+        self.borrow, self.borrowlock, self.borrowcache = None, threading.Lock(), collections.OrderedDict()   # parts from other cars
         self.index, self.bad_opts, self._meta = [], [], None
         for k in sorted(self.glb):
             try:
@@ -298,6 +310,103 @@ class Models:
         o = self._json(self.opts.get(name))
         return {'pack/%d' % c['id']: frozenset(w & 0xffffffff for w in c.get('options', []) if isinstance(w, int))
                 for c in o.get('categories', []) if isinstance(c, dict) and isinstance(c.get('id'), int)}
+
+    def borrow_index(self):
+        """Every car's part-piece options by slot (BORROW_GROUP categories, keyed by group and label: slot_key), read
+        once (~seconds on a full export): {'keys': {key: OrderedDict(word: (car, label, geo))}, 'cats': {car: {category id:
+        key}}, 'words': {car: set of the car's own words}}. A word is kept once per key, for the first car by display name."""
+        with self.borrowlock:
+            if self.borrow is None:
+                self.borrow = self._borrow_index()
+            return self.borrow
+
+    def _borrow_index(self):
+        keys, cats, own = {}, {}, {}
+        names = {e['model']: e['name'] for e in self.index}
+        for car in sorted(names, key=lambda m: (names[m].lower(), m)):
+            o, p = self._json(self.opts.get(car)), self._json(self.parts.get(car))
+            labels, cnames, pg = p.get('labels') or {}, p.get('categoryNames') or {}, p.get('partGeometry') or {}
+            cats[car], mine = {}, set()
+            for c in o.get('categories') or []:
+                if not isinstance(c, dict) or not isinstance(c.get('id'), int):
+                    continue
+                ws = [w & 0xffffffff for w in c.get('options') or [] if isinstance(w, int)]
+                mine.update(ws)
+                g = str(c.get('group') or '')
+                if not BORROW_GROUP.match(g):
+                    continue
+                key = slot_key(g, c.get('label') or cnames.get(str(c['id'])) or '')
+                d = pg.get(str(c['id'])) if isinstance(pg.get(str(c['id'])), dict) else {}
+                got = keys.setdefault(key, collections.OrderedDict())
+                n = 0
+                for w in ws:
+                    e = d.get(str(w))
+                    pieces = [{k: pc[k] for k in ('asset', 'mount', 'matrix') if k in pc} for pc in (e.get('pieces') or [])
+                              if isinstance(pc, dict) and isinstance(pc.get('asset'), str) and pc['asset'] + '.glb' in self.files] if isinstance(e, dict) else []
+                    if not pieces:
+                        continue
+                    n += 1
+                    if w not in got:
+                        hide = [x for x in e.get('hide') or [] if isinstance(x, str)][:64]
+                        got[w] = (car, str(labels.get(str(w)) or ''), {'pieces': pieces, 'hide': hide})
+                if n:
+                    cats[car][c['id']] = key
+            own[car] = mine
+        return {'keys': keys, 'cats': cats, 'words': own}
+
+    def warm_borrow(self, delay=8.0):
+        """Build borrow_index in the background a little after a car loads (FROM OTHER CARS is then instant)."""
+        if self.borrow is None and not getattr(self, '_warming', False):
+            self._warming = True
+            t = threading.Timer(delay, self.borrow_index)
+            t.daemon = True
+            t.start()
+
+    def borrow_list(self, car, cat):
+        """/models/borrow.json: the options other cars have in this car's slot (borrow_index), grouped by car."""
+        ck = (car, cat)
+        if ck in self.borrowcache:
+            self.borrowcache.move_to_end(ck)
+            return self.borrowcache[ck]
+        ix = self.borrow_index()
+        key = ix['cats'].get(car, {}).get(cat)
+        if key is None:
+            return None
+        meta = {e['model']: e for e in self.index_meta()}
+        mine, out = ix['words'].get(car, set()), collections.OrderedDict()
+        for w, (src, label, geo) in ix['keys'].get(key, {}).items():
+            if src == car or w in mine:
+                continue
+            m = meta.get(src, {})
+            grp = out.setdefault(src, {'model': src, 'name': m.get('name', src), 'cls': m.get('cls', ''), 'opts': []})
+            grp['opts'].append(['%08x' % w, label, geo])
+        data = json.dumps({'model': car, 'key': key, 'cars': list(out.values())}, separators=(',', ':')).encode()
+        self.borrowcache[ck] = data
+        while len(self.borrowcache) > 8:
+            self.borrowcache.popitem(last=False)
+        return data
+
+    def borrow_words(self, car):
+        """{'pack/<category id>': frozenset of other cars' words for that slot}: what the export takes in a slot besides the
+        car's own words (parts from other cars)."""
+        ix = self.borrow_index()
+        mine = ix['words'].get(car, set())
+        return {'pack/%d' % cid: frozenset(w for w in ix['keys'].get(key, {}) if w not in mine) for cid, key in ix['cats'].get(car, {}).items()}
+
+    def borrow_slots(self, car, words):
+        """{8-hex word: 'pack/<category id>'} for words of a pasted code that are not the car's own but another car's in
+        one of its slots (import reads parts from other cars back into their slot)."""
+        ix = self.borrow_index()
+        mine, out = ix['words'].get(car, set()), {}
+        slots = [(cid, ix['keys'].get(key, {})) for cid, key in ix['cats'].get(car, {}).items()]
+        for hw in words:
+            w = int(hw, 16)
+            if w in mine:
+                continue
+            hit = next((cid for cid, ws in slots if w in ws), None)
+            if hit is not None:
+                out[hw] = 'pack/%d' % hit
+        return out
 
     def rim_zones(self, mesh):
         if self.rimzones is None:
@@ -727,7 +836,11 @@ def car_make(name):
 def export_code(car, picks, models=None, plate=None):
     _exporter()
     extra = models.car_slots(car) if models and isinstance(car, str) and car in models.opts else None
-    return _export.export(car, picks, extra, plate if isinstance(plate, str) and plate.strip() else None)
+    borrow = None                                         # a pick of another car's part (only then: the index takes seconds)
+    if extra and isinstance(picks, (list, tuple)) and any(isinstance(x, (list, tuple)) and len(x) == 2 and x[0] in extra and isinstance(x[1], str)
+                                                         and re.match(r'^[0-9a-f]{8}$', x[1]) and int(x[1], 16) not in extra[x[0]] for x in picks):
+        borrow = models.borrow_words(car)
+    return _export.export(car, picks, extra, plate if isinstance(plate, str) and plate.strip() else None, borrow)
 
 
 def _exporter():
@@ -748,6 +861,9 @@ def import_code(text, models=None):
     out = dict(got, model='%08x' % got['model'], car=car)
     if car is None:
         raise ex.ExportError('car_not_in_models', got['label'] or out['model'])
+    own = set().union(*models.car_slots(car).values()) if car in models.opts else set()
+    rest = [w for w in got.get('words') or [] if isinstance(w, str) and re.match(r'^[0-9a-f]{8}$', w) and int(w, 16) not in own]
+    out['borrow'] = models.borrow_slots(car, rest) if rest else {}   # parts from other cars: their slot on this car
     return out
 
 
@@ -827,7 +943,14 @@ class Handler(http.server.SimpleHTTPRequestHandler):
                 car = q.get('car', '')
                 if not (NAME.match(car) and car in models.glb):
                     return self.send_error(404)
+                models.warm_borrow()
                 return self.send_bytes(models.car_data(car), 'application/json', etag='"%s-car-%s"' % (models.rev, car))
+            if leaf == 'borrow.json':                      # ?car=&cat=: parts from other cars for one slot (experimental)
+                car, cat = q.get('car', ''), q.get('cat', '')
+                if not (NAME.match(car) and car in models.glb and re.match(r'^[0-9]{1,10}$', cat)):
+                    return self.send_error(404)
+                data = models.borrow_list(car, int(cat))
+                return self.send_bytes(data, 'application/json', etag='"%s-b-%s-%s"' % (models.rev, car, cat)) if data else self.send_error(404)
             if leaf == 'wordnames.json':                   # ?w=hex,hex: names other cars give these words (word_names)
                 ws = [x for x in urllib.parse.unquote(q.get('w', '')).split(',') if re.match(r'^[0-9a-f]{8}$', x)][:500]
                 names = models.word_names()
